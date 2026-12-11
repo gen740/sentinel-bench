@@ -1,0 +1,12 @@
+Darwin 27.2.0 arm64
+clang version 21.1.8
+Target: arm64-apple-darwin
+Thread model: posix
+InstalledDir: /nix/store/y5zh9q993q99swc083qs3cvxmww1qnp8-clang-21.1.8/bin
+GNU Make 4.4.1
+Built for aarch64-apple-darwin25.6.0
+Copyright (C) 1988-2023 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+SDKROOT=/nix/store/dv782zq7nhscr843jljak8fvcqvv9a9a-apple-sdk-14.4/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk

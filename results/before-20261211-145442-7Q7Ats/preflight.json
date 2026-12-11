@@ -1,0 +1,24 @@
+{
+  "host_cpu_seconds": 0.0,
+  "observer_seconds": {
+    "start": {
+      "host_disk_start_to_end": 0.004984875000005218,
+      "agent_endpoints": 0.02146229099999175,
+      "total": 0.026514332999994394
+    },
+    "end": {
+      "host_disk_start_to_end": 0.004984875000005218,
+      "agent_endpoints": 0.02146229099999175,
+      "total": 0.026514332999994394
+    }
+  },
+  "agent_status": "not running / no matching process",
+  "agent_processes": [],
+  "agent_total": null,
+  "sentineld": null,
+  "device": {
+    "transfers": 0,
+    "mb": 0.0
+  },
+  "device_error": null
+}

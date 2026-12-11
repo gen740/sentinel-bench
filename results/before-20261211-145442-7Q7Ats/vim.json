@@ -1,0 +1,495 @@
+{
+  "measurement_version": 4,
+  "target": "vim",
+  "source": "/nix/store/kgyjmilzbw8dpmmgwmcxhysrpwvcf6bs-source",
+  "jobs": 8,
+  "runs": 3,
+  "cc": "/nix/store/g8ygy4cj8gizpf47cpycr64fpkimchc8-clang-wrapper-21.1.8/bin/clang",
+  "sdk": "/nix/store/dv782zq7nhscr843jljak8fvcqvv9a9a-apple-sdk-14.4/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+  "started_at": {
+    "utc": "2026-12-11T06:04:23.030+00:00",
+    "local": "2026-12-11T15:04:23.030+09:00"
+  },
+  "ended_at": {
+    "utc": "2026-12-11T06:06:47.845+00:00",
+    "local": "2026-12-11T15:06:47.845+09:00"
+  },
+  "rows": [
+    {
+      "started_at": {
+        "utc": "2026-12-11T06:04:54.396+00:00",
+        "local": "2026-12-11T15:04:54.396+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:05:01.104+00:00",
+        "local": "2026-12-11T15:05:01.104+09:00"
+      },
+      "seconds": 6.707911958000068,
+      "workload_cpu_seconds": 45.366911,
+      "immediate": {
+        "host_cpu_seconds": 48.64,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004231333000006998,
+            "agent_endpoints": 0.019866750000005595,
+            "total": 0.024168374999931075
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004370708999999806,
+            "agent_endpoints": 0.01987708299998303,
+            "total": 0.024248916999908943
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 2331,
+          "mb": 58.31999999999971
+        },
+        "device_error": null
+      },
+      "tail": {
+        "host_cpu_seconds": 0.7,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004370708999999806,
+            "agent_endpoints": 0.01987708299998303,
+            "total": 0.024248916999908943
+          },
+          "end": {
+            "host_disk_start_to_end": 0.019753833000095256,
+            "agent_endpoints": 0.02992762499991386,
+            "total": 0.04968304200008333
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "tail_seconds": 3,
+      "peak_tree_rss_kib": 841696.0,
+      "rss_samples": 27,
+      "memory_sampler_cpu_seconds": 0.007242292,
+      "peak_sentineld_footprint_bytes": null,
+      "trial": 1,
+      "built_version": "VIM - Vi IMproved 9.2 (2026 Feb 14, compiled Jan 01 1980 00:00:00)"
+    },
+    {
+      "started_at": {
+        "utc": "2026-12-11T06:05:42.377+00:00",
+        "local": "2026-12-11T15:05:42.377+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:05:49.026+00:00",
+        "local": "2026-12-11T15:05:49.026+09:00"
+      },
+      "seconds": 6.64868458300009,
+      "workload_cpu_seconds": 45.199508,
+      "immediate": {
+        "host_cpu_seconds": 47.84,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004230167000059737,
+            "agent_endpoints": 0.01962616599996636,
+            "total": 0.023926625000058266
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004639915999973709,
+            "agent_endpoints": 0.019900667000001704,
+            "total": 0.024541915999975572
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 391,
+          "mb": 33.11000000000058
+        },
+        "device_error": null
+      },
+      "tail": {
+        "host_cpu_seconds": 0.43,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004639915999973709,
+            "agent_endpoints": 0.019900667000001704,
+            "total": 0.024541915999975572
+          },
+          "end": {
+            "host_disk_start_to_end": 0.013660416999982772,
+            "agent_endpoints": 0.02989654199996039,
+            "total": 0.043558624999946005
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 2,
+          "mb": 0.00999999999476131
+        },
+        "device_error": null
+      },
+      "tail_seconds": 3,
+      "peak_tree_rss_kib": 858096.0,
+      "rss_samples": 27,
+      "memory_sampler_cpu_seconds": 0.007140083,
+      "peak_sentineld_footprint_bytes": null,
+      "trial": 2,
+      "built_version": "VIM - Vi IMproved 9.2 (2026 Feb 14, compiled Jan 01 1980 00:00:00)"
+    },
+    {
+      "started_at": {
+        "utc": "2026-12-11T06:06:30.132+00:00",
+        "local": "2026-12-11T15:06:30.132+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:06:36.780+00:00",
+        "local": "2026-12-11T15:06:36.780+09:00"
+      },
+      "seconds": 6.6477152920000435,
+      "workload_cpu_seconds": 45.17655,
+      "immediate": {
+        "host_cpu_seconds": 47.92,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0042342499999676875,
+            "agent_endpoints": 0.019671165999966433,
+            "total": 0.023988749999944048
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004442334000032133,
+            "agent_endpoints": 0.019893540999987636,
+            "total": 0.024337209000009352
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 702,
+          "mb": 35.63000000000466
+        },
+        "device_error": null
+      },
+      "tail": {
+        "host_cpu_seconds": 0.74,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004442334000032133,
+            "agent_endpoints": 0.019893540999987636,
+            "total": 0.024337209000009352
+          },
+          "end": {
+            "host_disk_start_to_end": 0.019975957999918137,
+            "agent_endpoints": 0.033146125000030224,
+            "total": 0.053123999999911575
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 2,
+          "mb": 0.00999999999476131
+        },
+        "device_error": null
+      },
+      "tail_seconds": 3,
+      "peak_tree_rss_kib": 868880.0,
+      "rss_samples": 27,
+      "memory_sampler_cpu_seconds": 0.0071502499999999995,
+      "peak_sentineld_footprint_bytes": null,
+      "trial": 3,
+      "built_version": "VIM - Vi IMproved 9.2 (2026 Feb 14, compiled Jan 01 1980 00:00:00)"
+    }
+  ],
+  "summary": {
+    "mean_seconds": 6.6681039443334,
+    "median_seconds": 6.64868458300009,
+    "max_sampled_tree_rss_mib": 848.515625,
+    "mean_device_mb": 42.35999999999816,
+    "mean_device_transfers": 1142.6666666666667,
+    "mean_sentineld_read_bytes": null,
+    "mean_sentineld_write_bytes": null
+  },
+  "test_config": {
+    "files": [
+      "test_writefile",
+      "test_filecopy",
+      "test_rename",
+      "test_system",
+      "test_job_fails",
+      "test_terminal2"
+    ],
+    "selection": "all functions in each upstream test file",
+    "jobs": 1
+  },
+  "test_rows": [
+    {
+      "started_at": {
+        "utc": "2026-12-11T06:05:04.490+00:00",
+        "local": "2026-12-11T15:05:04.490+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:05:09.626+00:00",
+        "local": "2026-12-11T15:05:09.626+09:00"
+      },
+      "seconds": 5.136081375000003,
+      "workload_cpu_seconds": 1.4591589999999999,
+      "immediate": {
+        "host_cpu_seconds": 4.8,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0058527499999172505,
+            "agent_endpoints": 0.02918258300007892,
+            "total": 0.03513120799993885
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004517790999898352,
+            "agent_endpoints": 0.019988042000022688,
+            "total": 0.024507374999984677
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 4875,
+          "mb": 25.860000000000582
+        },
+        "device_error": null
+      },
+      "tail": {
+        "host_cpu_seconds": 0.48,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004517790999898352,
+            "agent_endpoints": 0.019988042000022688,
+            "total": 0.024507374999984677
+          },
+          "end": {
+            "host_disk_start_to_end": 0.013409624999894731,
+            "agent_endpoints": 0.02925345800008472,
+            "total": 0.0426646249999294
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "tail_seconds": 3,
+      "peak_tree_rss_kib": 127248.0,
+      "rss_samples": 21,
+      "memory_sampler_cpu_seconds": 0.0057492920000000005,
+      "peak_sentineld_footprint_bytes": null,
+      "executed": [
+        35,
+        4,
+        7,
+        6,
+        1,
+        23
+      ],
+      "skipped": [
+        "SKIPPED Test_write_file_encoding(): only works on MS-Windows",
+        "SKIPPED Test_write_with_xattr_support(): only works on Linux",
+        "SKIPPED Test_system_list_arg(): python3 program not executable",
+        "SKIPPED Test_system_with_powershell(): requires Powershell to be installed",
+        "SKIPPED Test_system_with_shell_quote(): only works on MS-Windows",
+        "SKIPPED Test_windows_external_cmd_in_cwd(): only works on MS-Windows",
+        "SKIPPED Test_zz1_terminal_in_gui(): cannot start the GUI",
+        "SKIPPED Test_zz2_terminal_guioptions_bang(): only works in the GUI"
+      ],
+      "trial": 1
+    },
+    {
+      "started_at": {
+        "utc": "2026-12-11T06:05:52.405+00:00",
+        "local": "2026-12-11T15:05:52.405+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:05:57.438+00:00",
+        "local": "2026-12-11T15:05:57.438+09:00"
+      },
+      "seconds": 5.032988541999998,
+      "workload_cpu_seconds": 1.452548,
+      "immediate": {
+        "host_cpu_seconds": 4.42,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.006448583999940638,
+            "agent_endpoints": 0.02532229100006589,
+            "total": 0.031860166999990724
+          },
+          "end": {
+            "host_disk_start_to_end": 0.0043762089999290765,
+            "agent_endpoints": 0.020017666000057943,
+            "total": 0.02439533400001892
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 4671,
+          "mb": 23.099999999998545
+        },
+        "device_error": null
+      },
+      "tail": {
+        "host_cpu_seconds": 0.51,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0043762089999290765,
+            "agent_endpoints": 0.020017666000057943,
+            "total": 0.02439533400001892
+          },
+          "end": {
+            "host_disk_start_to_end": 0.011972915999990619,
+            "agent_endpoints": 0.03239058400004069,
+            "total": 0.0443654160000051
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 3,
+          "mb": 0.040000000000873115
+        },
+        "device_error": null
+      },
+      "tail_seconds": 3,
+      "peak_tree_rss_kib": 123328.0,
+      "rss_samples": 20,
+      "memory_sampler_cpu_seconds": 0.005607208,
+      "peak_sentineld_footprint_bytes": null,
+      "executed": [
+        35,
+        4,
+        7,
+        6,
+        1,
+        23
+      ],
+      "skipped": [
+        "SKIPPED Test_write_file_encoding(): only works on MS-Windows",
+        "SKIPPED Test_write_with_xattr_support(): only works on Linux",
+        "SKIPPED Test_system_list_arg(): python3 program not executable",
+        "SKIPPED Test_system_with_powershell(): requires Powershell to be installed",
+        "SKIPPED Test_system_with_shell_quote(): only works on MS-Windows",
+        "SKIPPED Test_windows_external_cmd_in_cwd(): only works on MS-Windows",
+        "SKIPPED Test_zz1_terminal_in_gui(): cannot start the GUI",
+        "SKIPPED Test_zz2_terminal_guioptions_bang(): only works in the GUI"
+      ],
+      "trial": 2
+    },
+    {
+      "started_at": {
+        "utc": "2026-12-11T06:06:40.164+00:00",
+        "local": "2026-12-11T15:06:40.164+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:06:44.418+00:00",
+        "local": "2026-12-11T15:06:44.418+09:00"
+      },
+      "seconds": 4.253788958999962,
+      "workload_cpu_seconds": 1.434272,
+      "immediate": {
+        "host_cpu_seconds": 4.36,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.006034999999997126,
+            "agent_endpoints": 0.02614116600000216,
+            "total": 0.032247874999939086
+          },
+          "end": {
+            "host_disk_start_to_end": 0.0044097499999224965,
+            "agent_endpoints": 0.01980966600001466,
+            "total": 0.024220958000000792
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 4285,
+          "mb": 21.32999999999447
+        },
+        "device_error": null
+      },
+      "tail": {
+        "host_cpu_seconds": 0.5,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0044097499999224965,
+            "agent_endpoints": 0.01980966600001466,
+            "total": 0.024220958000000792
+          },
+          "end": {
+            "host_disk_start_to_end": 0.01324304199999915,
+            "agent_endpoints": 0.029185083000015766,
+            "total": 0.04243016700002045
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 1,
+          "mb": 0.010000000002037268
+        },
+        "device_error": null
+      },
+      "tail_seconds": 3,
+      "peak_tree_rss_kib": 123392.0,
+      "rss_samples": 17,
+      "memory_sampler_cpu_seconds": 0.004789291,
+      "peak_sentineld_footprint_bytes": null,
+      "executed": [
+        35,
+        4,
+        7,
+        6,
+        1,
+        23
+      ],
+      "skipped": [
+        "SKIPPED Test_write_file_encoding(): only works on MS-Windows",
+        "SKIPPED Test_write_with_xattr_support(): only works on Linux",
+        "SKIPPED Test_system_list_arg(): python3 program not executable",
+        "SKIPPED Test_system_with_powershell(): requires Powershell to be installed",
+        "SKIPPED Test_system_with_shell_quote(): only works on MS-Windows",
+        "SKIPPED Test_windows_external_cmd_in_cwd(): only works on MS-Windows",
+        "SKIPPED Test_zz1_terminal_in_gui(): cannot start the GUI",
+        "SKIPPED Test_zz2_terminal_guioptions_bang(): only works in the GUI"
+      ],
+      "trial": 3
+    }
+  ]
+}

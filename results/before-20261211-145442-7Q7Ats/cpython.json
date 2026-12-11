@@ -1,0 +1,229 @@
+{
+  "measurement_version": 2,
+  "target": "cpython",
+  "source": "/nix/store/a5r2qnx23pax9y19nh7qpimx65x48kbh-Python-3.14.10.tar.xz",
+  "jobs": 8,
+  "runs": 3,
+  "cc": "/nix/store/g8ygy4cj8gizpf47cpycr64fpkimchc8-clang-wrapper-21.1.8/bin/clang",
+  "sdk": "/nix/store/dv782zq7nhscr843jljak8fvcqvv9a9a-apple-sdk-14.4/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+  "started_at": {
+    "utc": "2026-12-11T06:07:43.314+00:00",
+    "local": "2026-12-11T15:07:43.314+09:00"
+  },
+  "ended_at": {
+    "utc": "2026-12-11T06:13:15.428+00:00",
+    "local": "2026-12-11T15:13:15.428+09:00"
+  },
+  "rows": [
+    {
+      "started_at": {
+        "utc": "2026-12-11T06:09:04.350+00:00",
+        "local": "2026-12-11T15:09:04.350+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:09:34.204+00:00",
+        "local": "2026-12-11T15:09:34.204+09:00"
+      },
+      "seconds": 29.85376570799997,
+      "workload_cpu_seconds": 96.58913700000001,
+      "immediate": {
+        "host_cpu_seconds": 113.45,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004450583999982882,
+            "agent_endpoints": 0.020045999999979358,
+            "total": 0.02456795900002362
+          },
+          "end": {
+            "host_disk_start_to_end": 0.005211459000065588,
+            "agent_endpoints": 0.023151125000026695,
+            "total": 0.028364875000079337
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 2749,
+          "mb": 140.7300000000032
+        },
+        "device_error": null
+      },
+      "tail": {
+        "host_cpu_seconds": 0.86,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005211459000065588,
+            "agent_endpoints": 0.023151125000026695,
+            "total": 0.028364875000079337
+          },
+          "end": {
+            "host_disk_start_to_end": 0.018964542000048823,
+            "agent_endpoints": 0.03278837499999554,
+            "total": 0.05175533400006316
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 243,
+          "mb": 7.129999999997381
+        },
+        "device_error": null
+      },
+      "tail_seconds": 3,
+      "peak_tree_rss_kib": 960624.0,
+      "rss_samples": 118,
+      "memory_sampler_cpu_seconds": 0.038515166999999996,
+      "peak_sentineld_footprint_bytes": null,
+      "trial": 1,
+      "built_version": "Python 3.14.10"
+    },
+    {
+      "started_at": {
+        "utc": "2026-12-11T06:10:53.276+00:00",
+        "local": "2026-12-11T15:10:53.276+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:11:23.116+00:00",
+        "local": "2026-12-11T15:11:23.116+09:00"
+      },
+      "seconds": 29.83916291699984,
+      "workload_cpu_seconds": 96.50119600000001,
+      "immediate": {
+        "host_cpu_seconds": 110.24,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004379041999982292,
+            "agent_endpoints": 0.01970187500000975,
+            "total": 0.024156292000043322
+          },
+          "end": {
+            "host_disk_start_to_end": 0.005844291999892448,
+            "agent_endpoints": 0.021997041000076933,
+            "total": 0.027843374999974912
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 2233,
+          "mb": 137.15999999999622
+        },
+        "device_error": null
+      },
+      "tail": {
+        "host_cpu_seconds": 0.53,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005844291999892448,
+            "agent_endpoints": 0.021997041000076933,
+            "total": 0.027843374999974912
+          },
+          "end": {
+            "host_disk_start_to_end": 0.0192333749998852,
+            "agent_endpoints": 0.03190704200005712,
+            "total": 0.05114275000005364
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "tail_seconds": 3,
+      "peak_tree_rss_kib": 962240.0,
+      "rss_samples": 118,
+      "memory_sampler_cpu_seconds": 0.038313707999999995,
+      "peak_sentineld_footprint_bytes": null,
+      "trial": 2,
+      "built_version": "Python 3.14.10"
+    },
+    {
+      "started_at": {
+        "utc": "2026-12-11T06:12:42.295+00:00",
+        "local": "2026-12-11T15:12:42.295+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:13:12.077+00:00",
+        "local": "2026-12-11T15:13:12.077+09:00"
+      },
+      "seconds": 29.781705375,
+      "workload_cpu_seconds": 95.882531,
+      "immediate": {
+        "host_cpu_seconds": 120.08,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004156916000056299,
+            "agent_endpoints": 0.020110499999873355,
+            "total": 0.024347916000124314
+          },
+          "end": {
+            "host_disk_start_to_end": 0.005600166000022,
+            "agent_endpoints": 0.02264408399992135,
+            "total": 0.028246124999895983
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 4117,
+          "mb": 168.01000000000204
+        },
+        "device_error": null
+      },
+      "tail": {
+        "host_cpu_seconds": 1.69,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005600166000022,
+            "agent_endpoints": 0.02264408399992135,
+            "total": 0.028246124999895983
+          },
+          "end": {
+            "host_disk_start_to_end": 0.019346583000015016,
+            "agent_endpoints": 0.03137645800006794,
+            "total": 0.05072591599991938
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 76,
+          "mb": 0.5599999999976717
+        },
+        "device_error": null
+      },
+      "tail_seconds": 3,
+      "peak_tree_rss_kib": 975792.0,
+      "rss_samples": 117,
+      "memory_sampler_cpu_seconds": 0.039054125,
+      "peak_sentineld_footprint_bytes": null,
+      "trial": 3,
+      "built_version": "Python 3.14.10"
+    }
+  ],
+  "summary": {
+    "mean_seconds": 29.824877999999938,
+    "median_seconds": 29.83916291699984,
+    "max_sampled_tree_rss_mib": 952.921875,
+    "mean_device_mb": 151.1966666666655,
+    "mean_device_transfers": 3139.3333333333335,
+    "mean_sentineld_read_bytes": null,
+    "mean_sentineld_write_bytes": null
+  }
+}

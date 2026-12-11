@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>SentinelOne benchmark</title>
+<style>
+:root{color-scheme:light dark}body{font:15px/1.55 system-ui,sans-serif;max-width:1000px;
+margin:2rem auto;padding:0 1rem}h2{margin-top:2rem}h3{margin-top:1.8rem}.scroll{overflow:auto}
+table{border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums;margin:.35rem 0 1.25rem}
+th,td{padding:.35rem .75rem;border:1px solid color-mix(in srgb,CanvasText 20%,Canvas)}
+th{background:color-mix(in srgb,CanvasText 8%,Canvas);text-align:left}td:nth-child(n+3){text-align:right}
+.missing{opacity:.65}tbody tr:nth-child(even) td{background:color-mix(in srgb,CanvasText 4%,Canvas)}
+</style><main><h1>SentinelOne benchmark</h1>
+<h2>集計: after-20261211-152136-DGHbak</h2>
+<p>時間・CPU・I/Oは反復平均、メモリは全反復のサンプル最大。Mac CPUは全コア合計の稼働秒（idle除く）。負荷CPUは子プロセス込み。</p>
+<p>disk0はMac全体。S1はsentineldにmacOSが計上した量。未導入と取得不可は0にせず、差も計算しません。</p>
+<h3>処理中（idleは待機区間）</h3>
+<h4>時間・CPU</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">反復</th><th scope="col">経過 s</th><th scope="col">Mac CPU s</th><th scope="col">負荷 CPU s</th><th scope="col">S1 CPU s</th></tr></thead><tbody>
+<tr><td>small</td><td>idle</td><td>5</td><td>2.005</td><td>5.550</td><td>0.003</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>write</td><td>5</td><td>1.609</td><td>9.174</td><td>1.587</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>5</td><td>9.608</td><td>44.312</td><td>2.215</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>stat</td><td>5</td><td>0.674</td><td>2.928</td><td>0.674</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>remove</td><td>5</td><td>1.139</td><td>6.486</td><td>1.134</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>serial</td><td>5</td><td>15.552</td><td>29.716</td><td>5.595</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>parallel</td><td>5</td><td>4.507</td><td>14.228</td><td>4.440</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>idle</td><td>3</td><td>10.005</td><td>18.883</td><td>0.012</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>write</td><td>3</td><td>1.816</td><td>9.563</td><td>1.561</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>3</td><td>1.546</td><td>8.693</td><td>1.447</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>stat</td><td>3</td><td>0.812</td><td>4.103</td><td>0.812</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>remove</td><td>3</td><td>1.184</td><td>6.267</td><td>1.171</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>serial</td><td>3</td><td>6.646</td><td>18.303</td><td>2.447</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>3</td><td>2.059</td><td>8.660</td><td>2.044</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>idle</td><td>3</td><td>2.005</td><td>0.903</td><td>0.002</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>write</td><td>3</td><td>2.045</td><td>9.790</td><td>1.713</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>3</td><td>0.756</td><td>3.447</td><td>0.756</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>stat</td><td>3</td><td>0.781</td><td>3.887</td><td>0.781</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>remove</td><td>3</td><td>0.838</td><td>4.263</td><td>0.739</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>serial</td><td>3</td><td>7.105</td><td>12.420</td><td>2.550</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>3</td><td>2.014</td><td>5.853</td><td>2.030</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>idle</td><td>2</td><td>30.005</td><td>14.990</td><td>0.032</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>write</td><td>2</td><td>1.546</td><td>8.610</td><td>1.292</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>2</td><td>8.410</td><td>44.205</td><td>2.148</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>stat</td><td>2</td><td>0.893</td><td>4.465</td><td>0.893</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>remove</td><td>2</td><td>0.973</td><td>5.165</td><td>0.972</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>serial</td><td>2</td><td>128.188</td><td>216.570</td><td>45.581</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>parallel</td><td>2</td><td>35.773</td><td>103.245</td><td>35.911</td><td class="missing">取得不可</td></tr>
+<tr><td>python</td><td>idle</td><td>2</td><td>5.005</td><td>0.890</td><td>0.005</td><td class="missing">取得不可</td></tr>
+<tr><td>python</td><td>serial</td><td>2</td><td>24.871</td><td>46.140</td><td>20.978</td><td class="missing">取得不可</td></tr>
+<tr><td>python</td><td>parallel</td><td>2</td><td>3.701</td><td>34.565</td><td>26.512</td><td class="missing">取得不可</td></tr>
+<tr><td>python-io</td><td>idle</td><td>2</td><td>5.005</td><td>1.110</td><td>0.005</td><td class="missing">取得不可</td></tr>
+<tr><td>python-io</td><td>serial</td><td>2</td><td>39.504</td><td>81.065</td><td>34.580</td><td class="missing">取得不可</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>2</td><td>5.898</td><td>56.505</td><td>43.125</td><td class="missing">取得不可</td></tr>
+<tr><td>vim</td><td>compile</td><td>3</td><td>7.619</td><td>66.320</td><td>47.645</td><td class="missing">取得不可</td></tr>
+<tr><td>vim</td><td>test</td><td>3</td><td>5.210</td><td>12.320</td><td>1.674</td><td class="missing">取得不可</td></tr>
+<tr><td>git</td><td>compile</td><td>3</td><td>14.691</td><td>163.090</td><td>94.107</td><td class="missing">取得不可</td></tr>
+<tr><td>cpython</td><td>compile</td><td>3</td><td>33.738</td><td>163.030</td><td>102.267</td><td class="missing">取得不可</td></tr>
+</tbody></table></div>
+<h4>ディスク I/O</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">反復</th><th scope="col">disk0 MB</th><th scope="col">disk0 転送</th><th scope="col">S1 読 MiB</th><th scope="col">S1 書 MiB</th></tr></thead><tbody>
+<tr><td>small</td><td>idle</td><td>5</td><td>8.260</td><td>476.20</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>write</td><td>5</td><td>102.422</td><td>23146.20</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>5</td><td>79.884</td><td>2562.80</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>stat</td><td>5</td><td>0.776</td><td>135.60</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>remove</td><td>5</td><td>7.958</td><td>337.40</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>serial</td><td>5</td><td>209.318</td><td>4047.40</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>parallel</td><td>5</td><td>22.542</td><td>1309.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>idle</td><td>3</td><td>104.403</td><td>3763.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>write</td><td>3</td><td>96.707</td><td>22887.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>3</td><td>2.307</td><td>40.33</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>stat</td><td>3</td><td>4.680</td><td>67.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>remove</td><td>3</td><td>3.853</td><td>334.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>serial</td><td>3</td><td>57.877</td><td>2027.33</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>3</td><td>159.263</td><td>3281.33</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>idle</td><td>3</td><td>0.330</td><td>23.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>write</td><td>3</td><td>12245.197</td><td>14225.67</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>3</td><td>0.000</td><td>0.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>stat</td><td>3</td><td>0.093</td><td>10.33</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>remove</td><td>3</td><td>14.527</td><td>2859.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>serial</td><td>3</td><td>11.300</td><td>251.67</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>3</td><td>6.563</td><td>95.33</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>idle</td><td>2</td><td>22.070</td><td>1346.50</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>write</td><td>2</td><td>525.955</td><td>17922.50</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>2</td><td>0.835</td><td>33.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>stat</td><td>2</td><td>4.260</td><td>231.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>remove</td><td>2</td><td>6.375</td><td>34.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>serial</td><td>2</td><td>148.265</td><td>5365.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>parallel</td><td>2</td><td>69.710</td><td>1226.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>python</td><td>idle</td><td>2</td><td>4.735</td><td>110.50</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>python</td><td>serial</td><td>2</td><td>23.900</td><td>618.50</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>python</td><td>parallel</td><td>2</td><td>2.055</td><td>85.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>python-io</td><td>idle</td><td>2</td><td>1.140</td><td>4.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>python-io</td><td>serial</td><td>2</td><td>658.200</td><td>2892.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>2</td><td>708.280</td><td>2549.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>vim</td><td>compile</td><td>3</td><td>337.897</td><td>4804.33</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>vim</td><td>test</td><td>3</td><td>83.590</td><td>5984.33</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>git</td><td>compile</td><td>3</td><td>423.310</td><td>6447.67</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>cpython</td><td>compile</td><td>3</td><td>372.680</td><td>4105.33</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+</tbody></table></div>
+<h4>ピークメモリ</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">反復</th><th scope="col">負荷 RSS MiB</th><th scope="col">S1 footprint MiB</th></tr></thead><tbody>
+<tr><td>small</td><td>idle</td><td>5</td><td>43.938</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>write</td><td>5</td><td>45.016</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>5</td><td>45.016</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>stat</td><td>5</td><td>45.016</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>remove</td><td>5</td><td>45.016</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>serial</td><td>5</td><td>45.969</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>parallel</td><td>5</td><td>46.453</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>idle</td><td>3</td><td>43.656</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>write</td><td>3</td><td>43.375</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>3</td><td>43.672</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>stat</td><td>3</td><td>43.703</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>remove</td><td>3</td><td>43.719</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>serial</td><td>3</td><td>44.688</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>3</td><td>45.250</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>idle</td><td>3</td><td>40.016</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>write</td><td>3</td><td>41.672</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>3</td><td>41.672</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>stat</td><td>3</td><td>41.672</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>remove</td><td>3</td><td>41.672</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>serial</td><td>3</td><td>42.625</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>3</td><td>43.094</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>idle</td><td>2</td><td>40.281</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>write</td><td>2</td><td>40.062</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>2</td><td>40.422</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>stat</td><td>2</td><td>40.422</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>remove</td><td>2</td><td>40.438</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>serial</td><td>2</td><td>41.812</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>parallel</td><td>2</td><td>42.219</td><td class="missing">取得不可</td></tr>
+<tr><td>python</td><td>idle</td><td>2</td><td>27.266</td><td class="missing">取得不可</td></tr>
+<tr><td>python</td><td>serial</td><td>2</td><td>43.250</td><td class="missing">取得不可</td></tr>
+<tr><td>python</td><td>parallel</td><td>2</td><td>150.969</td><td class="missing">取得不可</td></tr>
+<tr><td>python-io</td><td>idle</td><td>2</td><td>27.312</td><td class="missing">取得不可</td></tr>
+<tr><td>python-io</td><td>serial</td><td>2</td><td>77.750</td><td class="missing">取得不可</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>2</td><td>430.188</td><td class="missing">取得不可</td></tr>
+<tr><td>vim</td><td>compile</td><td>3</td><td>789.719</td><td class="missing">取得不可</td></tr>
+<tr><td>vim</td><td>test</td><td>3</td><td>124.328</td><td class="missing">取得不可</td></tr>
+<tr><td>git</td><td>compile</td><td>3</td><td>725.203</td><td class="missing">取得不可</td></tr>
+<tr><td>cpython</td><td>compile</td><td>3</td><td>939.641</td><td class="missing">取得不可</td></tr>
+</tbody></table></div>
+<h3>処理後の待機区間</h3>
+<h4>時間・CPU</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">反復</th><th scope="col">経過 s</th><th scope="col">Mac CPU s</th><th scope="col">負荷 CPU s</th><th scope="col">S1 CPU s</th></tr></thead><tbody>
+<tr><td>small</td><td>write</td><td>5</td><td>1.000</td><td>4.586</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>5</td><td>1.000</td><td>4.140</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>stat</td><td>5</td><td>1.000</td><td>3.642</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>remove</td><td>5</td><td>1.000</td><td>3.386</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>serial</td><td>5</td><td>1.000</td><td>0.988</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>parallel</td><td>5</td><td>1.000</td><td>0.288</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>write</td><td>3</td><td>1.000</td><td>4.227</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>3</td><td>1.000</td><td>4.403</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>stat</td><td>3</td><td>1.000</td><td>4.647</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>remove</td><td>3</td><td>1.000</td><td>3.590</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>serial</td><td>3</td><td>1.000</td><td>1.767</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>3</td><td>1.000</td><td>0.920</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>write</td><td>3</td><td>1.000</td><td>3.857</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>3</td><td>1.000</td><td>4.017</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>stat</td><td>3</td><td>1.000</td><td>4.277</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>remove</td><td>3</td><td>1.000</td><td>3.140</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>serial</td><td>3</td><td>1.000</td><td>0.480</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>3</td><td>1.000</td><td>0.240</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>write</td><td>2</td><td>3.000</td><td>12.410</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>2</td><td>3.000</td><td>12.825</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>stat</td><td>2</td><td>3.000</td><td>12.915</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>remove</td><td>2</td><td>3.000</td><td>12.590</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>serial</td><td>2</td><td>3.000</td><td>0.650</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>parallel</td><td>2</td><td>3.000</td><td>1.600</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>python</td><td>serial</td><td>2</td><td>3.000</td><td>0.695</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>python</td><td>parallel</td><td>2</td><td>3.000</td><td>0.620</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>python-io</td><td>serial</td><td>2</td><td>3.000</td><td>0.490</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>2</td><td>3.000</td><td>3.120</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>vim</td><td>compile</td><td>3</td><td>3.000</td><td>3.723</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>vim</td><td>test</td><td>3</td><td>3.000</td><td>4.283</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>git</td><td>compile</td><td>3</td><td>3.000</td><td>9.363</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+<tr><td>cpython</td><td>compile</td><td>3</td><td>3.000</td><td>2.293</td><td class="missing">対象外</td><td class="missing">取得不可</td></tr>
+</tbody></table></div>
+<h4>ディスク I/O</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">反復</th><th scope="col">disk0 MB</th><th scope="col">disk0 転送</th><th scope="col">S1 読 MiB</th><th scope="col">S1 書 MiB</th></tr></thead><tbody>
+<tr><td>small</td><td>write</td><td>5</td><td>9.306</td><td>376.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>5</td><td>3.478</td><td>205.60</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>stat</td><td>5</td><td>0.564</td><td>48.20</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>remove</td><td>5</td><td>0.868</td><td>143.60</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>serial</td><td>5</td><td>0.376</td><td>60.60</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>small</td><td>parallel</td><td>5</td><td>0.126</td><td>17.60</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>write</td><td>3</td><td>0.567</td><td>54.67</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>3</td><td>5.830</td><td>141.33</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>stat</td><td>3</td><td>0.427</td><td>22.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>remove</td><td>3</td><td>14.337</td><td>590.67</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>serial</td><td>3</td><td>10.540</td><td>304.33</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>3</td><td>3.423</td><td>198.33</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>write</td><td>3</td><td>59.820</td><td>292.67</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>3</td><td>0.877</td><td>10.33</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>stat</td><td>3</td><td>1.307</td><td>159.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>remove</td><td>3</td><td>7.747</td><td>428.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>serial</td><td>3</td><td>0.383</td><td>63.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>3</td><td>0.603</td><td>115.67</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>write</td><td>2</td><td>6.975</td><td>591.50</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>2</td><td>1.830</td><td>242.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>stat</td><td>2</td><td>4.665</td><td>362.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>remove</td><td>2</td><td>11.020</td><td>849.50</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>serial</td><td>2</td><td>2.325</td><td>78.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>long</td><td>parallel</td><td>2</td><td>9.205</td><td>212.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>python</td><td>serial</td><td>2</td><td>2.555</td><td>107.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>python</td><td>parallel</td><td>2</td><td>0.035</td><td>5.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>python-io</td><td>serial</td><td>2</td><td>0.060</td><td>2.50</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>2</td><td>6.225</td><td>50.50</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>vim</td><td>compile</td><td>3</td><td>15.880</td><td>472.67</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>vim</td><td>test</td><td>3</td><td>11.843</td><td>195.33</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>git</td><td>compile</td><td>3</td><td>6.540</td><td>399.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+<tr><td>cpython</td><td>compile</td><td>3</td><td>0.140</td><td>24.00</td><td class="missing">取得不可</td><td class="missing">取得不可</td></tr>
+</tbody></table></div>
+<h2>導入前の値: before-20261211-145442-7Q7Ats</h2>
+<h3>処理中（idleは待機区間）</h3>
+<h4>時間・CPU</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">反復</th><th scope="col">経過 s</th><th scope="col">Mac CPU s</th><th scope="col">負荷 CPU s</th><th scope="col">S1 CPU s</th></tr></thead><tbody>
+<tr><td>small</td><td>idle</td><td>5</td><td>2.005</td><td>2.986</td><td>0.002</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>write</td><td>5</td><td>1.206</td><td>4.990</td><td>1.196</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>5</td><td>0.919</td><td>3.186</td><td>0.919</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>stat</td><td>5</td><td>0.676</td><td>2.366</td><td>0.676</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>remove</td><td>5</td><td>0.930</td><td>4.814</td><td>0.923</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>serial</td><td>5</td><td>3.359</td><td>5.448</td><td>2.651</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>parallel</td><td>5</td><td>1.773</td><td>4.864</td><td>3.547</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>idle</td><td>3</td><td>10.005</td><td>4.900</td><td>0.010</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>write</td><td>3</td><td>1.434</td><td>6.867</td><td>1.188</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>3</td><td>0.879</td><td>4.273</td><td>0.879</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>stat</td><td>3</td><td>0.646</td><td>3.227</td><td>0.646</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>remove</td><td>3</td><td>0.778</td><td>3.960</td><td>0.777</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>serial</td><td>3</td><td>1.497</td><td>4.387</td><td>1.176</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>3</td><td>0.774</td><td>2.403</td><td>1.610</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>idle</td><td>3</td><td>2.005</td><td>0.473</td><td>0.002</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>write</td><td>3</td><td>2.091</td><td>9.247</td><td>1.527</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>3</td><td>0.704</td><td>3.683</td><td>0.704</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>stat</td><td>3</td><td>0.769</td><td>3.567</td><td>0.769</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>remove</td><td>3</td><td>0.602</td><td>2.923</td><td>0.509</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>serial</td><td>3</td><td>1.528</td><td>2.143</td><td>1.222</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>3</td><td>0.802</td><td>2.113</td><td>1.605</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>idle</td><td>2</td><td>30.005</td><td>10.920</td><td>0.029</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>write</td><td>2</td><td>1.281</td><td>6.205</td><td>1.030</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>2</td><td>0.967</td><td>4.730</td><td>0.967</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>stat</td><td>2</td><td>0.872</td><td>4.400</td><td>0.872</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>remove</td><td>2</td><td>0.632</td><td>3.225</td><td>0.632</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>serial</td><td>2</td><td>26.955</td><td>31.505</td><td>21.526</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>parallel</td><td>2</td><td>13.855</td><td>37.515</td><td>28.407</td><td class="missing">未導入</td></tr>
+<tr><td>python</td><td>idle</td><td>2</td><td>5.005</td><td>1.215</td><td>0.005</td><td class="missing">未導入</td></tr>
+<tr><td>python</td><td>serial</td><td>2</td><td>21.133</td><td>24.480</td><td>20.078</td><td class="missing">未導入</td></tr>
+<tr><td>python</td><td>parallel</td><td>2</td><td>3.240</td><td>26.110</td><td>23.893</td><td class="missing">未導入</td></tr>
+<tr><td>python-io</td><td>idle</td><td>2</td><td>5.005</td><td>0.795</td><td>0.005</td><td class="missing">未導入</td></tr>
+<tr><td>python-io</td><td>serial</td><td>2</td><td>34.066</td><td>40.185</td><td>32.514</td><td class="missing">未導入</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>2</td><td>5.102</td><td>40.960</td><td>37.573</td><td class="missing">未導入</td></tr>
+<tr><td>vim</td><td>compile</td><td>3</td><td>6.668</td><td>48.133</td><td>45.248</td><td class="missing">未導入</td></tr>
+<tr><td>vim</td><td>test</td><td>3</td><td>4.808</td><td>4.527</td><td>1.449</td><td class="missing">未導入</td></tr>
+<tr><td>git</td><td>compile</td><td>3</td><td>12.283</td><td>92.347</td><td>86.777</td><td class="missing">未導入</td></tr>
+<tr><td>cpython</td><td>compile</td><td>3</td><td>29.825</td><td>114.590</td><td>96.324</td><td class="missing">未導入</td></tr>
+</tbody></table></div>
+<h4>ディスク I/O</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">反復</th><th scope="col">disk0 MB</th><th scope="col">disk0 転送</th><th scope="col">S1 読 MiB</th><th scope="col">S1 書 MiB</th></tr></thead><tbody>
+<tr><td>small</td><td>idle</td><td>5</td><td>14.156</td><td>634.80</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>write</td><td>5</td><td>90.420</td><td>22596.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>5</td><td>0.764</td><td>125.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>stat</td><td>5</td><td>0.932</td><td>33.60</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>remove</td><td>5</td><td>2.392</td><td>492.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>serial</td><td>5</td><td>2.850</td><td>186.60</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>parallel</td><td>5</td><td>0.072</td><td>12.20</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>idle</td><td>3</td><td>9.680</td><td>648.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>write</td><td>3</td><td>108.780</td><td>22503.67</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>3</td><td>6.650</td><td>56.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>stat</td><td>3</td><td>1.507</td><td>18.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>remove</td><td>3</td><td>0.477</td><td>28.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>serial</td><td>3</td><td>65.243</td><td>2206.67</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>3</td><td>17.850</td><td>838.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>idle</td><td>3</td><td>0.000</td><td>0.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>write</td><td>3</td><td>12202.177</td><td>13819.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>3</td><td>1.927</td><td>166.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>stat</td><td>3</td><td>0.000</td><td>0.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>remove</td><td>3</td><td>14.197</td><td>2809.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>serial</td><td>3</td><td>0.017</td><td>1.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>3</td><td>0.000</td><td>0.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>idle</td><td>2</td><td>10.005</td><td>462.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>write</td><td>2</td><td>522.680</td><td>18535.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>2</td><td>0.040</td><td>4.50</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>stat</td><td>2</td><td>0.000</td><td>0.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>remove</td><td>2</td><td>0.230</td><td>34.50</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>serial</td><td>2</td><td>12.840</td><td>1804.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>parallel</td><td>2</td><td>2.140</td><td>183.50</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>python</td><td>idle</td><td>2</td><td>0.030</td><td>3.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>python</td><td>serial</td><td>2</td><td>1.980</td><td>192.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>python</td><td>parallel</td><td>2</td><td>0.035</td><td>3.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>python-io</td><td>idle</td><td>2</td><td>0.085</td><td>5.50</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>python-io</td><td>serial</td><td>2</td><td>603.840</td><td>1615.50</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>2</td><td>600.060</td><td>1206.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>vim</td><td>compile</td><td>3</td><td>42.353</td><td>1141.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>vim</td><td>test</td><td>3</td><td>23.430</td><td>4610.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>git</td><td>compile</td><td>3</td><td>61.560</td><td>2713.67</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>cpython</td><td>compile</td><td>3</td><td>148.633</td><td>3033.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+</tbody></table></div>
+<h4>ピークメモリ</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">反復</th><th scope="col">負荷 RSS MiB</th><th scope="col">S1 footprint MiB</th></tr></thead><tbody>
+<tr><td>small</td><td>idle</td><td>5</td><td>44.188</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>write</td><td>5</td><td>45.188</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>5</td><td>45.203</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>stat</td><td>5</td><td>45.203</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>remove</td><td>5</td><td>45.203</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>serial</td><td>5</td><td>46.141</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>parallel</td><td>5</td><td>48.047</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>idle</td><td>3</td><td>43.719</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>write</td><td>3</td><td>42.703</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>3</td><td>43.719</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>stat</td><td>3</td><td>43.750</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>remove</td><td>3</td><td>43.750</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>serial</td><td>3</td><td>44.281</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>3</td><td>45.906</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>idle</td><td>3</td><td>40.531</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>write</td><td>3</td><td>41.281</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>3</td><td>41.281</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>stat</td><td>3</td><td>41.281</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>remove</td><td>3</td><td>41.281</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>serial</td><td>3</td><td>41.812</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>3</td><td>43.453</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>idle</td><td>2</td><td>40.297</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>write</td><td>2</td><td>40.031</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>2</td><td>40.328</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>stat</td><td>2</td><td>40.344</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>remove</td><td>2</td><td>40.344</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>serial</td><td>2</td><td>41.250</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>parallel</td><td>2</td><td>43.422</td><td class="missing">未導入</td></tr>
+<tr><td>python</td><td>idle</td><td>2</td><td>27.094</td><td class="missing">未導入</td></tr>
+<tr><td>python</td><td>serial</td><td>2</td><td>43.188</td><td class="missing">未導入</td></tr>
+<tr><td>python</td><td>parallel</td><td>2</td><td>129.266</td><td class="missing">未導入</td></tr>
+<tr><td>python-io</td><td>idle</td><td>2</td><td>26.953</td><td class="missing">未導入</td></tr>
+<tr><td>python-io</td><td>serial</td><td>2</td><td>77.406</td><td class="missing">未導入</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>2</td><td>422.078</td><td class="missing">未導入</td></tr>
+<tr><td>vim</td><td>compile</td><td>3</td><td>848.516</td><td class="missing">未導入</td></tr>
+<tr><td>vim</td><td>test</td><td>3</td><td>124.266</td><td class="missing">未導入</td></tr>
+<tr><td>git</td><td>compile</td><td>3</td><td>716.500</td><td class="missing">未導入</td></tr>
+<tr><td>cpython</td><td>compile</td><td>3</td><td>952.922</td><td class="missing">未導入</td></tr>
+</tbody></table></div>
+<h3>処理後の待機区間</h3>
+<h4>時間・CPU</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">反復</th><th scope="col">経過 s</th><th scope="col">Mac CPU s</th><th scope="col">負荷 CPU s</th><th scope="col">S1 CPU s</th></tr></thead><tbody>
+<tr><td>small</td><td>write</td><td>5</td><td>1.000</td><td>3.146</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>5</td><td>1.000</td><td>2.612</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>stat</td><td>5</td><td>1.000</td><td>3.184</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>remove</td><td>5</td><td>1.000</td><td>2.690</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>serial</td><td>5</td><td>1.000</td><td>0.242</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>parallel</td><td>5</td><td>1.000</td><td>0.318</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>write</td><td>3</td><td>1.000</td><td>4.367</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>3</td><td>1.000</td><td>4.050</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>stat</td><td>3</td><td>1.000</td><td>3.883</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>remove</td><td>3</td><td>1.000</td><td>3.440</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>serial</td><td>3</td><td>1.000</td><td>1.310</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>3</td><td>1.000</td><td>0.327</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>write</td><td>3</td><td>1.000</td><td>4.400</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>3</td><td>1.000</td><td>3.970</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>stat</td><td>3</td><td>1.000</td><td>3.953</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>remove</td><td>3</td><td>1.000</td><td>2.627</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>serial</td><td>3</td><td>1.000</td><td>0.183</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>3</td><td>1.000</td><td>0.127</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>write</td><td>2</td><td>3.000</td><td>12.145</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>2</td><td>3.000</td><td>12.150</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>stat</td><td>2</td><td>3.000</td><td>12.115</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>remove</td><td>2</td><td>3.000</td><td>10.985</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>serial</td><td>2</td><td>3.000</td><td>0.520</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>parallel</td><td>2</td><td>3.000</td><td>2.000</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>python</td><td>serial</td><td>2</td><td>3.000</td><td>0.835</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>python</td><td>parallel</td><td>2</td><td>3.000</td><td>0.830</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>python-io</td><td>serial</td><td>2</td><td>3.000</td><td>0.615</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>2</td><td>3.000</td><td>0.430</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>vim</td><td>compile</td><td>3</td><td>3.000</td><td>0.623</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>vim</td><td>test</td><td>3</td><td>3.000</td><td>0.497</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>git</td><td>compile</td><td>3</td><td>3.000</td><td>0.490</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+<tr><td>cpython</td><td>compile</td><td>3</td><td>3.000</td><td>1.027</td><td class="missing">対象外</td><td class="missing">未導入</td></tr>
+</tbody></table></div>
+<h4>ディスク I/O</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">反復</th><th scope="col">disk0 MB</th><th scope="col">disk0 転送</th><th scope="col">S1 読 MiB</th><th scope="col">S1 書 MiB</th></tr></thead><tbody>
+<tr><td>small</td><td>write</td><td>5</td><td>4.662</td><td>461.40</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>5</td><td>0.208</td><td>10.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>stat</td><td>5</td><td>2.790</td><td>92.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>remove</td><td>5</td><td>1.692</td><td>171.40</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>serial</td><td>5</td><td>0.046</td><td>1.60</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>small</td><td>parallel</td><td>5</td><td>0.266</td><td>16.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>write</td><td>3</td><td>5.953</td><td>52.67</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>3</td><td>5.920</td><td>368.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>stat</td><td>3</td><td>5.067</td><td>359.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>remove</td><td>3</td><td>3.240</td><td>382.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>serial</td><td>3</td><td>19.273</td><td>608.67</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>3</td><td>0.090</td><td>19.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>write</td><td>3</td><td>98.043</td><td>272.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>3</td><td>5.440</td><td>517.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>stat</td><td>3</td><td>0.000</td><td>0.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>remove</td><td>3</td><td>1.347</td><td>110.67</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>serial</td><td>3</td><td>0.013</td><td>1.67</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>3</td><td>0.007</td><td>0.67</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>write</td><td>2</td><td>0.025</td><td>2.50</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>2</td><td>0.015</td><td>1.50</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>stat</td><td>2</td><td>0.895</td><td>50.50</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>remove</td><td>2</td><td>8.285</td><td>643.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>serial</td><td>2</td><td>0.000</td><td>0.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>long</td><td>parallel</td><td>2</td><td>2.855</td><td>96.50</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>python</td><td>serial</td><td>2</td><td>0.050</td><td>1.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>python</td><td>parallel</td><td>2</td><td>0.000</td><td>0.00</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>python-io</td><td>serial</td><td>2</td><td>0.060</td><td>7.50</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>2</td><td>0.545</td><td>69.50</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>vim</td><td>compile</td><td>3</td><td>0.007</td><td>1.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>vim</td><td>test</td><td>3</td><td>0.017</td><td>1.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>git</td><td>compile</td><td>3</td><td>0.913</td><td>86.67</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+<tr><td>cpython</td><td>compile</td><td>3</td><td>2.563</td><td>106.33</td><td class="missing">未導入</td><td class="missing">未導入</td></tr>
+</tbody></table></div>
+<h3>処理中の差（導入後 − 導入前）</h3>
+<h4>時間・CPU</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">経過 s</th><th scope="col">Mac CPU s</th><th scope="col">負荷 CPU s</th><th scope="col">S1 CPU s</th></tr></thead><tbody>
+<tr><td>small</td><td>idle</td><td>+0.000</td><td>+2.564</td><td>+0.000</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>write</td><td>+0.403</td><td>+4.184</td><td>+0.391</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>+8.689</td><td>+41.126</td><td>+1.296</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>stat</td><td>-0.002</td><td>+0.562</td><td>-0.002</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>remove</td><td>+0.209</td><td>+1.672</td><td>+0.211</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>serial</td><td>+12.193</td><td>+24.268</td><td>+2.945</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>parallel</td><td>+2.734</td><td>+9.364</td><td>+0.893</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>idle</td><td>+0.000</td><td>+13.983</td><td>+0.002</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>write</td><td>+0.381</td><td>+2.697</td><td>+0.372</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>+0.666</td><td>+4.420</td><td>+0.568</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>stat</td><td>+0.166</td><td>+0.877</td><td>+0.165</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>remove</td><td>+0.406</td><td>+2.307</td><td>+0.394</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>serial</td><td>+5.149</td><td>+13.917</td><td>+1.271</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>+1.285</td><td>+6.257</td><td>+0.434</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>idle</td><td>+0.000</td><td>+0.430</td><td>+0.000</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>write</td><td>-0.046</td><td>+0.543</td><td>+0.186</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>+0.053</td><td>-0.237</td><td>+0.053</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>stat</td><td>+0.012</td><td>+0.320</td><td>+0.012</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>remove</td><td>+0.235</td><td>+1.340</td><td>+0.230</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>serial</td><td>+5.577</td><td>+10.277</td><td>+1.328</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>+1.212</td><td>+3.740</td><td>+0.424</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>idle</td><td>+0.000</td><td>+4.070</td><td>+0.004</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>write</td><td>+0.265</td><td>+2.405</td><td>+0.261</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>+7.443</td><td>+39.475</td><td>+1.180</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>stat</td><td>+0.020</td><td>+0.065</td><td>+0.020</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>remove</td><td>+0.341</td><td>+1.940</td><td>+0.340</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>serial</td><td>+101.233</td><td>+185.065</td><td>+24.055</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>parallel</td><td>+21.918</td><td>+65.730</td><td>+7.504</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>idle</td><td>-0.000</td><td>-0.325</td><td>+0.000</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>serial</td><td>+3.737</td><td>+21.660</td><td>+0.900</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>parallel</td><td>+0.461</td><td>+8.455</td><td>+2.619</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>idle</td><td>-0.000</td><td>+0.315</td><td>-0.000</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>serial</td><td>+5.438</td><td>+40.880</td><td>+2.067</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>+0.796</td><td>+15.545</td><td>+5.552</td><td class="missing">比較なし</td></tr>
+<tr><td>vim</td><td>compile</td><td>+0.951</td><td>+18.187</td><td>+2.397</td><td class="missing">比較なし</td></tr>
+<tr><td>vim</td><td>test</td><td>+0.403</td><td>+7.793</td><td>+0.225</td><td class="missing">比較なし</td></tr>
+<tr><td>git</td><td>compile</td><td>+2.409</td><td>+70.743</td><td>+7.330</td><td class="missing">比較なし</td></tr>
+<tr><td>cpython</td><td>compile</td><td>+3.913</td><td>+48.440</td><td>+5.942</td><td class="missing">比較なし</td></tr>
+</tbody></table></div>
+<h4>ディスク I/O</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">disk0 MB</th><th scope="col">disk0 転送</th><th scope="col">S1 読 MiB</th><th scope="col">S1 書 MiB</th></tr></thead><tbody>
+<tr><td>small</td><td>idle</td><td>-5.896</td><td>-158.600</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>write</td><td>+12.002</td><td>+550.200</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>+79.120</td><td>+2437.800</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>stat</td><td>-0.156</td><td>+102.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>remove</td><td>+5.566</td><td>-154.600</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>serial</td><td>+206.468</td><td>+3860.800</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>parallel</td><td>+22.470</td><td>+1296.800</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>idle</td><td>+94.723</td><td>+3115.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>write</td><td>-12.073</td><td>+383.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>-4.343</td><td>-16.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>stat</td><td>+3.173</td><td>+48.667</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>remove</td><td>+3.377</td><td>+305.667</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>serial</td><td>-7.367</td><td>-179.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>+141.413</td><td>+2443.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>idle</td><td>+0.330</td><td>+23.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>write</td><td>+43.020</td><td>+406.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>-1.927</td><td>-166.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>stat</td><td>+0.093</td><td>+10.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>remove</td><td>+0.330</td><td>+49.667</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>serial</td><td>+11.283</td><td>+250.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>+6.563</td><td>+95.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>idle</td><td>+12.065</td><td>+884.500</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>write</td><td>+3.275</td><td>-612.500</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>+0.795</td><td>+28.500</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>stat</td><td>+4.260</td><td>+231.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>remove</td><td>+6.145</td><td>-0.500</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>serial</td><td>+135.425</td><td>+3561.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>parallel</td><td>+67.570</td><td>+1042.500</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>idle</td><td>+4.705</td><td>+107.500</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>serial</td><td>+21.920</td><td>+426.500</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>parallel</td><td>+2.020</td><td>+82.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>idle</td><td>+1.055</td><td>-1.500</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>serial</td><td>+54.360</td><td>+1276.500</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>+108.220</td><td>+1343.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>vim</td><td>compile</td><td>+295.543</td><td>+3663.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>vim</td><td>test</td><td>+60.160</td><td>+1374.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>git</td><td>compile</td><td>+361.750</td><td>+3734.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>cpython</td><td>compile</td><td>+224.047</td><td>+1072.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+</tbody></table></div>
+<h4>ピークメモリ</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">負荷 RSS MiB</th><th scope="col">S1 footprint MiB</th></tr></thead><tbody>
+<tr><td>small</td><td>idle</td><td>-0.250</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>write</td><td>-0.172</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>-0.188</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>stat</td><td>-0.188</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>remove</td><td>-0.188</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>serial</td><td>-0.172</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>parallel</td><td>-1.594</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>idle</td><td>-0.062</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>write</td><td>+0.672</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>-0.047</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>stat</td><td>-0.047</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>remove</td><td>-0.031</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>serial</td><td>+0.406</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>-0.656</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>idle</td><td>-0.516</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>write</td><td>+0.391</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>+0.391</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>stat</td><td>+0.391</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>remove</td><td>+0.391</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>serial</td><td>+0.812</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>-0.359</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>idle</td><td>-0.016</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>write</td><td>+0.031</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>+0.094</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>stat</td><td>+0.078</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>remove</td><td>+0.094</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>serial</td><td>+0.562</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>parallel</td><td>-1.203</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>idle</td><td>+0.172</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>serial</td><td>+0.062</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>parallel</td><td>+21.703</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>idle</td><td>+0.359</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>serial</td><td>+0.344</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>+8.109</td><td class="missing">比較なし</td></tr>
+<tr><td>vim</td><td>compile</td><td>-58.797</td><td class="missing">比較なし</td></tr>
+<tr><td>vim</td><td>test</td><td>+0.062</td><td class="missing">比較なし</td></tr>
+<tr><td>git</td><td>compile</td><td>+8.703</td><td class="missing">比較なし</td></tr>
+<tr><td>cpython</td><td>compile</td><td>-13.281</td><td class="missing">比較なし</td></tr>
+</tbody></table></div>
+<h3>処理後の差（導入後 − 導入前）</h3>
+<h4>時間・CPU</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">経過 s</th><th scope="col">Mac CPU s</th><th scope="col">負荷 CPU s</th><th scope="col">S1 CPU s</th></tr></thead><tbody>
+<tr><td>small</td><td>write</td><td>+0.000</td><td>+1.440</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>+0.000</td><td>+1.528</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>stat</td><td>+0.000</td><td>+0.458</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>remove</td><td>+0.000</td><td>+0.696</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>serial</td><td>+0.000</td><td>+0.746</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>parallel</td><td>+0.000</td><td>-0.030</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>write</td><td>+0.000</td><td>-0.140</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>+0.000</td><td>+0.353</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>stat</td><td>+0.000</td><td>+0.763</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>remove</td><td>+0.000</td><td>+0.150</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>serial</td><td>+0.000</td><td>+0.457</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>+0.000</td><td>+0.593</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>write</td><td>+0.000</td><td>-0.543</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>+0.000</td><td>+0.047</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>stat</td><td>+0.000</td><td>+0.323</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>remove</td><td>+0.000</td><td>+0.513</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>serial</td><td>+0.000</td><td>+0.297</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>+0.000</td><td>+0.113</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>write</td><td>+0.000</td><td>+0.265</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>+0.000</td><td>+0.675</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>stat</td><td>+0.000</td><td>+0.800</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>remove</td><td>+0.000</td><td>+1.605</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>serial</td><td>+0.000</td><td>+0.130</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>parallel</td><td>+0.000</td><td>-0.400</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>serial</td><td>+0.000</td><td>-0.140</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>parallel</td><td>+0.000</td><td>-0.210</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>serial</td><td>+0.000</td><td>-0.125</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>+0.000</td><td>+2.690</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>vim</td><td>compile</td><td>+0.000</td><td>+3.100</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>vim</td><td>test</td><td>+0.000</td><td>+3.787</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>git</td><td>compile</td><td>+0.000</td><td>+8.873</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>cpython</td><td>compile</td><td>+0.000</td><td>+1.267</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+</tbody></table></div>
+<h4>ディスク I/O</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">disk0 MB</th><th scope="col">disk0 転送</th><th scope="col">S1 読 MiB</th><th scope="col">S1 書 MiB</th></tr></thead><tbody>
+<tr><td>small</td><td>write</td><td>+4.644</td><td>-85.400</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>read (warm)</td><td>+3.270</td><td>+195.600</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>stat</td><td>-2.226</td><td>-43.800</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>remove</td><td>-0.824</td><td>-27.800</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>serial</td><td>+0.330</td><td>+59.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>parallel</td><td>-0.140</td><td>+1.600</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>write</td><td>-5.387</td><td>+2.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td>-0.090</td><td>-227.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>stat</td><td>-4.640</td><td>-337.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>remove</td><td>+11.097</td><td>+208.667</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>serial</td><td>-8.733</td><td>-304.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>parallel</td><td>+3.333</td><td>+179.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>write</td><td>-38.223</td><td>+20.667</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td>-4.563</td><td>-507.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>stat</td><td>+1.307</td><td>+158.667</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>remove</td><td>+6.400</td><td>+317.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>serial</td><td>+0.370</td><td>+61.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>parallel</td><td>+0.597</td><td>+115.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>write</td><td>+6.950</td><td>+589.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>read (warm)</td><td>+1.815</td><td>+240.500</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>stat</td><td>+3.770</td><td>+311.500</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>remove</td><td>+2.735</td><td>+206.500</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>serial</td><td>+2.325</td><td>+78.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>parallel</td><td>+6.350</td><td>+115.500</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>serial</td><td>+2.505</td><td>+106.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>parallel</td><td>+0.035</td><td>+5.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>serial</td><td>+0.000</td><td>-5.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>parallel</td><td>+5.680</td><td>-19.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>vim</td><td>compile</td><td>+15.873</td><td>+471.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>vim</td><td>test</td><td>+11.827</td><td>+194.000</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>git</td><td>compile</td><td>+5.627</td><td>+312.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>cpython</td><td>compile</td><td>-2.423</td><td>-82.333</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+</tbody></table></div>
+<h4>ピークメモリ</h4>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">設定</th><th scope="col">ケース</th><th scope="col">負荷 RSS MiB</th><th scope="col">S1 footprint MiB</th></tr></thead><tbody>
+<tr><td>small</td><td>write</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>read (warm)</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>stat</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>remove</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>serial</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>small</td><td>parallel</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>write</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>read (warm)</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>stat</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>remove</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>serial</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>fsync</td><td>parallel</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>write</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>read (warm)</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>stat</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>remove</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>serial</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>bulk</td><td>parallel</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>write</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>read (warm)</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>stat</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>remove</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>serial</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>long</td><td>parallel</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>serial</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python</td><td>parallel</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>serial</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>python-io</td><td>parallel</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>vim</td><td>compile</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>vim</td><td>test</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>git</td><td>compile</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+<tr><td>cpython</td><td>compile</td><td class="missing">比較なし</td><td class="missing">比較なし</td></tr>
+</tbody></table></div></main>

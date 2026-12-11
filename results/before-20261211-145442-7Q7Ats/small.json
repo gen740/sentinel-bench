@@ -1,0 +1,2376 @@
+{
+  "schema": 1,
+  "metadata": {
+    "label": "before-small",
+    "utc": "2026-12-11T05:56:11.084+00:00",
+    "system": "Darwin",
+    "started_at": {
+      "utc": "2026-12-11T05:54:43.030+00:00",
+      "local": "2026-12-11T14:54:43.030+09:00"
+    },
+    "ended_at": {
+      "utc": "2026-12-11T05:56:11.084+00:00",
+      "local": "2026-12-11T14:56:11.084+09:00"
+    },
+    "release": "27.2.0",
+    "machine": "arm64",
+    "macos": "27.2.1",
+    "python": "3.14.10",
+    "measurement_version": 3,
+    "logical_cpu_count": 14,
+    "work_dir": "/Users/gen/repos/sentinel-bench"
+  },
+  "config": {
+    "files": 4096,
+    "file_kib": 4,
+    "fsync": false,
+    "spawns": 2000,
+    "jobs": 8,
+    "spawn_kind": "true",
+    "only": "all",
+    "runs": 5,
+    "settle": 1,
+    "idle_seconds": 2,
+    "disk": "disk0",
+    "write_batches": 5,
+    "read_batches": 18,
+    "stat_batches": 130
+  },
+  "rows": [
+    {
+      "case": "idle",
+      "iteration": 1,
+      "seconds": 2.005059375000002,
+      "units": null,
+      "unit": null,
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:54:43.055+00:00",
+        "local": "2026-12-11T14:54:43.055+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:54:45.060+00:00",
+        "local": "2026-12-11T14:54:45.060+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 1.17,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004185833000008188,
+            "agent_endpoints": 0.020636708999987263,
+            "total": 0.024887250000006134
+          },
+          "end": {
+            "host_disk_start_to_end": 0.012228917000001616,
+            "agent_endpoints": 0.03086125000000095,
+            "total": 0.043092333000004146
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 287,
+          "mb": 1.6499999999996362
+        },
+        "device_error": null
+      },
+      "tail_seconds": 0,
+      "tail": null,
+      "workload_cpu_seconds": 0.002234,
+      "peak_tree_rss_kib": 27600.0,
+      "rss_samples": 8,
+      "memory_sampler_cpu_seconds": 0.0022075000000000003,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_write",
+      "iteration": 1,
+      "seconds": 1.1986415420000043,
+      "units": 83886080,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:54:45.146+00:00",
+        "local": "2026-12-11T14:54:45.146+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:54:46.345+00:00",
+        "local": "2026-12-11T14:54:46.345+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 5.47,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0049134169999973665,
+            "agent_endpoints": 0.021246000000004983,
+            "total": 0.02624079199999585
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004311000000001286,
+            "agent_endpoints": 0.019512207999994757,
+            "total": 0.02382516699999826
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 22286,
+          "mb": 88.5600000000004
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.12,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004311000000001286,
+            "agent_endpoints": 0.019512207999994757,
+            "total": 0.02382516699999826
+          },
+          "end": {
+            "host_disk_start_to_end": 0.023596083000001045,
+            "agent_endpoints": 0.03476570799999479,
+            "total": 0.05836437499999647
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 2,
+          "mb": 0.010000000000218279
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.1917980000000001,
+      "peak_tree_rss_kib": 42576.0,
+      "rss_samples": 5,
+      "memory_sampler_cpu_seconds": 0.000490834,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_read_warm",
+      "iteration": 1,
+      "seconds": 1.015275041999999,
+      "units": 301989888,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:54:47.462+00:00",
+        "local": "2026-12-11T14:54:47.462+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:54:48.477+00:00",
+        "local": "2026-12-11T14:54:48.477+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 5.07,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004880958000001101,
+            "agent_endpoints": 0.02413425000000302,
+            "total": 0.029082250000001864
+          },
+          "end": {
+            "host_disk_start_to_end": 0.0042754159999987,
+            "agent_endpoints": 0.01949408400000152,
+            "total": 0.02377149999999517
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 617,
+          "mb": 3.7600000000002183
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.18,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0042754159999987,
+            "agent_endpoints": 0.01949408400000152,
+            "total": 0.02377149999999517
+          },
+          "end": {
+            "host_disk_start_to_end": 0.021466499999988287,
+            "agent_endpoints": 0.03505162500000836,
+            "total": 0.0565208749999897
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 47,
+          "mb": 1.0200000000004366
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.015259,
+      "peak_tree_rss_kib": 44368.0,
+      "rss_samples": 4,
+      "memory_sampler_cpu_seconds": 0.000318958,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_stat",
+      "iteration": 1,
+      "seconds": 0.6927203749999933,
+      "units": 532480,
+      "unit": "stat calls",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:54:49.592+00:00",
+        "local": "2026-12-11T14:54:49.592+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:54:50.285+00:00",
+        "local": "2026-12-11T14:54:50.285+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 3.47,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004944833999999787,
+            "agent_endpoints": 0.024187458000000106,
+            "total": 0.029205334000010907
+          },
+          "end": {
+            "host_disk_start_to_end": 0.0043184169999932465,
+            "agent_endpoints": 0.018996208000004344,
+            "total": 0.023316291999989858
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 142,
+          "mb": 4.469999999999345
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.32,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0043184169999932465,
+            "agent_endpoints": 0.018996208000004344,
+            "total": 0.023316291999989858
+          },
+          "end": {
+            "host_disk_start_to_end": 0.01960500000001275,
+            "agent_endpoints": 0.03404233399999157,
+            "total": 0.053649709000012535
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 449,
+          "mb": 5.579999999999927
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.6927890000000003,
+      "peak_tree_rss_kib": 44384.0,
+      "rss_samples": 3,
+      "memory_sampler_cpu_seconds": 0.00016475,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_remove",
+      "iteration": 1,
+      "seconds": 1.098210999999992,
+      "units": 20480,
+      "unit": "files",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:54:51.397+00:00",
+        "local": "2026-12-11T14:54:51.397+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:54:52.496+00:00",
+        "local": "2026-12-11T14:54:52.496+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 5.49,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005165292000000932,
+            "agent_endpoints": 0.024722208000000023,
+            "total": 0.02996362500000771
+          },
+          "end": {
+            "host_disk_start_to_end": 0.0043058339999930695,
+            "agent_endpoints": 0.019245458000000326,
+            "total": 0.023553208999999242
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 21,
+          "mb": 0.22000000000025466
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.11,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0043058339999930695,
+            "agent_endpoints": 0.019245458000000326,
+            "total": 0.023553208999999242
+          },
+          "end": {
+            "host_disk_start_to_end": 0.020549916999996753,
+            "agent_endpoints": 0.03316520799999978,
+            "total": 0.053717792000000486
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 3,
+          "mb": 0.02999999999974534
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.096969,
+      "peak_tree_rss_kib": 44400.0,
+      "rss_samples": 5,
+      "memory_sampler_cpu_seconds": 0.000342583,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_serial",
+      "iteration": 1,
+      "seconds": 3.3115575419999885,
+      "units": 2000,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:54:53.607+00:00",
+        "local": "2026-12-11T14:54:53.607+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:54:56.919+00:00",
+        "local": "2026-12-11T14:54:56.919+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 6.9,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004855000000006271,
+            "agent_endpoints": 0.02371754199999998,
+            "total": 0.02865212499999359
+          },
+          "end": {
+            "host_disk_start_to_end": 0.003819875000004913,
+            "agent_endpoints": 0.018911083999995526,
+            "total": 0.022732583999996336
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 239,
+          "mb": 2.0299999999997453
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.35,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.003819875000004913,
+            "agent_endpoints": 0.018911083999995526,
+            "total": 0.022732583999996336
+          },
+          "end": {
+            "host_disk_start_to_end": 0.01934049999999843,
+            "agent_endpoints": 0.03257308400000625,
+            "total": 0.05191650000000436
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 2.598883,
+      "peak_tree_rss_kib": 45184.0,
+      "rss_samples": 14,
+      "memory_sampler_cpu_seconds": 0.002904541,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_parallel",
+      "iteration": 1,
+      "seconds": 1.754529833999996,
+      "units": 2000,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:54:58.027+00:00",
+        "local": "2026-12-11T14:54:58.027+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:54:59.782+00:00",
+        "local": "2026-12-11T14:54:59.782+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 5.08,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005128874999996924,
+            "agent_endpoints": 0.023491540999998506,
+            "total": 0.02869508300000234
+          },
+          "end": {
+            "host_disk_start_to_end": 0.0038910420000064505,
+            "agent_endpoints": 0.018891541999991546,
+            "total": 0.022787792000002582
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 5,
+          "mb": 0.03999999999996362
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.28,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0038910420000064505,
+            "agent_endpoints": 0.018891541999991546,
+            "total": 0.022787792000002582
+          },
+          "end": {
+            "host_disk_start_to_end": 0.01330174999999656,
+            "agent_endpoints": 0.02957145799999239,
+            "total": 0.042876291999988325
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 5,
+          "mb": 0.030000000000654836
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 3.56222,
+      "peak_tree_rss_kib": 46752.0,
+      "rss_samples": 7,
+      "memory_sampler_cpu_seconds": 0.0037897919999999997,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "idle",
+      "iteration": 2,
+      "seconds": 2.005059665999994,
+      "units": null,
+      "unit": null,
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:00.885+00:00",
+        "local": "2026-12-11T14:55:00.885+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:02.890+00:00",
+        "local": "2026-12-11T14:55:02.890+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 0.36,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005420874999998659,
+            "agent_endpoints": 0.022203583000006688,
+            "total": 0.027695917000002623
+          },
+          "end": {
+            "host_disk_start_to_end": 0.012093415999999024,
+            "agent_endpoints": 0.02937712499999634,
+            "total": 0.04147295799999995
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 4,
+          "mb": 0.06999999999970896
+        },
+        "device_error": null
+      },
+      "tail_seconds": 0,
+      "tail": null,
+      "workload_cpu_seconds": 0.002100000000000435,
+      "peak_tree_rss_kib": 44736.0,
+      "rss_samples": 8,
+      "memory_sampler_cpu_seconds": 0.0019828750000000003,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_serial",
+      "iteration": 2,
+      "seconds": 3.3857778750000165,
+      "units": 2000,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:02.960+00:00",
+        "local": "2026-12-11T14:55:02.960+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:06.346+00:00",
+        "local": "2026-12-11T14:55:06.346+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 3.96,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004845334000009416,
+            "agent_endpoints": 0.023060333000003652,
+            "total": 0.027985584000006725
+          },
+          "end": {
+            "host_disk_start_to_end": 0.0037331659999892963,
+            "agent_endpoints": 0.01857520900000509,
+            "total": 0.022310082999979386
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 285,
+          "mb": 4.489999999999782
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.2,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0037331659999892963,
+            "agent_endpoints": 0.01857520900000509,
+            "total": 0.022310082999979386
+          },
+          "end": {
+            "host_disk_start_to_end": 0.01921741699999302,
+            "agent_endpoints": 0.03179766700000641,
+            "total": 0.05101870900000449
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 2.6917209999999994,
+      "peak_tree_rss_kib": 45728.0,
+      "rss_samples": 14,
+      "memory_sampler_cpu_seconds": 0.002770625,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_parallel",
+      "iteration": 2,
+      "seconds": 1.7904706670000223,
+      "units": 2000,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:07.453+00:00",
+        "local": "2026-12-11T14:55:07.453+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:09.244+00:00",
+        "local": "2026-12-11T14:55:09.244+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 4.75,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005333041000000094,
+            "agent_endpoints": 0.022539167000019233,
+            "total": 0.027951083000004928
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004034041000011257,
+            "agent_endpoints": 0.018817374999997583,
+            "total": 0.02285683300002006
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.15,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004034041000011257,
+            "agent_endpoints": 0.018817374999997583,
+            "total": 0.02285683300002006
+          },
+          "end": {
+            "host_disk_start_to_end": 0.01769545900000935,
+            "agent_endpoints": 0.030538707999994585,
+            "total": 0.048237499999999045
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 66,
+          "mb": 1.1900000000005093
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 3.550573,
+      "peak_tree_rss_kib": 47936.0,
+      "rss_samples": 5,
+      "memory_sampler_cpu_seconds": 0.0059764169999999995,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_write",
+      "iteration": 2,
+      "seconds": 1.2100340000000074,
+      "units": 83886080,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:10.366+00:00",
+        "local": "2026-12-11T14:55:10.366+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:11.576+00:00",
+        "local": "2026-12-11T14:55:11.576+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 6.13,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.00518629100000112,
+            "agent_endpoints": 0.02058116700001733,
+            "total": 0.025831708000026765
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004229624999993575,
+            "agent_endpoints": 0.020626041000014084,
+            "total": 0.02485791600000198
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 22294,
+          "mb": 88.5
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.15,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004229624999993575,
+            "agent_endpoints": 0.020626041000014084,
+            "total": 0.02485791600000198
+          },
+          "end": {
+            "host_disk_start_to_end": 0.022123042000004034,
+            "agent_endpoints": 0.035174957999998924,
+            "total": 0.05730133399998749
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.2037359999999993,
+      "peak_tree_rss_kib": 42960.0,
+      "rss_samples": 5,
+      "memory_sampler_cpu_seconds": 0.000491083,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_read_warm",
+      "iteration": 2,
+      "seconds": 0.9929592919999948,
+      "units": 301989888,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:12.693+00:00",
+        "local": "2026-12-11T14:55:12.693+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:13.686+00:00",
+        "local": "2026-12-11T14:55:13.686+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 4.95,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005174708999987843,
+            "agent_endpoints": 0.023997375000021748,
+            "total": 0.02924583399999392
+          },
+          "end": {
+            "host_disk_start_to_end": 0.00417241700000659,
+            "agent_endpoints": 0.019118417000015597,
+            "total": 0.02329320900000198
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 5,
+          "mb": 0.03999999999996362
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.12,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.00417241700000659,
+            "agent_endpoints": 0.019118417000015597,
+            "total": 0.02329320900000198
+          },
+          "end": {
+            "host_disk_start_to_end": 0.02338637500000118,
+            "agent_endpoints": 0.03485225000000014,
+            "total": 0.0582413329999838
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.9930580000000013,
+      "peak_tree_rss_kib": 44768.0,
+      "rss_samples": 4,
+      "memory_sampler_cpu_seconds": 0.000336875,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_stat",
+      "iteration": 2,
+      "seconds": 0.6788472920000004,
+      "units": 532480,
+      "unit": "stat calls",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:14.802+00:00",
+        "local": "2026-12-11T14:55:14.802+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:15.481+00:00",
+        "local": "2026-12-11T14:55:15.481+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 3.41,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004877749999991465,
+            "agent_endpoints": 0.024312167000005047,
+            "total": 0.029262249999987944
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004100459000000001,
+            "agent_endpoints": 0.018978000000004158,
+            "total": 0.023080875000005108
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 5,
+          "mb": 0.02999999999974534
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.15,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004100459000000001,
+            "agent_endpoints": 0.018978000000004158,
+            "total": 0.023080875000005108
+          },
+          "end": {
+            "host_disk_start_to_end": 0.02445266699999138,
+            "agent_endpoints": 0.03507433300001139,
+            "total": 0.05953004200000578
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.6788709999999973,
+      "peak_tree_rss_kib": 44768.0,
+      "rss_samples": 3,
+      "memory_sampler_cpu_seconds": 0.000135125,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_remove",
+      "iteration": 2,
+      "seconds": 0.9131585840000014,
+      "units": 20480,
+      "unit": "files",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:16.598+00:00",
+        "local": "2026-12-11T14:55:16.598+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:17.511+00:00",
+        "local": "2026-12-11T14:55:17.511+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 4.59,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005023166999990281,
+            "agent_endpoints": 0.02381233299999508,
+            "total": 0.028901499999989255
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004148915999991232,
+            "agent_endpoints": 0.01890204200000767,
+            "total": 0.023053290999996534
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 22,
+          "mb": 0.1999999999998181
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.04,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004148915999991232,
+            "agent_endpoints": 0.01890204200000767,
+            "total": 0.023053290999996534
+          },
+          "end": {
+            "host_disk_start_to_end": 0.020744500000006383,
+            "agent_endpoints": 0.030904582999994545,
+            "total": 0.051651917000015146
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 25,
+          "mb": 1.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.9123040000000024,
+      "peak_tree_rss_kib": 44768.0,
+      "rss_samples": 4,
+      "memory_sampler_cpu_seconds": 0.000267041,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "idle",
+      "iteration": 3,
+      "seconds": 2.005072708,
+      "units": null,
+      "unit": null,
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:18.622+00:00",
+        "local": "2026-12-11T14:55:18.622+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:20.627+00:00",
+        "local": "2026-12-11T14:55:20.627+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 6.83,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005554125000003296,
+            "agent_endpoints": 0.022137499999985266,
+            "total": 0.027769290999998475
+          },
+          "end": {
+            "host_disk_start_to_end": 0.01625641700002234,
+            "agent_endpoints": 0.03344554099999186,
+            "total": 0.04970454200000063
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 1381,
+          "mb": 20.340000000000146
+        },
+        "device_error": null
+      },
+      "tail_seconds": 0,
+      "tail": null,
+      "workload_cpu_seconds": 0.0025060000000003413,
+      "peak_tree_rss_kib": 44784.0,
+      "rss_samples": 8,
+      "memory_sampler_cpu_seconds": 0.0024111249999999996,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_write",
+      "iteration": 3,
+      "seconds": 1.2329463749999832,
+      "units": 83886080,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:20.722+00:00",
+        "local": "2026-12-11T14:55:20.722+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:21.955+00:00",
+        "local": "2026-12-11T14:55:21.955+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 5.29,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004578708999986247,
+            "agent_endpoints": 0.020882499999999027,
+            "total": 0.02552991700000007
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004299333000005845,
+            "agent_endpoints": 0.018496083999991697,
+            "total": 0.02279762499998128
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 22395,
+          "mb": 90.81999999999971
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 3.98,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004299333000005845,
+            "agent_endpoints": 0.018496083999991697,
+            "total": 0.02279762499998128
+          },
+          "end": {
+            "host_disk_start_to_end": 0.02239954199998806,
+            "agent_endpoints": 0.03305620800000497,
+            "total": 0.05545887499999935
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 597,
+          "mb": 3.480000000000473
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.223589999999998,
+      "peak_tree_rss_kib": 42784.0,
+      "rss_samples": 5,
+      "memory_sampler_cpu_seconds": 0.000500625,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_read_warm",
+      "iteration": 3,
+      "seconds": 0.8761002079999969,
+      "units": 301989888,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:23.069+00:00",
+        "local": "2026-12-11T14:55:23.069+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:23.945+00:00",
+        "local": "2026-12-11T14:55:23.945+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 2.84,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005131624999989981,
+            "agent_endpoints": 0.02467749999999569,
+            "total": 0.02988112500000284
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004529958000006218,
+            "agent_endpoints": 0.018195375000004788,
+            "total": 0.022727166999999326
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 2.88,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004529958000006218,
+            "agent_endpoints": 0.018195375000004788,
+            "total": 0.022727166999999326
+          },
+          "end": {
+            "host_disk_start_to_end": 0.022946458000006942,
+            "agent_endpoints": 0.034409333000013476,
+            "total": 0.05735875000002011
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.876336000000002,
+      "peak_tree_rss_kib": 44784.0,
+      "rss_samples": 4,
+      "memory_sampler_cpu_seconds": 0.000341958,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_stat",
+      "iteration": 3,
+      "seconds": 0.6643335830000012,
+      "units": 532480,
+      "unit": "stat calls",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:25.060+00:00",
+        "local": "2026-12-11T14:55:25.060+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:25.724+00:00",
+        "local": "2026-12-11T14:55:25.724+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 2.12,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004930666999996447,
+            "agent_endpoints": 0.024171875000007503,
+            "total": 0.029174667000006593
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004503416999995125,
+            "agent_endpoints": 0.021499167000001762,
+            "total": 0.026005041999979994
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.1,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004503416999995125,
+            "agent_endpoints": 0.021499167000001762,
+            "total": 0.026005041999979994
+          },
+          "end": {
+            "host_disk_start_to_end": 0.017011832999997978,
+            "agent_endpoints": 0.03506704200000854,
+            "total": 0.052081833000016786
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 1,
+          "mb": 0.03999999999996362
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.6644509999999997,
+      "peak_tree_rss_kib": 44832.0,
+      "rss_samples": 3,
+      "memory_sampler_cpu_seconds": 0.000171417,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_remove",
+      "iteration": 3,
+      "seconds": 0.9025395419999995,
+      "units": 20480,
+      "unit": "files",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:26.835+00:00",
+        "local": "2026-12-11T14:55:26.835+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:27.737+00:00",
+        "local": "2026-12-11T14:55:27.737+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 4.48,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004744625000000724,
+            "agent_endpoints": 0.022251084000004084,
+            "total": 0.02706720899999482
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004147832999990442,
+            "agent_endpoints": 0.01888908400002265,
+            "total": 0.02303908299998625
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 19,
+          "mb": 0.1499999999996362
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 1.69,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004147832999990442,
+            "agent_endpoints": 0.01888908400002265,
+            "total": 0.02303908299998625
+          },
+          "end": {
+            "host_disk_start_to_end": 0.017141041000002133,
+            "agent_endpoints": 0.033391749999992726,
+            "total": 0.05053529100001697
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 7,
+          "mb": 0.06000000000040018
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.9005369999999999,
+      "peak_tree_rss_kib": 44848.0,
+      "rss_samples": 4,
+      "memory_sampler_cpu_seconds": 0.00029395800000000003,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_serial",
+      "iteration": 3,
+      "seconds": 3.318499332999977,
+      "units": 2000,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:28.844+00:00",
+        "local": "2026-12-11T14:55:28.844+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:32.162+00:00",
+        "local": "2026-12-11T14:55:32.162+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 5.88,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004561582999997427,
+            "agent_endpoints": 0.02265570800000205,
+            "total": 0.027282249999984742
+          },
+          "end": {
+            "host_disk_start_to_end": 0.00403870799999595,
+            "agent_endpoints": 0.01822766700001921,
+            "total": 0.02226833299999953
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 6,
+          "mb": 0.06999999999970896
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.25,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.00403870799999595,
+            "agent_endpoints": 0.01822766700001921,
+            "total": 0.02226833299999953
+          },
+          "end": {
+            "host_disk_start_to_end": 0.0151004169999851,
+            "agent_endpoints": 0.026310999999992646,
+            "total": 0.041416999999995596
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 7,
+          "mb": 0.22000000000025466
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 2.629890999999997,
+      "peak_tree_rss_kib": 45504.0,
+      "rss_samples": 14,
+      "memory_sampler_cpu_seconds": 0.002691041,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_parallel",
+      "iteration": 3,
+      "seconds": 1.7852895839999974,
+      "units": 2000,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:33.258+00:00",
+        "local": "2026-12-11T14:55:33.258+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:35.044+00:00",
+        "local": "2026-12-11T14:55:35.044+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 4.73,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004553041999997731,
+            "agent_endpoints": 0.022095041000000037,
+            "total": 0.026720417000007046
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004047040999978435,
+            "agent_endpoints": 0.019090209000012237,
+            "total": 0.023139165999992883
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.33,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004047040999978435,
+            "agent_endpoints": 0.019090209000012237,
+            "total": 0.023139165999992883
+          },
+          "end": {
+            "host_disk_start_to_end": 0.018794000000013966,
+            "agent_endpoints": 0.03585604099998818,
+            "total": 0.054652875000016365
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 4,
+          "mb": 0.06999999999970896
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 3.5043510000000033,
+      "peak_tree_rss_kib": 47088.0,
+      "rss_samples": 6,
+      "memory_sampler_cpu_seconds": 0.003646,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "idle",
+      "iteration": 4,
+      "seconds": 2.0050691250000057,
+      "units": null,
+      "unit": null,
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:36.158+00:00",
+        "local": "2026-12-11T14:55:36.158+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:38.163+00:00",
+        "local": "2026-12-11T14:55:38.163+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 6.09,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0048298330000022816,
+            "agent_endpoints": 0.02292437500000233,
+            "total": 0.02782324999998309
+          },
+          "end": {
+            "host_disk_start_to_end": 0.019526416000019253,
+            "agent_endpoints": 0.03259262499997817,
+            "total": 0.05212162500001227
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 1466,
+          "mb": 48.57999999999993
+        },
+        "device_error": null
+      },
+      "tail_seconds": 0,
+      "tail": null,
+      "workload_cpu_seconds": 0.002736000000005845,
+      "peak_tree_rss_kib": 45024.0,
+      "rss_samples": 8,
+      "memory_sampler_cpu_seconds": 0.002603125,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_serial",
+      "iteration": 4,
+      "seconds": 3.42129641599999,
+      "units": 2000,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:38.245+00:00",
+        "local": "2026-12-11T14:55:38.245+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:41.667+00:00",
+        "local": "2026-12-11T14:55:41.667+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 3.98,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005269791999978679,
+            "agent_endpoints": 0.023682458000024553,
+            "total": 0.02903170899998031
+          },
+          "end": {
+            "host_disk_start_to_end": 0.003791500000005499,
+            "agent_endpoints": 0.018157166999998253,
+            "total": 0.02195087499998749
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 1,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.19,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.003791500000005499,
+            "agent_endpoints": 0.018157166999998253,
+            "total": 0.02195087499998749
+          },
+          "end": {
+            "host_disk_start_to_end": 0.01889358299999344,
+            "agent_endpoints": 0.031024958000017477,
+            "total": 0.04992091599999071
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 2.6954729999999927,
+      "peak_tree_rss_kib": 46016.0,
+      "rss_samples": 14,
+      "memory_sampler_cpu_seconds": 0.002842708,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_parallel",
+      "iteration": 4,
+      "seconds": 1.7775629589999937,
+      "units": 2000,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:42.772+00:00",
+        "local": "2026-12-11T14:55:42.772+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:44.549+00:00",
+        "local": "2026-12-11T14:55:44.549+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 4.96,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005197624999993877,
+            "agent_endpoints": 0.0224187919999963,
+            "total": 0.02769554200000357
+          },
+          "end": {
+            "host_disk_start_to_end": 0.0039874999999938154,
+            "agent_endpoints": 0.018593834000000697,
+            "total": 0.0225851250000062
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 56,
+          "mb": 0.31999999999970896
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.57,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0039874999999938154,
+            "agent_endpoints": 0.018593834000000697,
+            "total": 0.0225851250000062
+          },
+          "end": {
+            "host_disk_start_to_end": 0.01734879200000705,
+            "agent_endpoints": 0.03252245799998832,
+            "total": 0.04987383400001022
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 5,
+          "mb": 0.03999999999996362
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 3.571296000000004,
+      "peak_tree_rss_kib": 49200.0,
+      "rss_samples": 7,
+      "memory_sampler_cpu_seconds": 0.003044584,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_write",
+      "iteration": 4,
+      "seconds": 1.2531154579999964,
+      "units": 83886080,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:45.672+00:00",
+        "local": "2026-12-11T14:55:45.672+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:46.925+00:00",
+        "local": "2026-12-11T14:55:46.925+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 4.44,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.00448166600000377,
+            "agent_endpoints": 0.01991845899999589,
+            "total": 0.024462333000002445
+          },
+          "end": {
+            "host_disk_start_to_end": 0.0042584169999884125,
+            "agent_endpoints": 0.018257207999994307,
+            "total": 0.022517749999991565
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 22360,
+          "mb": 88.80000000000018
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.83,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0042584169999884125,
+            "agent_endpoints": 0.018257207999994307,
+            "total": 0.022517749999991565
+          },
+          "end": {
+            "host_disk_start_to_end": 0.01924145899999985,
+            "agent_endpoints": 0.03141416599999047,
+            "total": 0.050661666999985755
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 725,
+          "mb": 14.609999999999673
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.2440539999999913,
+      "peak_tree_rss_kib": 45232.0,
+      "rss_samples": 5,
+      "memory_sampler_cpu_seconds": 0.00047833299999999995,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_read_warm",
+      "iteration": 4,
+      "seconds": 0.8241479589999869,
+      "units": 301989888,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:48.030+00:00",
+        "local": "2026-12-11T14:55:48.030+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:48.855+00:00",
+        "local": "2026-12-11T14:55:48.855+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 0.95,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005025791999997864,
+            "agent_endpoints": 0.02190112499999941,
+            "total": 0.027003209000014294
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004696624999979804,
+            "agent_endpoints": 0.017800250000021833,
+            "total": 0.022501915999981748
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.15,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004696624999979804,
+            "agent_endpoints": 0.017800250000021833,
+            "total": 0.022501915999981748
+          },
+          "end": {
+            "host_disk_start_to_end": 0.019843459000014718,
+            "agent_endpoints": 0.030947749999995722,
+            "total": 0.05079679199999987
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.8243620000000007,
+      "peak_tree_rss_kib": 45232.0,
+      "rss_samples": 4,
+      "memory_sampler_cpu_seconds": 0.000333208,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_stat",
+      "iteration": 4,
+      "seconds": 0.6936357499999986,
+      "units": 532480,
+      "unit": "stat calls",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:49.961+00:00",
+        "local": "2026-12-11T14:55:49.961+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:50.655+00:00",
+        "local": "2026-12-11T14:55:50.655+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 1.15,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005035167000016827,
+            "agent_endpoints": 0.02231070799999202,
+            "total": 0.02742404200000692
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004942666999994572,
+            "agent_endpoints": 0.019501417000014953,
+            "total": 0.024449042000014742
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 6,
+          "mb": 0.03999999999996362
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 1.23,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004942666999994572,
+            "agent_endpoints": 0.019501417000014953,
+            "total": 0.024449042000014742
+          },
+          "end": {
+            "host_disk_start_to_end": 0.010589082999985067,
+            "agent_endpoints": 0.020621042000016132,
+            "total": 0.031212291999992203
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 10,
+          "mb": 8.329999999999927
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.6937540000000055,
+      "peak_tree_rss_kib": 45232.0,
+      "rss_samples": 3,
+      "memory_sampler_cpu_seconds": 0.000181625,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_remove",
+      "iteration": 4,
+      "seconds": 0.8799373749999972,
+      "units": 20480,
+      "unit": "files",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:51.740+00:00",
+        "local": "2026-12-11T14:55:51.740+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:52.620+00:00",
+        "local": "2026-12-11T14:55:52.620+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 5.2,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004129416000012043,
+            "agent_endpoints": 0.020452500000004648,
+            "total": 0.024641916000007313
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004509167000009029,
+            "agent_endpoints": 0.019611208000014813,
+            "total": 0.02412491700002306
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 2377,
+          "mb": 11.140000000000327
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 1.94,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004509167000009029,
+            "agent_endpoints": 0.019611208000014813,
+            "total": 0.02412491700002306
+          },
+          "end": {
+            "host_disk_start_to_end": 0.02189704099998835,
+            "agent_endpoints": 0.029650792000012416,
+            "total": 0.05155083299999319
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 816,
+          "mb": 7.269999999999527
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.8482050000000001,
+      "peak_tree_rss_kib": 45248.0,
+      "rss_samples": 4,
+      "memory_sampler_cpu_seconds": 0.000331375,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "idle",
+      "iteration": 5,
+      "seconds": 2.0050667089999763,
+      "units": null,
+      "unit": null,
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:53.732+00:00",
+        "local": "2026-12-11T14:55:53.732+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:55.737+00:00",
+        "local": "2026-12-11T14:55:55.737+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 0.48,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0050248750000037035,
+            "agent_endpoints": 0.02224970800000392,
+            "total": 0.02734420800001658
+          },
+          "end": {
+            "host_disk_start_to_end": 0.015241374999988011,
+            "agent_endpoints": 0.029164165999986835,
+            "total": 0.04441133299999933
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 36,
+          "mb": 0.13999999999941792
+        },
+        "device_error": null
+      },
+      "tail_seconds": 0,
+      "tail": null,
+      "workload_cpu_seconds": 0.0020389999999963493,
+      "peak_tree_rss_kib": 45248.0,
+      "rss_samples": 8,
+      "memory_sampler_cpu_seconds": 0.001901584,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_write",
+      "iteration": 5,
+      "seconds": 1.134968624999999,
+      "units": 83886080,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:55.827+00:00",
+        "local": "2026-12-11T14:55:55.827+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:56.962+00:00",
+        "local": "2026-12-11T14:55:56.962+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 3.62,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004683208000017203,
+            "agent_endpoints": 0.020629208999991988,
+            "total": 0.02539129199999479
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004281792000000451,
+            "agent_endpoints": 0.017933374999984153,
+            "total": 0.02222012499998982
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 23645,
+          "mb": 95.42000000000007
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 2.65,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004281792000000451,
+            "agent_endpoints": 0.017933374999984153,
+            "total": 0.02222012499998982
+          },
+          "end": {
+            "host_disk_start_to_end": 0.01594120900000462,
+            "agent_endpoints": 0.03365104100001304,
+            "total": 0.049594792000021926
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 983,
+          "mb": 5.210000000000036
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.1178619999999952,
+      "peak_tree_rss_kib": 46272.0,
+      "rss_samples": 5,
+      "memory_sampler_cpu_seconds": 0.000479,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_read_warm",
+      "iteration": 5,
+      "seconds": 0.8848561249999989,
+      "units": 301989888,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:55:58.068+00:00",
+        "local": "2026-12-11T14:55:58.068+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:55:58.953+00:00",
+        "local": "2026-12-11T14:55:58.953+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 2.12,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004669250000006286,
+            "agent_endpoints": 0.02363304200000016,
+            "total": 0.028386166999979423
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004056583999982877,
+            "agent_endpoints": 0.019113666000009744,
+            "total": 0.023172416999983625
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 3,
+          "mb": 0.020000000000436557
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 1.73,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004056583999982877,
+            "agent_endpoints": 0.019113666000009744,
+            "total": 0.023172416999983625
+          },
+          "end": {
+            "host_disk_start_to_end": 0.017559083999998393,
+            "agent_endpoints": 0.031190416000015375,
+            "total": 0.048752250000006825
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 3,
+          "mb": 0.019999999999527063
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.8850590000000054,
+      "peak_tree_rss_kib": 46288.0,
+      "rss_samples": 4,
+      "memory_sampler_cpu_seconds": 0.000308375,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_stat",
+      "iteration": 5,
+      "seconds": 0.6480357910000123,
+      "units": 532480,
+      "unit": "stat calls",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:56:00.057+00:00",
+        "local": "2026-12-11T14:56:00.057+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:56:00.705+00:00",
+        "local": "2026-12-11T14:56:00.705+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 1.68,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004734249999984286,
+            "agent_endpoints": 0.02202370800000608,
+            "total": 0.026832165999991275
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004036167000009527,
+            "agent_endpoints": 0.018516250000004675,
+            "total": 0.022555000000011205
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 15,
+          "mb": 0.11999999999989086
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 2.12,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004036167000009527,
+            "agent_endpoints": 0.018516250000004675,
+            "total": 0.022555000000011205
+          },
+          "end": {
+            "host_disk_start_to_end": 0.0266089589999865,
+            "agent_endpoints": 0.03572262500000534,
+            "total": 0.06233445899999879
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.648099000000002,
+      "peak_tree_rss_kib": 46288.0,
+      "rss_samples": 3,
+      "memory_sampler_cpu_seconds": 0.00011479200000000001,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_remove",
+      "iteration": 5,
+      "seconds": 0.8579568750000135,
+      "units": 20480,
+      "unit": "files",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:56:01.825+00:00",
+        "local": "2026-12-11T14:56:01.825+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:56:02.683+00:00",
+        "local": "2026-12-11T14:56:02.683+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 4.31,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.00496799999999098,
+            "agent_endpoints": 0.02427891700000373,
+            "total": 0.029330957999974316
+          },
+          "end": {
+            "host_disk_start_to_end": 0.004173333000011326,
+            "agent_endpoints": 0.01831729199997767,
+            "total": 0.022492666999994526
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 21,
+          "mb": 0.25
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 1.67,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004173333000011326,
+            "agent_endpoints": 0.01831729199997767,
+            "total": 0.022492666999994526
+          },
+          "end": {
+            "host_disk_start_to_end": 0.018270459000007122,
+            "agent_endpoints": 0.033454957999992985,
+            "total": 0.051727916999993795
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 6,
+          "mb": 0.1000000000003638
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.8565600000000018,
+      "peak_tree_rss_kib": 46288.0,
+      "rss_samples": 4,
+      "memory_sampler_cpu_seconds": 0.000310875,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_serial",
+      "iteration": 5,
+      "seconds": 3.357154500000007,
+      "units": 2000,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:56:03.790+00:00",
+        "local": "2026-12-11T14:56:03.790+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:56:07.147+00:00",
+        "local": "2026-12-11T14:56:07.147+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 6.52,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004751749999996946,
+            "agent_endpoints": 0.022864333000001125,
+            "total": 0.027690750000004982
+          },
+          "end": {
+            "host_disk_start_to_end": 0.003974166999995532,
+            "agent_endpoints": 0.01861704199998826,
+            "total": 0.02259504199997764
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 402,
+          "mb": 7.6599999999998545
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.22,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.003974166999995532,
+            "agent_endpoints": 0.01861704199998826,
+            "total": 0.02259504199997764
+          },
+          "end": {
+            "host_disk_start_to_end": 0.012660291000003099,
+            "agent_endpoints": 0.02693841699999666,
+            "total": 0.03960154099999613
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 1,
+          "mb": 0.010000000000218279
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 2.6367720000000006,
+      "peak_tree_rss_kib": 47248.0,
+      "rss_samples": 14,
+      "memory_sampler_cpu_seconds": 0.002818958,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_parallel",
+      "iteration": 5,
+      "seconds": 1.7584205420000103,
+      "units": 2000,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T05:56:08.242+00:00",
+        "local": "2026-12-11T14:56:08.242+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T05:56:10.001+00:00",
+        "local": "2026-12-11T14:56:10.001+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 4.8,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.004656707999998844,
+            "agent_endpoints": 0.022238291999997273,
+            "total": 0.02698487500001079
+          },
+          "end": {
+            "host_disk_start_to_end": 0.003794999999996662,
+            "agent_endpoints": 0.018564292000007754,
+            "total": 0.022361499999988155
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.26,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.003794999999996662,
+            "agent_endpoints": 0.018564292000007754,
+            "total": 0.022361499999988155
+          },
+          "end": {
+            "host_disk_start_to_end": 0.020882333000002973,
+            "agent_endpoints": 0.03154700000001753,
+            "total": 0.05243354200001704
+          }
+        },
+        "agent_status": "not running / no matching process",
+        "agent_processes": [],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 3.5453640000000064,
+      "peak_tree_rss_kib": 48496.0,
+      "rss_samples": 7,
+      "memory_sampler_cpu_seconds": 0.0030925,
+      "peak_sentineld_footprint_bytes": null
+    }
+  ]
+}

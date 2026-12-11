@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+/archive/
+/results/*
+!/results/before-20261211-145442-7Q7Ats/
+!/results/after-20261211-152136-DGHbak/
+!/results/vz-rg-20261211-194629/
+!/results/vz-vim-20261211-195619-IcPKrL/

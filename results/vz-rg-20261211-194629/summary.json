@@ -1,0 +1,68 @@
+{
+  "mac": {
+    "n": 6,
+    "disk_mb": 39.12,
+    "disk_transfers": 1532.5,
+    "disk_tail_mb": 39.125,
+    "disk_mb_all": [
+      55.68,
+      154.86,
+      188.82,
+      13.03,
+      12.54,
+      22.56
+    ],
+    "seconds": 10.858233603999906,
+    "host_seconds": 10.926484353999513,
+    "min_seconds": 10.53887825000129,
+    "max_seconds": 10.944031291999636
+  },
+  "guest_local": {
+    "n": 6,
+    "disk_mb": 4.98,
+    "disk_transfers": 175.0,
+    "disk_tail_mb": 5.455,
+    "disk_mb_all": [
+      5.36,
+      4.93,
+      2.37,
+      6.61,
+      0.0,
+      5.03
+    ],
+    "seconds": 0.21277674050001139,
+    "host_seconds": 0.30744599949957774,
+    "min_seconds": 0.18391591800001095,
+    "max_seconds": 0.22011909799999785
+  },
+  "guest_shared": {
+    "n": 6,
+    "disk_mb": 13.2,
+    "disk_transfers": 669.5,
+    "disk_tail_mb": 14.995000000000001,
+    "disk_mb_all": [
+      24.46,
+      89.02,
+      12.25,
+      0.75,
+      14.15,
+      11.72
+    ],
+    "seconds": 5.490823625000004,
+    "host_seconds": 5.571454395500041,
+    "min_seconds": 5.330116447000009,
+    "max_seconds": 14.171893856999993
+  },
+  "idle": {
+    "n": 3,
+    "disk_mb": 7.0,
+    "disk_transfers": 544,
+    "disk_tail_mb": 7.67,
+    "disk_mb_all": [
+      7.0,
+      9.73,
+      2.22
+    ],
+    "idle_seconds": 10.926484353999513
+  }
+}

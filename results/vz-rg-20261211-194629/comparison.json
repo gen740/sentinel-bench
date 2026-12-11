@@ -1,0 +1,270 @@
+{
+  "verification": {
+    "mac": {
+      "files": 4627,
+      "matches": 3876,
+      "input_bytes": 44975874,
+      "hash": "f0287026c18180836c3dba809e394fef44093bb03f7bbd76aef19fe5fc904f15",
+      "rg": "ripgrep 15.2.0"
+    },
+    "guest_local": {
+      "files": 4627,
+      "matches": 3876,
+      "input_bytes": 44975874,
+      "hash": "f0287026c18180836c3dba809e394fef44093bb03f7bbd76aef19fe5fc904f15",
+      "rg": "ripgrep 15.2.0 (rev e89fff89ac)"
+    },
+    "guest_shared": {
+      "files": 4627,
+      "matches": 3876,
+      "input_bytes": 44975874,
+      "hash": "f0287026c18180836c3dba809e394fef44093bb03f7bbd76aef19fe5fc904f15",
+      "rg": "ripgrep 15.2.0 (rev e89fff89ac)"
+    }
+  },
+  "samples": [
+    {
+      "trial": 1,
+      "condition": "mac",
+      "start_utc": "2026-12-11T10:46:29.729699+00:00",
+      "seconds": 10.53887825000129,
+      "loops": 20,
+      "host_seconds": 10.583010874999673,
+      "disk_mb": 55.68,
+      "disk_transfers": 1818,
+      "tail_disk_mb": 0.01,
+      "tail_disk_transfers": 1
+    },
+    {
+      "trial": 1,
+      "condition": "guest_local",
+      "start_utc": "2026-12-11T10:46:41.378552+00:00",
+      "seconds": 0.21186690800000463,
+      "loops": 20,
+      "host_seconds": 0.33865670900013356,
+      "disk_mb": 5.36,
+      "disk_transfers": 273,
+      "tail_disk_mb": 0.39,
+      "tail_disk_transfers": 85
+    },
+    {
+      "trial": 1,
+      "condition": "guest_shared",
+      "start_utc": "2026-12-11T10:46:42.794543+00:00",
+      "seconds": 5.510175803999999,
+      "loops": 20,
+      "host_seconds": 5.577530582999316,
+      "disk_mb": 24.46,
+      "disk_transfers": 1231,
+      "tail_disk_mb": 0.01,
+      "tail_disk_transfers": 2
+    },
+    {
+      "trial": 2,
+      "condition": "mac",
+      "start_utc": "2026-12-11T10:46:49.434681+00:00",
+      "seconds": 10.572491500000979,
+      "loops": 20,
+      "host_seconds": 10.650789583000005,
+      "disk_mb": 154.86,
+      "disk_transfers": 2127,
+      "tail_disk_mb": 1.72,
+      "tail_disk_transfers": 417
+    },
+    {
+      "trial": 2,
+      "condition": "guest_shared",
+      "start_utc": "2026-12-11T10:47:01.181679+00:00",
+      "seconds": 14.171893856999993,
+      "loops": 20,
+      "host_seconds": 14.250483166000777,
+      "disk_mb": 89.02,
+      "disk_transfers": 18834,
+      "tail_disk_mb": 0.01,
+      "tail_disk_transfers": 1
+    },
+    {
+      "trial": 2,
+      "condition": "guest_local",
+      "start_utc": "2026-12-11T10:47:16.506905+00:00",
+      "seconds": 0.19179290099999946,
+      "loops": 20,
+      "host_seconds": 0.2688427499997488,
+      "disk_mb": 4.93,
+      "disk_transfers": 170,
+      "tail_disk_mb": 0.07,
+      "tail_disk_transfers": 7
+    },
+    {
+      "trial": 3,
+      "condition": "guest_local",
+      "start_utc": "2026-12-11T10:47:17.843521+00:00",
+      "seconds": 0.18391591800001095,
+      "loops": 20,
+      "host_seconds": 0.2601794999991398,
+      "disk_mb": 2.37,
+      "disk_transfers": 8,
+      "tail_disk_mb": 27.46,
+      "tail_disk_transfers": 66
+    },
+    {
+      "trial": 3,
+      "condition": "mac",
+      "start_utc": "2026-12-11T10:47:19.149874+00:00",
+      "seconds": 10.848984707999989,
+      "loops": 20,
+      "host_seconds": 10.922754124998391,
+      "disk_mb": 188.82,
+      "disk_transfers": 3766,
+      "tail_disk_mb": 0.0,
+      "tail_disk_transfers": 2
+    },
+    {
+      "trial": 3,
+      "condition": "guest_shared",
+      "start_utc": "2026-12-11T10:47:31.127864+00:00",
+      "seconds": 5.553541125999999,
+      "loops": 20,
+      "host_seconds": 5.643943999999465,
+      "disk_mb": 12.25,
+      "disk_transfers": 669,
+      "tail_disk_mb": 3.5,
+      "tail_disk_transfers": 44
+    },
+    {
+      "trial": 4,
+      "condition": "guest_local",
+      "start_utc": "2026-12-11T10:47:37.850696+00:00",
+      "seconds": 0.22011909799999785,
+      "loops": 20,
+      "host_seconds": 0.336526999999478,
+      "disk_mb": 6.61,
+      "disk_transfers": 230,
+      "tail_disk_mb": 2.35,
+      "tail_disk_transfers": 112
+    },
+    {
+      "trial": 4,
+      "condition": "guest_shared",
+      "start_utc": "2026-12-11T10:47:39.276611+00:00",
+      "seconds": 5.330116447000009,
+      "loops": 20,
+      "host_seconds": 5.427352792001329,
+      "disk_mb": 0.75,
+      "disk_transfers": 116,
+      "tail_disk_mb": 0.38,
+      "tail_disk_transfers": 58
+    },
+    {
+      "trial": 4,
+      "condition": "mac",
+      "start_utc": "2026-12-11T10:47:45.777654+00:00",
+      "seconds": 10.91280899999947,
+      "loops": 20,
+      "host_seconds": 10.972748166999736,
+      "disk_mb": 13.03,
+      "disk_transfers": 626,
+      "tail_disk_mb": 2.87,
+      "tail_disk_transfers": 109
+    },
+    {
+      "trial": 5,
+      "condition": "guest_shared",
+      "start_utc": "2026-12-11T10:47:57.828741+00:00",
+      "seconds": 5.393094693000009,
+      "loops": 20,
+      "host_seconds": 5.502911667001172,
+      "disk_mb": 14.15,
+      "disk_transfers": 670,
+      "tail_disk_mb": 0.09,
+      "tail_disk_transfers": 4
+    },
+    {
+      "trial": 5,
+      "condition": "mac",
+      "start_utc": "2026-12-11T10:48:04.455612+00:00",
+      "seconds": 10.944031291999636,
+      "loops": 20,
+      "host_seconds": 11.020337959000244,
+      "disk_mb": 12.54,
+      "disk_transfers": 960,
+      "tail_disk_mb": 0.0,
+      "tail_disk_transfers": 0
+    },
+    {
+      "trial": 5,
+      "condition": "guest_local",
+      "start_utc": "2026-12-11T10:48:16.526065+00:00",
+      "seconds": 0.2141669469999954,
+      "loops": 20,
+      "host_seconds": 0.3110965830001078,
+      "disk_mb": 0.0,
+      "disk_transfers": 0,
+      "tail_disk_mb": 0.0,
+      "tail_disk_transfers": 0
+    },
+    {
+      "trial": 6,
+      "condition": "guest_shared",
+      "start_utc": "2026-12-11T10:48:17.897209+00:00",
+      "seconds": 5.47147144600001,
+      "loops": 20,
+      "host_seconds": 5.565378208000766,
+      "disk_mb": 11.72,
+      "disk_transfers": 602,
+      "tail_disk_mb": 0.19,
+      "tail_disk_transfers": 32
+    },
+    {
+      "trial": 6,
+      "condition": "guest_local",
+      "start_utc": "2026-12-11T10:48:24.533067+00:00",
+      "seconds": 0.21368657300001814,
+      "loops": 20,
+      "host_seconds": 0.3037954159990477,
+      "disk_mb": 5.03,
+      "disk_transfers": 180,
+      "tail_disk_mb": 0.13,
+      "tail_disk_transfers": 6
+    },
+    {
+      "trial": 6,
+      "condition": "mac",
+      "start_utc": "2026-12-11T10:48:25.891089+00:00",
+      "seconds": 10.867482499999824,
+      "loops": 20,
+      "host_seconds": 10.930214583000634,
+      "disk_mb": 22.56,
+      "disk_transfers": 1247,
+      "tail_disk_mb": 0.0,
+      "tail_disk_transfers": 0
+    },
+    {
+      "trial": 1,
+      "condition": "idle",
+      "idle_seconds": 10.926484353999513,
+      "disk_mb": 7.0,
+      "disk_transfers": 770,
+      "tail_disk_mb": 0.67,
+      "tail_disk_transfers": 40
+    },
+    {
+      "trial": 2,
+      "condition": "idle",
+      "idle_seconds": 10.926484353999513,
+      "disk_mb": 9.73,
+      "disk_transfers": 544,
+      "tail_disk_mb": 0.01,
+      "tail_disk_transfers": 1
+    },
+    {
+      "trial": 3,
+      "condition": "idle",
+      "idle_seconds": 10.926484353999513,
+      "disk_mb": 2.22,
+      "disk_transfers": 275,
+      "tail_disk_mb": 0.0,
+      "tail_disk_transfers": 0
+    }
+  ]
+}

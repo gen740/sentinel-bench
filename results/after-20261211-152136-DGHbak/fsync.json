@@ -1,0 +1,2573 @@
+{
+  "schema": 1,
+  "metadata": {
+    "label": "after-fsync",
+    "utc": "2026-12-11T06:26:46.192+00:00",
+    "system": "Darwin",
+    "started_at": {
+      "utc": "2026-12-11T06:25:11.964+00:00",
+      "local": "2026-12-11T15:25:11.964+09:00"
+    },
+    "ended_at": {
+      "utc": "2026-12-11T06:26:46.192+00:00",
+      "local": "2026-12-11T15:26:46.192+09:00"
+    },
+    "release": "27.2.0",
+    "machine": "arm64",
+    "macos": "27.2.1",
+    "python": "3.14.10",
+    "measurement_version": 3,
+    "logical_cpu_count": 14,
+    "work_dir": "/Users/gen/repos/sentinel-bench"
+  },
+  "config": {
+    "files": 1024,
+    "file_kib": 4,
+    "fsync": true,
+    "spawns": 900,
+    "jobs": 8,
+    "spawn_kind": "true",
+    "only": "all",
+    "runs": 3,
+    "settle": 1,
+    "idle_seconds": 10.0,
+    "disk": "disk0",
+    "write_batches": 20,
+    "read_batches": 65,
+    "stat_batches": 500
+  },
+  "rows": [
+    {
+      "case": "idle",
+      "iteration": 1,
+      "seconds": 10.005059832999962,
+      "units": null,
+      "unit": null,
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:25:12.009+00:00",
+        "local": "2026-12-11T15:25:12.009+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:25:22.015+00:00",
+        "local": "2026-12-11T15:25:22.015+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 8.04,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.008802791999983128,
+            "agent_endpoints": 0.03613733299999922,
+            "total": 0.044990208999990955
+          },
+          "end": {
+            "host_disk_start_to_end": 0.03221508300003961,
+            "agent_endpoints": 0.05215866699995786,
+            "total": 0.0843754580000109
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 17329,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 4678,
+          "mb": 161.4300000000003
+        },
+        "device_error": null
+      },
+      "tail_seconds": 0,
+      "tail": null,
+      "workload_cpu_seconds": 0.01116700000000001,
+      "peak_tree_rss_kib": 27472.0,
+      "rss_samples": 40,
+      "memory_sampler_cpu_seconds": 0.011079374999999999,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_write",
+      "iteration": 1,
+      "seconds": 1.8324272500000234,
+      "units": 83886080,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:25:22.159+00:00",
+        "local": "2026-12-11T15:25:22.159+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:25:23.992+00:00",
+        "local": "2026-12-11T15:25:23.992+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 9.93,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.00852900000001,
+            "agent_endpoints": 0.035756499999990865,
+            "total": 0.04434395800001312
+          },
+          "end": {
+            "host_disk_start_to_end": 0.012246666999999434,
+            "agent_endpoints": 0.0426155000000108,
+            "total": 0.054863917000034235
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 23046,
+          "mb": 102.90999999999985
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.29,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.012246666999999434,
+            "agent_endpoints": 0.0426155000000108,
+            "total": 0.054863917000034235
+          },
+          "end": {
+            "host_disk_start_to_end": 0.042979875000014545,
+            "agent_endpoints": 0.05915737499998386,
+            "total": 0.10213950000002114
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 1,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.577048,
+      "peak_tree_rss_kib": 43888.0,
+      "rss_samples": 8,
+      "memory_sampler_cpu_seconds": 0.000839542,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_read_warm",
+      "iteration": 1,
+      "seconds": 1.5164252090000332,
+      "units": 272629760,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:25:25.201+00:00",
+        "local": "2026-12-11T15:25:25.201+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:25:26.718+00:00",
+        "local": "2026-12-11T15:25:26.718+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 8.77,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.008384999999975662,
+            "agent_endpoints": 0.03841766700003291,
+            "total": 0.046854584000016075
+          },
+          "end": {
+            "host_disk_start_to_end": 0.006374708000009832,
+            "agent_endpoints": 0.036005417000012585,
+            "total": 0.042381958000021314
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.22,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.006374708000009832,
+            "agent_endpoints": 0.036005417000012585,
+            "total": 0.042381958000021314
+          },
+          "end": {
+            "host_disk_start_to_end": 0.04053708399999323,
+            "agent_endpoints": 0.07511158299996623,
+            "total": 0.11565112499999941
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.422614,
+      "peak_tree_rss_kib": 44272.0,
+      "rss_samples": 6,
+      "memory_sampler_cpu_seconds": 0.0005205,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_stat",
+      "iteration": 1,
+      "seconds": 0.6315944169999739,
+      "units": 512000,
+      "unit": "stat calls",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:25:27.929+00:00",
+        "local": "2026-12-11T15:25:27.929+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:25:28.560+00:00",
+        "local": "2026-12-11T15:25:28.560+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 2.17,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.007833540999968136,
+            "agent_endpoints": 0.0394979170000056,
+            "total": 0.04738437499997872
+          },
+          "end": {
+            "host_disk_start_to_end": 0.00972037500002898,
+            "agent_endpoints": 0.04519208400000707,
+            "total": 0.054915666999988844
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 8833,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 5,
+          "mb": 0.06000000000040018
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.25,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.00972037500002898,
+            "agent_endpoints": 0.04519208400000707,
+            "total": 0.054915666999988844
+          },
+          "end": {
+            "host_disk_start_to_end": 0.028898374999982934,
+            "agent_endpoints": 0.05407725000003438,
+            "total": 0.08297762500001227
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.6316169999999999,
+      "peak_tree_rss_kib": 44288.0,
+      "rss_samples": 3,
+      "memory_sampler_cpu_seconds": 0.000119916,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_remove",
+      "iteration": 1,
+      "seconds": 1.1538384579999956,
+      "units": 20480,
+      "unit": "files",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:25:29.750+00:00",
+        "local": "2026-12-11T15:25:29.750+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:25:30.904+00:00",
+        "local": "2026-12-11T15:25:30.904+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 6.01,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0076659590000076605,
+            "agent_endpoints": 0.03863962499997342,
+            "total": 0.046368041999983234
+          },
+          "end": {
+            "host_disk_start_to_end": 0.009174042000040572,
+            "agent_endpoints": 0.04847233300000653,
+            "total": 0.05764800000002879
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 12,
+          "mb": 0.11999999999989086
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 1.76,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.009174042000040572,
+            "agent_endpoints": 0.04847233300000653,
+            "total": 0.05764800000002879
+          },
+          "end": {
+            "host_disk_start_to_end": 0.028413416000034886,
+            "agent_endpoints": 0.06595666699996627,
+            "total": 0.09437212500000669
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.1528410000000004,
+      "peak_tree_rss_kib": 44304.0,
+      "rss_samples": 5,
+      "memory_sampler_cpu_seconds": 0.000428167,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_serial",
+      "iteration": 1,
+      "seconds": 7.126510332999999,
+      "units": 900,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:25:32.107+00:00",
+        "local": "2026-12-11T15:25:32.107+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:25:39.234+00:00",
+        "local": "2026-12-11T15:25:39.234+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 12.94,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.007793708000008337,
+            "agent_endpoints": 0.03787162499997976,
+            "total": 0.04571579200000997
+          },
+          "end": {
+            "host_disk_start_to_end": 0.011880790999953206,
+            "agent_endpoints": 0.04780416700003798,
+            "total": 0.059688124999979664
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 10075,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 306,
+          "mb": 12.569999999999709
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.23,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.011880790999953206,
+            "agent_endpoints": 0.04780416700003798,
+            "total": 0.059688124999979664
+          },
+          "end": {
+            "host_disk_start_to_end": 0.028945500000020274,
+            "agent_endpoints": 0.04216529199999286,
+            "total": 0.07111329200000682
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 2.537720000000001,
+      "peak_tree_rss_kib": 45472.0,
+      "rss_samples": 28,
+      "memory_sampler_cpu_seconds": 0.010604042,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_parallel",
+      "iteration": 1,
+      "seconds": 2.001558791999969,
+      "units": 900,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:25:40.415+00:00",
+        "local": "2026-12-11T15:25:40.415+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:25:42.417+00:00",
+        "local": "2026-12-11T15:25:42.417+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 5.87,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.008215458999984548,
+            "agent_endpoints": 0.036851582999986476,
+            "total": 0.045126624999966225
+          },
+          "end": {
+            "host_disk_start_to_end": 0.005921499999999469,
+            "agent_endpoints": 0.03390462499999103,
+            "total": 0.03983749999997599
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 1.07,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.005921499999999469,
+            "agent_endpoints": 0.03390462499999103,
+            "total": 0.03983749999997599
+          },
+          "end": {
+            "host_disk_start_to_end": 0.03711304199998722,
+            "agent_endpoints": 0.05634991599998784,
+            "total": 0.09346570799999654
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 57,
+          "mb": 0.4600000000000364
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.9947820000000007,
+      "peak_tree_rss_kib": 45840.0,
+      "rss_samples": 8,
+      "memory_sampler_cpu_seconds": 0.002453667,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "idle",
+      "iteration": 2,
+      "seconds": 10.005058540999983,
+      "units": null,
+      "unit": null,
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:25:43.605+00:00",
+        "local": "2026-12-11T15:25:43.605+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:25:53.610+00:00",
+        "local": "2026-12-11T15:25:53.610+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 7.06,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.008131917000014255,
+            "agent_endpoints": 0.037042208000002574,
+            "total": 0.04524283299997478
+          },
+          "end": {
+            "host_disk_start_to_end": 0.033842124999978296,
+            "agent_endpoints": 0.05416287500003136,
+            "total": 0.0880070829999795
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 34197,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 268,
+          "mb": 2.9399999999996
+        },
+        "device_error": null
+      },
+      "tail_seconds": 0,
+      "tail": null,
+      "workload_cpu_seconds": 0.011563999999999908,
+      "peak_tree_rss_kib": 44560.0,
+      "rss_samples": 40,
+      "memory_sampler_cpu_seconds": 0.011483667,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_serial",
+      "iteration": 2,
+      "seconds": 6.90035741600002,
+      "units": 900,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:25:53.746+00:00",
+        "local": "2026-12-11T15:25:53.746+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:26:00.647+00:00",
+        "local": "2026-12-11T15:26:00.647+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 10.3,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.009118249999971795,
+            "agent_endpoints": 0.03832395799997812,
+            "total": 0.047509957999977814
+          },
+          "end": {
+            "host_disk_start_to_end": 0.012851374999968357,
+            "agent_endpoints": 0.048348250000003645,
+            "total": 0.061203874999989694
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 11529,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 180,
+          "mb": 14.510000000000218
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.23,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.012851374999968357,
+            "agent_endpoints": 0.048348250000003645,
+            "total": 0.061203874999989694
+          },
+          "end": {
+            "host_disk_start_to_end": 0.028351124999971944,
+            "agent_endpoints": 0.05159350000002405,
+            "total": 0.07994712499998968
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 2.5014369999999992,
+      "peak_tree_rss_kib": 45552.0,
+      "rss_samples": 28,
+      "memory_sampler_cpu_seconds": 0.011116541,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_parallel",
+      "iteration": 2,
+      "seconds": 2.0098289579999573,
+      "units": 900,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:26:01.840+00:00",
+        "local": "2026-12-11T15:26:01.840+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:26:03.850+00:00",
+        "local": "2026-12-11T15:26:03.850+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 5.66,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.008453125000016826,
+            "agent_endpoints": 0.03798341599997457,
+            "total": 0.04650445800001535
+          },
+          "end": {
+            "host_disk_start_to_end": 0.0062968330000217065,
+            "agent_endpoints": 0.034423916999969606,
+            "total": 0.040724749999981213
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 110,
+          "mb": 4.600000000000364
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 0.16,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.0062968330000217065,
+            "agent_endpoints": 0.034423916999969606,
+            "total": 0.040724749999981213
+          },
+          "end": {
+            "host_disk_start_to_end": 0.03720908299999337,
+            "agent_endpoints": 0.056688041999962024,
+            "total": 0.09390058299999282
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 0,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 2.004997999999997,
+      "peak_tree_rss_kib": 46128.0,
+      "rss_samples": 8,
+      "memory_sampler_cpu_seconds": 0.0026665,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_write",
+      "iteration": 2,
+      "seconds": 1.7786209580000332,
+      "units": 83886080,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:26:05.055+00:00",
+        "local": "2026-12-11T15:26:05.055+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:26:06.834+00:00",
+        "local": "2026-12-11T15:26:06.834+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 8.38,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.007883416000026955,
+            "agent_endpoints": 0.037402333999978055,
+            "total": 0.04534487500001205
+          },
+          "end": {
+            "host_disk_start_to_end": 0.008701207999990856,
+            "agent_endpoints": 0.04715279200001987,
+            "total": 0.05585579199998847
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 22669,
+          "mb": 93.07999999999993
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 3.93,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.008701207999990856,
+            "agent_endpoints": 0.04715279200001987,
+            "total": 0.05585579199998847
+          },
+          "end": {
+            "host_disk_start_to_end": 0.03865591599998197,
+            "agent_endpoints": 0.07285604200001217,
+            "total": 0.11151404100002082
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15270824
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 10,
+          "mb": 0.07999999999992724
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.5256469999999993,
+      "peak_tree_rss_kib": 42896.0,
+      "rss_samples": 7,
+      "memory_sampler_cpu_seconds": 0.000758041,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_read_warm",
+      "iteration": 2,
+      "seconds": 1.5071877080000036,
+      "units": 272629760,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:26:08.050+00:00",
+        "local": "2026-12-11T15:26:08.050+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:26:09.558+00:00",
+        "local": "2026-12-11T15:26:09.558+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 7.3,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.007937834000017574,
+            "agent_endpoints": 0.035378415999957724,
+            "total": 0.04336891700000933
+          },
+          "end": {
+            "host_disk_start_to_end": 0.006348333000005368,
+            "agent_endpoints": 0.035575625000035416,
+            "total": 0.041925875000004
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 13814,
+            "footprint_bytes": 15319976
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 9,
+          "mb": 0.07999999999992724
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.49,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.006348333000005368,
+            "agent_endpoints": 0.035575625000035416,
+            "total": 0.041925875000004
+          },
+          "end": {
+            "host_disk_start_to_end": 0.019633666999993693,
+            "agent_endpoints": 0.048126958000011655,
+            "total": 0.06776270900002146
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15319976
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 1,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.398968,
+      "peak_tree_rss_kib": 44656.0,
+      "rss_samples": 6,
+      "memory_sampler_cpu_seconds": 0.000571791,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_stat",
+      "iteration": 2,
+      "seconds": 1.1575340409999626,
+      "units": 512000,
+      "unit": "stat calls",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:26:10.718+00:00",
+        "local": "2026-12-11T15:26:10.718+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:26:11.876+00:00",
+        "local": "2026-12-11T15:26:11.876+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 6.65,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.006870916000025318,
+            "agent_endpoints": 0.03907533399996055,
+            "total": 0.04600441600001659
+          },
+          "end": {
+            "host_disk_start_to_end": 0.009511957999961851,
+            "agent_endpoints": 0.04772225000004937,
+            "total": 0.0572364999999877
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 22292,
+            "footprint_bytes": 15352744
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 10,
+          "mb": 8.319999999999709
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 5.33,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.009511957999961851,
+            "agent_endpoints": 0.04772225000004937,
+            "total": 0.0572364999999877
+          },
+          "end": {
+            "host_disk_start_to_end": 0.02134737500000483,
+            "agent_endpoints": 0.053258416999995006,
+            "total": 0.07460762500005558
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15352744
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 1,
+          "mb": 0.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.1568199999999997,
+      "peak_tree_rss_kib": 44656.0,
+      "rss_samples": 5,
+      "memory_sampler_cpu_seconds": 0.000440584,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_remove",
+      "iteration": 2,
+      "seconds": 1.186295959000006,
+      "units": 20480,
+      "unit": "files",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:26:13.062+00:00",
+        "local": "2026-12-11T15:26:13.062+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:26:14.249+00:00",
+        "local": "2026-12-11T15:26:14.249+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 6.27,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.008403417000010904,
+            "agent_endpoints": 0.04042895800000679,
+            "total": 0.04888483299998825
+          },
+          "end": {
+            "host_disk_start_to_end": 0.008916542000008576,
+            "agent_endpoints": 0.04135145800000828,
+            "total": 0.05026970800003028
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15352744
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 933,
+          "mb": 10.350000000000364
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.56,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.008916542000008576,
+            "agent_endpoints": 0.04135145800000828,
+            "total": 0.05026970800003028
+          },
+          "end": {
+            "host_disk_start_to_end": 0.029697541999951227,
+            "agent_endpoints": 0.07024133300001267,
+            "total": 0.09994133299994701
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 80911,
+            "footprint_bytes": 15352744
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 805,
+          "mb": 10.010000000000218
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.1481460000000006,
+      "peak_tree_rss_kib": 44672.0,
+      "rss_samples": 5,
+      "memory_sampler_cpu_seconds": 0.00042633300000000004,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "idle",
+      "iteration": 3,
+      "seconds": 10.00507466700003,
+      "units": null,
+      "unit": null,
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:26:15.465+00:00",
+        "local": "2026-12-11T15:26:15.465+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:26:25.471+00:00",
+        "local": "2026-12-11T15:26:25.471+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 41.55,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.012076417000002948,
+            "agent_endpoints": 0.044691041999953995,
+            "total": 0.056825083999967774
+          },
+          "end": {
+            "host_disk_start_to_end": 0.020266582999965976,
+            "agent_endpoints": 0.06010324999999739,
+            "total": 0.0803736249999929
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 279858,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 6343,
+          "mb": 148.84000000000015
+        },
+        "device_error": null
+      },
+      "tail_seconds": 0,
+      "tail": null,
+      "workload_cpu_seconds": 0.013711000000000695,
+      "peak_tree_rss_kib": 44704.0,
+      "rss_samples": 40,
+      "memory_sampler_cpu_seconds": 0.013596666,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_write",
+      "iteration": 3,
+      "seconds": 1.8358927080000171,
+      "units": 83886080,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:26:25.638+00:00",
+        "local": "2026-12-11T15:26:25.638+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:26:27.474+00:00",
+        "local": "2026-12-11T15:26:27.474+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 10.38,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.009792208000021674,
+            "agent_endpoints": 0.05770137499996508,
+            "total": 0.06757795800001531
+          },
+          "end": {
+            "host_disk_start_to_end": 0.010208833000035611,
+            "agent_endpoints": 0.04493458299998565,
+            "total": 0.05514545800002679
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 22946,
+          "mb": 94.13000000000011
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.46,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.010208833000035611,
+            "agent_endpoints": 0.04493458299998565,
+            "total": 0.05514545800002679
+          },
+          "end": {
+            "host_disk_start_to_end": 0.02209716700002673,
+            "agent_endpoints": 0.05414829099998997,
+            "total": 0.07624970800003439
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 5242,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 153,
+          "mb": 1.6199999999998909
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.579221999999998,
+      "peak_tree_rss_kib": 44416.0,
+      "rss_samples": 8,
+      "memory_sampler_cpu_seconds": 0.0009442920000000001,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_read_warm",
+      "iteration": 3,
+      "seconds": 1.6130833329999632,
+      "units": 272629760,
+      "unit": "logical bytes",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:26:28.662+00:00",
+        "local": "2026-12-11T15:26:28.662+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:26:30.275+00:00",
+        "local": "2026-12-11T15:26:30.275+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 10.01,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.008157250000010663,
+            "agent_endpoints": 0.04255141700002696,
+            "total": 0.050764375000028394
+          },
+          "end": {
+            "host_disk_start_to_end": 0.007246583999972245,
+            "agent_endpoints": 0.035665916000027664,
+            "total": 0.042914709000001494
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 112,
+          "mb": 6.8400000000001455
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.5,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.007246583999972245,
+            "agent_endpoints": 0.035665916000027664,
+            "total": 0.042914709000001494
+          },
+          "end": {
+            "host_disk_start_to_end": 0.029950874999997268,
+            "agent_endpoints": 0.07526766600000201,
+            "total": 0.10522162499995602
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 423,
+          "mb": 17.48999999999978
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.5186729999999962,
+      "peak_tree_rss_kib": 44720.0,
+      "rss_samples": 7,
+      "memory_sampler_cpu_seconds": 0.000744333,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_stat",
+      "iteration": 3,
+      "seconds": 0.6462462079999796,
+      "units": 512000,
+      "unit": "stat calls",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:26:31.491+00:00",
+        "local": "2026-12-11T15:26:31.491+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:26:32.138+00:00",
+        "local": "2026-12-11T15:26:32.138+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 3.49,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.010786250000023756,
+            "agent_endpoints": 0.05154754199998024,
+            "total": 0.06240991700002496
+          },
+          "end": {
+            "host_disk_start_to_end": 0.007734541999980138,
+            "agent_endpoints": 0.04171958300003098,
+            "total": 0.049456332999966435
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 186,
+          "mb": 5.6599999999998545
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.36,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.007734541999980138,
+            "agent_endpoints": 0.04171958300003098,
+            "total": 0.049456332999966435
+          },
+          "end": {
+            "host_disk_start_to_end": 0.027182792000019163,
+            "agent_endpoints": 0.055763249999984055,
+            "total": 0.08294912500002738
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 65,
+          "mb": 1.2799999999997453
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 0.6463439999999991,
+      "peak_tree_rss_kib": 44752.0,
+      "rss_samples": 3,
+      "memory_sampler_cpu_seconds": 0.000261541,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "file_remove",
+      "iteration": 3,
+      "seconds": 1.2131924170000161,
+      "units": 20480,
+      "unit": "files",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:26:33.335+00:00",
+        "local": "2026-12-11T15:26:33.335+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:26:34.549+00:00",
+        "local": "2026-12-11T15:26:34.549+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 6.52,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.010046166999984507,
+            "agent_endpoints": 0.04953695800003288,
+            "total": 0.05966341700002431
+          },
+          "end": {
+            "host_disk_start_to_end": 0.009030582999969283,
+            "agent_endpoints": 0.04058775000004289,
+            "total": 0.049620457999992595
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 57,
+          "mb": 1.089999999999236
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.45,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.009030582999969283,
+            "agent_endpoints": 0.04058775000004289,
+            "total": 0.049620457999992595
+          },
+          "end": {
+            "host_disk_start_to_end": 0.027907500000026175,
+            "agent_endpoints": 0.07939720899997837,
+            "total": 0.10730904199999713
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 967,
+          "mb": 33.0
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 1.2109719999999982,
+      "peak_tree_rss_kib": 44768.0,
+      "rss_samples": 5,
+      "memory_sampler_cpu_seconds": 0.000435333,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_serial",
+      "iteration": 3,
+      "seconds": 5.911022749999972,
+      "units": 900,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:26:35.770+00:00",
+        "local": "2026-12-11T15:26:35.770+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:26:41.681+00:00",
+        "local": "2026-12-11T15:26:41.681+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 31.67,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.010919000000001233,
+            "agent_endpoints": 0.048075332999985676,
+            "total": 0.05907187499997235
+          },
+          "end": {
+            "host_disk_start_to_end": 0.013004749999993237,
+            "agent_endpoints": 0.06355645899998308,
+            "total": 0.0765646669999569
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 6605,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 5596,
+          "mb": 146.55000000000018
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 4.84,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.013004749999993237,
+            "agent_endpoints": 0.06355645899998308,
+            "total": 0.0765646669999569
+          },
+          "end": {
+            "host_disk_start_to_end": 0.014442500000029668,
+            "agent_endpoints": 0.055532040999992205,
+            "total": 0.06997895800003562
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 37658,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 913,
+          "mb": 31.61999999999989
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 2.3020529999999972,
+      "peak_tree_rss_kib": 45760.0,
+      "rss_samples": 24,
+      "memory_sampler_cpu_seconds": 0.0065260000000000006,
+      "peak_sentineld_footprint_bytes": null
+    },
+    {
+      "case": "spawn_parallel",
+      "iteration": 3,
+      "seconds": 2.1658359580000024,
+      "units": 900,
+      "unit": "children",
+      "under_target": false,
+      "started_at": {
+        "utc": "2026-12-11T06:26:42.884+00:00",
+        "local": "2026-12-11T15:26:42.884+09:00"
+      },
+      "ended_at": {
+        "utc": "2026-12-11T06:26:45.050+00:00",
+        "local": "2026-12-11T15:26:45.050+09:00"
+      },
+      "immediate": {
+        "host_cpu_seconds": 14.45,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.008143834000009065,
+            "agent_endpoints": 0.04250483300000951,
+            "total": 0.05070187500001566
+          },
+          "end": {
+            "host_disk_start_to_end": 0.006456624999998439,
+            "agent_endpoints": 0.04168458300000566,
+            "total": 0.048143417000005684
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 9734,
+          "mb": 473.1900000000005
+        },
+        "device_error": null
+      },
+      "tail_seconds": 1,
+      "tail": {
+        "host_cpu_seconds": 1.53,
+        "observer_seconds": {
+          "start": {
+            "host_disk_start_to_end": 0.006456624999998439,
+            "agent_endpoints": 0.04168458300000566,
+            "total": 0.048143417000005684
+          },
+          "end": {
+            "host_disk_start_to_end": 0.026346666999984336,
+            "agent_endpoints": 0.05811025000002701,
+            "total": 0.08445941700000503
+          }
+        },
+        "agent_status": "partial / counters unavailable",
+        "agent_processes": [
+          {
+            "pid": 562,
+            "name": "sentineld",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 598,
+            "name": "sentineld_helper",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 611,
+            "name": "sentineld_guard",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 612,
+            "name": "com.sentinelone.network-monitoring",
+            "error": "Operation not permitted"
+          },
+          {
+            "pid": 1104,
+            "name": "SentinelAgent",
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cpu_ns": 0,
+            "footprint_bytes": 15303592
+          }
+        ],
+        "agent_total": null,
+        "sentineld": null,
+        "device": {
+          "transfers": 538,
+          "mb": 9.80999999999949
+        },
+        "device_error": null
+      },
+      "workload_cpu_seconds": 2.1328020000000016,
+      "peak_tree_rss_kib": 46336.0,
+      "rss_samples": 9,
+      "memory_sampler_cpu_seconds": 0.0029120829999999998,
+      "peak_sentineld_footprint_bytes": null
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+/mnt/vim-build lima-6fe0c93ea5aef14a virtiofs rw,relatime

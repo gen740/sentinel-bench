@@ -1,0 +1,110 @@
+{
+  "mac": {
+    "extract": {
+      "seconds": 0.772843084001579,
+      "minmax_seconds": [
+        0.7390880410002865,
+        0.8272503329990286
+      ],
+      "disk_mb_plus_tail": 187.7
+    },
+    "configure": {
+      "seconds": 34.98937616600051,
+      "minmax_seconds": [
+        34.33634745800009,
+        36.002863207999326
+      ],
+      "disk_mb_plus_tail": 307.14
+    },
+    "make": {
+      "seconds": 12.554582792001383,
+      "minmax_seconds": [
+        12.160222125001383,
+        12.669057999999495
+      ],
+      "disk_mb_plus_tail": 127.75
+    },
+    "configure_plus_make": {
+      "seconds": 47.658434166000006,
+      "host_seconds": 47.77431741699911,
+      "disk_mb_plus_tail": 532.0799999999999,
+      "trials_seconds": [
+        48.16308533300071,
+        47.658434166000006,
+        46.890930250001475
+      ]
+    }
+  },
+  "vm_local": {
+    "extract": {
+      "seconds": 0.08558077999998659,
+      "minmax_seconds": [
+        0.08295677499999954,
+        0.08813972699999795
+      ],
+      "disk_mb_plus_tail": 0.19
+    },
+    "configure": {
+      "seconds": 4.64910183500001,
+      "minmax_seconds": [
+        4.107706510999989,
+        5.022536484999989
+      ],
+      "disk_mb_plus_tail": 10.03
+    },
+    "make": {
+      "seconds": 8.208106127999997,
+      "minmax_seconds": [
+        7.825202744000009,
+        8.371928072000003
+      ],
+      "disk_mb_plus_tail": 29.84
+    },
+    "configure_plus_make": {
+      "seconds": 12.857207963000008,
+      "host_seconds": 13.021099540999785,
+      "disk_mb_plus_tail": 39.87,
+      "trials_seconds": [
+        11.932909254999998,
+        13.394464556999992,
+        12.857207963000008
+      ]
+    }
+  },
+  "vm_shared": {
+    "extract": {
+      "seconds": 2.649356661000013,
+      "minmax_seconds": [
+        2.627003170000023,
+        2.780518313000016
+      ],
+      "disk_mb_plus_tail": 109.25
+    },
+    "configure": {
+      "seconds": 5.450681044999982,
+      "minmax_seconds": [
+        5.407150370000011,
+        6.143133184999954
+      ],
+      "disk_mb_plus_tail": 33.519999999999996
+    },
+    "make": {
+      "seconds": 10.788981253999992,
+      "minmax_seconds": [
+        10.378400083000002,
+        11.04016814800002
+      ],
+      "disk_mb_plus_tail": 23.9
+    },
+    "configure_plus_make": {
+      "seconds": 16.239662298999974,
+      "host_seconds": 16.410775666998234,
+      "disk_mb_plus_tail": 117.35,
+      "trials_seconds": [
+        15.785550453000013,
+        16.239662298999974,
+        17.183301332999974
+      ]
+    }
+  }
+}

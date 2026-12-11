@@ -1,0 +1,106 @@
+=== mac-0-metadata ===
+Darwin 27.2.0 arm64
+clang version 21.1.8
+Target: arm64-apple-darwin
+Thread model: posix
+InstalledDir: /nix/store/y5zh9q993q99swc083qs3cvxmww1qnp8-clang-21.1.8/bin
+GNU Make 4.4.1
+Built for aarch64-apple-darwin25.6.0
+Copyright (C) 1988-2023 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+SDKROOT=/nix/store/dv782zq7nhscr843jljak8fvcqvv9a9a-apple-sdk-14.4/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk
+
+=== vm_local-0-metadata ===
+Linux 6.8.0-151-generic aarch64
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Target: aarch64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+GNU Make 4.3
+Built for aarch64-unknown-linux-gnu
+Copyright (C) 1988-2020 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+SDKROOT=
+
+=== vm_shared-0-metadata ===
+Linux 6.8.0-151-generic aarch64
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Target: aarch64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+GNU Make 4.3
+Built for aarch64-unknown-linux-gnu
+Copyright (C) 1988-2020 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+SDKROOT=
+
+=== vm_local-1-extract ===
+{"condition_started_at_utc": "2026-12-11T10:56:20.147624+00:00", "seconds": 0.08295677499999954, "child_cpu_seconds": 0.083966, "exit_code": 0, "condition": "vm_local", "phase": "extract", "trial": 1, "host_seconds": 0.14137383299930661, "disk_mb": 0.02, "disk_xfers": 5, "tail_disk_mb": 0.01, "tail_disk_xfers": 3}
+=== vm_local-1-configure ===
+{"condition_started_at_utc": "2026-12-11T10:56:20.874396+00:00", "seconds": 4.107706510999989, "child_cpu_seconds": 4.171218, "exit_code": 0, "condition": "vm_local", "phase": "configure", "trial": 1, "host_seconds": 4.184776417001558, "disk_mb": 9.14, "disk_xfers": 197, "tail_disk_mb": 0.0, "tail_disk_xfers": 0}
+=== vm_local-1-make ===
+{"condition_started_at_utc": "2026-12-11T10:56:25.619263+00:00", "seconds": 7.825202744000009, "child_cpu_seconds": 30.354009, "exit_code": 0, "condition": "vm_local", "phase": "make", "trial": 1, "host_seconds": 7.902634208001473, "disk_mb": 187.34, "disk_xfers": 1281, "tail_disk_mb": 0.0, "tail_disk_xfers": 1}
+=== vm_local-1-verify ===
+=== mac-1-extract ===
+{"condition_started_at_utc": "2026-12-11T10:56:34.210293+00:00", "seconds": 0.7390880410002865, "child_cpu_seconds": 0.7126299999999999, "exit_code": 0, "condition": "mac", "phase": "extract", "trial": 1, "host_seconds": 0.790292749999935, "disk_mb": 186.31, "disk_xfers": 10616, "tail_disk_mb": 1.39, "tail_disk_xfers": 211}
+=== mac-1-configure ===
+{"condition_started_at_utc": "2026-12-11T10:56:35.555380+00:00", "seconds": 36.002863207999326, "child_cpu_seconds": 22.9165, "exit_code": 0, "condition": "mac", "phase": "configure", "trial": 1, "host_seconds": 36.05059900000015, "disk_mb": 307.14, "disk_xfers": 7750, "tail_disk_mb": 0.0, "tail_disk_xfers": 0}
+=== mac-1-make ===
+{"condition_started_at_utc": "2026-12-11T10:57:12.174280+00:00", "seconds": 12.160222125001383, "child_cpu_seconds": 41.026289999999996, "exit_code": 0, "condition": "mac", "phase": "make", "trial": 1, "host_seconds": 12.21932383300009, "disk_mb": 224.93, "disk_xfers": 5397, "tail_disk_mb": 0.01, "tail_disk_xfers": 3}
+=== mac-1-verify ===
+=== vm_shared-1-extract ===
+{"condition_started_at_utc": "2026-12-11T10:57:25.407849+00:00", "seconds": 2.780518313000016, "child_cpu_seconds": 0.38376699999999997, "exit_code": 0, "condition": "vm_shared", "phase": "extract", "trial": 1, "host_seconds": 2.882647417000044, "disk_mb": 109.2, "disk_xfers": 10512, "tail_disk_mb": 0.05, "tail_disk_xfers": 8}
+=== vm_shared-1-configure ===
+{"condition_started_at_utc": "2026-12-11T10:57:28.839827+00:00", "seconds": 5.407150370000011, "child_cpu_seconds": 4.496987, "exit_code": 0, "condition": "vm_shared", "phase": "configure", "trial": 1, "host_seconds": 5.4863291249985195, "disk_mb": 26.99, "disk_xfers": 1651, "tail_disk_mb": 0.0, "tail_disk_xfers": 2}
+=== vm_shared-1-make ===
+{"condition_started_at_utc": "2026-12-11T10:57:34.905401+00:00", "seconds": 10.378400083000002, "child_cpu_seconds": 33.663288, "exit_code": 0, "condition": "vm_shared", "phase": "make", "trial": 1, "host_seconds": 10.456686999999874, "disk_mb": 23.9, "disk_xfers": 903, "tail_disk_mb": 0.0, "tail_disk_xfers": 2}
+=== vm_shared-1-verify ===
+=== vm_shared-2-extract ===
+{"condition_started_at_utc": "2026-12-11T10:57:46.007715+00:00", "seconds": 2.649356661000013, "child_cpu_seconds": 0.357008, "exit_code": 0, "condition": "vm_shared", "phase": "extract", "trial": 2, "host_seconds": 2.7186302919999434, "disk_mb": 100.29, "disk_xfers": 10202, "tail_disk_mb": 0.0, "tail_disk_xfers": 0}
+=== vm_shared-2-configure ===
+{"condition_started_at_utc": "2026-12-11T10:57:49.295466+00:00", "seconds": 5.450681044999982, "child_cpu_seconds": 4.564629, "exit_code": 0, "condition": "vm_shared", "phase": "configure", "trial": 2, "host_seconds": 5.5318643339996925, "disk_mb": 33.48, "disk_xfers": 2220, "tail_disk_mb": 0.04, "tail_disk_xfers": 4}
+=== vm_shared-2-make ===
+{"condition_started_at_utc": "2026-12-11T10:57:55.392905+00:00", "seconds": 10.788981253999992, "child_cpu_seconds": 34.694184, "exit_code": 0, "condition": "vm_shared", "phase": "make", "trial": 2, "host_seconds": 10.878911332998541, "disk_mb": 83.81, "disk_xfers": 4083, "tail_disk_mb": 0.02, "tail_disk_xfers": 7}
+=== vm_shared-2-verify ===
+=== vm_local-2-extract ===
+{"condition_started_at_utc": "2026-12-11T10:58:06.939798+00:00", "seconds": 0.08813972699999795, "child_cpu_seconds": 0.08923899999999999, "exit_code": 0, "condition": "vm_local", "phase": "extract", "trial": 2, "host_seconds": 0.15910604199962108, "disk_mb": 0.0, "disk_xfers": 1, "tail_disk_mb": 0.27, "tail_disk_xfers": 48}
+=== vm_local-2-configure ===
+{"condition_started_at_utc": "2026-12-11T10:58:07.677365+00:00", "seconds": 5.022536484999989, "child_cpu_seconds": 5.094590999999999, "exit_code": 0, "condition": "vm_local", "phase": "configure", "trial": 2, "host_seconds": 5.120291791999989, "disk_mb": 8.33, "disk_xfers": 812, "tail_disk_mb": 1.7, "tail_disk_xfers": 229}
+=== vm_local-2-make ===
+{"condition_started_at_utc": "2026-12-11T10:58:13.356992+00:00", "seconds": 8.371928072000003, "child_cpu_seconds": 32.409578, "exit_code": 0, "condition": "vm_local", "phase": "make", "trial": 2, "host_seconds": 8.45729666599982, "disk_mb": 29.65, "disk_xfers": 1981, "tail_disk_mb": 0.19, "tail_disk_xfers": 20}
+=== vm_local-2-verify ===
+=== mac-2-extract ===
+{"condition_started_at_utc": "2026-12-11T10:58:22.464719+00:00", "seconds": 0.8272503329990286, "child_cpu_seconds": 0.771013, "exit_code": 0, "condition": "mac", "phase": "extract", "trial": 2, "host_seconds": 0.8838265829999727, "disk_mb": 195.95, "disk_xfers": 11172, "tail_disk_mb": 2.6, "tail_disk_xfers": 212}
+=== mac-2-configure ===
+{"condition_started_at_utc": "2026-12-11T10:58:23.908787+00:00", "seconds": 34.98937616600051, "child_cpu_seconds": 24.863547999999998, "exit_code": 0, "condition": "mac", "phase": "configure", "trial": 2, "host_seconds": 35.04309812499923, "disk_mb": 555.46, "disk_xfers": 13644, "tail_disk_mb": 20.36, "tail_disk_xfers": 66}
+=== mac-2-make ===
+{"condition_started_at_utc": "2026-12-11T10:58:59.511322+00:00", "seconds": 12.669057999999495, "child_cpu_seconds": 42.272329, "exit_code": 0, "condition": "mac", "phase": "make", "trial": 2, "host_seconds": 12.731219291999878, "disk_mb": 127.16, "disk_xfers": 5562, "tail_disk_mb": 0.59, "tail_disk_xfers": 89}
+=== mac-2-verify ===
+=== mac-3-extract ===
+{"condition_started_at_utc": "2026-12-11T10:59:12.942214+00:00", "seconds": 0.772843084001579, "child_cpu_seconds": 0.752225, "exit_code": 0, "condition": "mac", "phase": "extract", "trial": 3, "host_seconds": 0.814458625000043, "disk_mb": 183.49, "disk_xfers": 10518, "tail_disk_mb": 0.5, "tail_disk_xfers": 33}
+=== mac-3-configure ===
+{"condition_started_at_utc": "2026-12-11T10:59:14.338798+00:00", "seconds": 34.33634745800009, "child_cpu_seconds": 24.453303, "exit_code": 0, "condition": "mac", "phase": "configure", "trial": 3, "host_seconds": 34.39363950000006, "disk_mb": 212.11, "disk_xfers": 4743, "tail_disk_mb": 0.02, "tail_disk_xfers": 4}
+=== mac-3-make ===
+{"condition_started_at_utc": "2026-12-11T10:59:49.299706+00:00", "seconds": 12.554582792001383, "child_cpu_seconds": 42.091257, "exit_code": 0, "condition": "mac", "phase": "make", "trial": 3, "host_seconds": 12.613360707999163, "disk_mb": 96.97, "disk_xfers": 1760, "tail_disk_mb": 0.0, "tail_disk_xfers": 0}
+=== mac-3-verify ===
+=== vm_shared-3-extract ===
+{"condition_started_at_utc": "2026-12-11T11:00:02.717193+00:00", "seconds": 2.627003170000023, "child_cpu_seconds": 0.38753499999999996, "exit_code": 0, "condition": "vm_shared", "phase": "extract", "trial": 3, "host_seconds": 2.753375000000233, "disk_mb": 127.55, "disk_xfers": 10553, "tail_disk_mb": 0.0, "tail_disk_xfers": 0}
+=== vm_shared-3-configure ===
+{"condition_started_at_utc": "2026-12-11T11:00:05.988053+00:00", "seconds": 6.143133184999954, "child_cpu_seconds": 5.147523, "exit_code": 0, "condition": "vm_shared", "phase": "configure", "trial": 3, "host_seconds": 6.22441925000021, "disk_mb": 98.92, "disk_xfers": 1459, "tail_disk_mb": 3.4, "tail_disk_xfers": 334}
+=== vm_shared-3-make ===
+{"condition_started_at_utc": "2026-12-11T11:00:12.769313+00:00", "seconds": 11.04016814800002, "child_cpu_seconds": 35.504715, "exit_code": 0, "condition": "vm_shared", "phase": "make", "trial": 3, "host_seconds": 11.116530041999795, "disk_mb": 21.81, "disk_xfers": 843, "tail_disk_mb": 0.0, "tail_disk_xfers": 0}
+=== vm_shared-3-verify ===
+=== vm_local-3-extract ===
+{"condition_started_at_utc": "2026-12-11T11:00:24.543455+00:00", "seconds": 0.08558077999998659, "child_cpu_seconds": 0.086529, "exit_code": 0, "condition": "vm_local", "phase": "extract", "trial": 3, "host_seconds": 0.15981441700023424, "disk_mb": 0.0, "disk_xfers": 1, "tail_disk_mb": 0.19, "tail_disk_xfers": 8}
+=== vm_local-3-configure ===
+{"condition_started_at_utc": "2026-12-11T11:00:25.277395+00:00", "seconds": 4.64910183500001, "child_cpu_seconds": 4.7164, "exit_code": 0, "condition": "vm_local", "phase": "configure", "trial": 3, "host_seconds": 4.730612749999636, "disk_mb": 6.35, "disk_xfers": 749, "tail_disk_mb": 12.12, "tail_disk_xfers": 391}
+=== vm_local-3-make ===
+{"condition_started_at_utc": "2026-12-11T11:00:30.575559+00:00", "seconds": 8.208106127999997, "child_cpu_seconds": 31.808270999999998, "exit_code": 0, "condition": "vm_local", "phase": "make", "trial": 3, "host_seconds": 8.290486791000149, "disk_mb": 2.83, "disk_xfers": 380, "tail_disk_mb": 4.03, "tail_disk_xfers": 459}
+=== vm_local-3-verify ===
+SUMMARY {"mac": {"extract": {"seconds": 0.772843084001579, "minmax_seconds": [0.7390880410002865, 0.8272503329990286], "disk_mb_plus_tail": 187.7}, "configure": {"seconds": 34.98937616600051, "minmax_seconds": [34.33634745800009, 36.002863207999326], "disk_mb_plus_tail": 307.14}, "make": {"seconds": 12.554582792001383, "minmax_seconds": [12.160222125001383, 12.669057999999495], "disk_mb_plus_tail": 127.75}, "configure_plus_make": {"seconds": 47.658434166000006, "host_seconds": 47.77431741699911, "disk_mb_plus_tail": 532.0799999999999, "trials_seconds": [48.16308533300071, 47.658434166000006, 46.890930250001475]}}, "vm_local": {"extract": {"seconds": 0.08558077999998659, "minmax_seconds": [0.08295677499999954, 0.08813972699999795], "disk_mb_plus_tail": 0.19}, "configure": {"seconds": 4.64910183500001, "minmax_seconds": [4.107706510999989, 5.022536484999989], "disk_mb_plus_tail": 10.03}, "make": {"seconds": 8.208106127999997, "minmax_seconds": [7.825202744000009, 8.371928072000003], "disk_mb_plus_tail": 29.84}, "configure_plus_make": {"seconds": 12.857207963000008, "host_seconds": 13.021099540999785, "disk_mb_plus_tail": 39.87, "trials_seconds": [11.932909254999998, 13.394464556999992, 12.857207963000008]}}, "vm_shared": {"extract": {"seconds": 2.649356661000013, "minmax_seconds": [2.627003170000023, 2.780518313000016], "disk_mb_plus_tail": 109.25}, "configure": {"seconds": 5.450681044999982, "minmax_seconds": [5.407150370000011, 6.143133184999954], "disk_mb_plus_tail": 33.519999999999996}, "make": {"seconds": 10.788981253999992, "minmax_seconds": [10.378400083000002, 11.04016814800002], "disk_mb_plus_tail": 23.9}, "configure_plus_make": {"seconds": 16.239662298999974, "host_seconds": 16.410775666998234, "disk_mb_plus_tail": 117.35, "trials_seconds": [15.785550453000013, 16.239662298999974, 17.183301332999974]}}}

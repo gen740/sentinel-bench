@@ -1,0 +1,670 @@
+集計: after-20261211-152136-DGHbak
+
+時間・CPU・I/Oは反復平均、メモリは全反復のサンプル最大。Mac CPUは全コア合計の稼働秒（idle除く）。負荷CPUは子プロセス込み。
+disk0はMac全体。S1はsentineldにmacOSが計上した量。未導入と取得不可は0にせず、差も計算しません。
+
+処理中（idleは待機区間）
+
+
+時間・CPU
+
+設定       ケース       反復   経過 s  Mac CPU s  負荷 CPU s  S1 CPU s
+---------  -----------  ----  -------  ---------  ----------  --------
+small      idle            5    2.005      5.550       0.003  取得不可
+small      write           5    1.609      9.174       1.587  取得不可
+small      read (warm)     5    9.608     44.312       2.215  取得不可
+small      stat            5    0.674      2.928       0.674  取得不可
+small      remove          5    1.139      6.486       1.134  取得不可
+small      serial          5   15.552     29.716       5.595  取得不可
+small      parallel        5    4.507     14.228       4.440  取得不可
+fsync      idle            3   10.005     18.883       0.012  取得不可
+fsync      write           3    1.816      9.563       1.561  取得不可
+fsync      read (warm)     3    1.546      8.693       1.447  取得不可
+fsync      stat            3    0.812      4.103       0.812  取得不可
+fsync      remove          3    1.184      6.267       1.171  取得不可
+fsync      serial          3    6.646     18.303       2.447  取得不可
+fsync      parallel        3    2.059      8.660       2.044  取得不可
+bulk       idle            3    2.005      0.903       0.002  取得不可
+bulk       write           3    2.045      9.790       1.713  取得不可
+bulk       read (warm)     3    0.756      3.447       0.756  取得不可
+bulk       stat            3    0.781      3.887       0.781  取得不可
+bulk       remove          3    0.838      4.263       0.739  取得不可
+bulk       serial          3    7.105     12.420       2.550  取得不可
+bulk       parallel        3    2.014      5.853       2.030  取得不可
+long       idle            2   30.005     14.990       0.032  取得不可
+long       write           2    1.546      8.610       1.292  取得不可
+long       read (warm)     2    8.410     44.205       2.148  取得不可
+long       stat            2    0.893      4.465       0.893  取得不可
+long       remove          2    0.973      5.165       0.972  取得不可
+long       serial          2  128.188    216.570      45.581  取得不可
+long       parallel        2   35.773    103.245      35.911  取得不可
+python     idle            2    5.005      0.890       0.005  取得不可
+python     serial          2   24.871     46.140      20.978  取得不可
+python     parallel        2    3.701     34.565      26.512  取得不可
+python-io  idle            2    5.005      1.110       0.005  取得不可
+python-io  serial          2   39.504     81.065      34.580  取得不可
+python-io  parallel        2    5.898     56.505      43.125  取得不可
+vim        compile         3    7.619     66.320      47.645  取得不可
+vim        test            3    5.210     12.320       1.674  取得不可
+git        compile         3   14.691    163.090      94.107  取得不可
+cpython    compile         3   33.738    163.030     102.267  取得不可
+
+ディスク I/O
+
+設定       ケース       反復   disk0 MB  disk0 転送  S1 読 MiB  S1 書 MiB
+---------  -----------  ----  ---------  ----------  ---------  ---------
+small      idle            5      8.260      476.20   取得不可   取得不可
+small      write           5    102.422    23146.20   取得不可   取得不可
+small      read (warm)     5     79.884     2562.80   取得不可   取得不可
+small      stat            5      0.776      135.60   取得不可   取得不可
+small      remove          5      7.958      337.40   取得不可   取得不可
+small      serial          5    209.318     4047.40   取得不可   取得不可
+small      parallel        5     22.542     1309.00   取得不可   取得不可
+fsync      idle            3    104.403     3763.00   取得不可   取得不可
+fsync      write           3     96.707    22887.00   取得不可   取得不可
+fsync      read (warm)     3      2.307       40.33   取得不可   取得不可
+fsync      stat            3      4.680       67.00   取得不可   取得不可
+fsync      remove          3      3.853      334.00   取得不可   取得不可
+fsync      serial          3     57.877     2027.33   取得不可   取得不可
+fsync      parallel        3    159.263     3281.33   取得不可   取得不可
+bulk       idle            3      0.330       23.00   取得不可   取得不可
+bulk       write           3  12245.197    14225.67   取得不可   取得不可
+bulk       read (warm)     3      0.000        0.00   取得不可   取得不可
+bulk       stat            3      0.093       10.33   取得不可   取得不可
+bulk       remove          3     14.527     2859.00   取得不可   取得不可
+bulk       serial          3     11.300      251.67   取得不可   取得不可
+bulk       parallel        3      6.563       95.33   取得不可   取得不可
+long       idle            2     22.070     1346.50   取得不可   取得不可
+long       write           2    525.955    17922.50   取得不可   取得不可
+long       read (warm)     2      0.835       33.00   取得不可   取得不可
+long       stat            2      4.260      231.00   取得不可   取得不可
+long       remove          2      6.375       34.00   取得不可   取得不可
+long       serial          2    148.265     5365.00   取得不可   取得不可
+long       parallel        2     69.710     1226.00   取得不可   取得不可
+python     idle            2      4.735      110.50   取得不可   取得不可
+python     serial          2     23.900      618.50   取得不可   取得不可
+python     parallel        2      2.055       85.00   取得不可   取得不可
+python-io  idle            2      1.140        4.00   取得不可   取得不可
+python-io  serial          2    658.200     2892.00   取得不可   取得不可
+python-io  parallel        2    708.280     2549.00   取得不可   取得不可
+vim        compile         3    337.897     4804.33   取得不可   取得不可
+vim        test            3     83.590     5984.33   取得不可   取得不可
+git        compile         3    423.310     6447.67   取得不可   取得不可
+cpython    compile         3    372.680     4105.33   取得不可   取得不可
+
+ピークメモリ
+
+設定       ケース       反復  負荷 RSS MiB  S1 footprint MiB
+---------  -----------  ----  ------------  ----------------
+small      idle            5        43.938          取得不可
+small      write           5        45.016          取得不可
+small      read (warm)     5        45.016          取得不可
+small      stat            5        45.016          取得不可
+small      remove          5        45.016          取得不可
+small      serial          5        45.969          取得不可
+small      parallel        5        46.453          取得不可
+fsync      idle            3        43.656          取得不可
+fsync      write           3        43.375          取得不可
+fsync      read (warm)     3        43.672          取得不可
+fsync      stat            3        43.703          取得不可
+fsync      remove          3        43.719          取得不可
+fsync      serial          3        44.688          取得不可
+fsync      parallel        3        45.250          取得不可
+bulk       idle            3        40.016          取得不可
+bulk       write           3        41.672          取得不可
+bulk       read (warm)     3        41.672          取得不可
+bulk       stat            3        41.672          取得不可
+bulk       remove          3        41.672          取得不可
+bulk       serial          3        42.625          取得不可
+bulk       parallel        3        43.094          取得不可
+long       idle            2        40.281          取得不可
+long       write           2        40.062          取得不可
+long       read (warm)     2        40.422          取得不可
+long       stat            2        40.422          取得不可
+long       remove          2        40.438          取得不可
+long       serial          2        41.812          取得不可
+long       parallel        2        42.219          取得不可
+python     idle            2        27.266          取得不可
+python     serial          2        43.250          取得不可
+python     parallel        2       150.969          取得不可
+python-io  idle            2        27.312          取得不可
+python-io  serial          2        77.750          取得不可
+python-io  parallel        2       430.188          取得不可
+vim        compile         3       789.719          取得不可
+vim        test            3       124.328          取得不可
+git        compile         3       725.203          取得不可
+cpython    compile         3       939.641          取得不可
+
+処理後の待機区間
+
+
+時間・CPU
+
+設定       ケース       反復  経過 s  Mac CPU s  負荷 CPU s  S1 CPU s
+---------  -----------  ----  ------  ---------  ----------  --------
+small      write           5   1.000      4.586      対象外  取得不可
+small      read (warm)     5   1.000      4.140      対象外  取得不可
+small      stat            5   1.000      3.642      対象外  取得不可
+small      remove          5   1.000      3.386      対象外  取得不可
+small      serial          5   1.000      0.988      対象外  取得不可
+small      parallel        5   1.000      0.288      対象外  取得不可
+fsync      write           3   1.000      4.227      対象外  取得不可
+fsync      read (warm)     3   1.000      4.403      対象外  取得不可
+fsync      stat            3   1.000      4.647      対象外  取得不可
+fsync      remove          3   1.000      3.590      対象外  取得不可
+fsync      serial          3   1.000      1.767      対象外  取得不可
+fsync      parallel        3   1.000      0.920      対象外  取得不可
+bulk       write           3   1.000      3.857      対象外  取得不可
+bulk       read (warm)     3   1.000      4.017      対象外  取得不可
+bulk       stat            3   1.000      4.277      対象外  取得不可
+bulk       remove          3   1.000      3.140      対象外  取得不可
+bulk       serial          3   1.000      0.480      対象外  取得不可
+bulk       parallel        3   1.000      0.240      対象外  取得不可
+long       write           2   3.000     12.410      対象外  取得不可
+long       read (warm)     2   3.000     12.825      対象外  取得不可
+long       stat            2   3.000     12.915      対象外  取得不可
+long       remove          2   3.000     12.590      対象外  取得不可
+long       serial          2   3.000      0.650      対象外  取得不可
+long       parallel        2   3.000      1.600      対象外  取得不可
+python     serial          2   3.000      0.695      対象外  取得不可
+python     parallel        2   3.000      0.620      対象外  取得不可
+python-io  serial          2   3.000      0.490      対象外  取得不可
+python-io  parallel        2   3.000      3.120      対象外  取得不可
+vim        compile         3   3.000      3.723      対象外  取得不可
+vim        test            3   3.000      4.283      対象外  取得不可
+git        compile         3   3.000      9.363      対象外  取得不可
+cpython    compile         3   3.000      2.293      対象外  取得不可
+
+ディスク I/O
+
+設定       ケース       反復  disk0 MB  disk0 転送  S1 読 MiB  S1 書 MiB
+---------  -----------  ----  --------  ----------  ---------  ---------
+small      write           5     9.306      376.00   取得不可   取得不可
+small      read (warm)     5     3.478      205.60   取得不可   取得不可
+small      stat            5     0.564       48.20   取得不可   取得不可
+small      remove          5     0.868      143.60   取得不可   取得不可
+small      serial          5     0.376       60.60   取得不可   取得不可
+small      parallel        5     0.126       17.60   取得不可   取得不可
+fsync      write           3     0.567       54.67   取得不可   取得不可
+fsync      read (warm)     3     5.830      141.33   取得不可   取得不可
+fsync      stat            3     0.427       22.00   取得不可   取得不可
+fsync      remove          3    14.337      590.67   取得不可   取得不可
+fsync      serial          3    10.540      304.33   取得不可   取得不可
+fsync      parallel        3     3.423      198.33   取得不可   取得不可
+bulk       write           3    59.820      292.67   取得不可   取得不可
+bulk       read (warm)     3     0.877       10.33   取得不可   取得不可
+bulk       stat            3     1.307      159.00   取得不可   取得不可
+bulk       remove          3     7.747      428.00   取得不可   取得不可
+bulk       serial          3     0.383       63.00   取得不可   取得不可
+bulk       parallel        3     0.603      115.67   取得不可   取得不可
+long       write           2     6.975      591.50   取得不可   取得不可
+long       read (warm)     2     1.830      242.00   取得不可   取得不可
+long       stat            2     4.665      362.00   取得不可   取得不可
+long       remove          2    11.020      849.50   取得不可   取得不可
+long       serial          2     2.325       78.00   取得不可   取得不可
+long       parallel        2     9.205      212.00   取得不可   取得不可
+python     serial          2     2.555      107.00   取得不可   取得不可
+python     parallel        2     0.035        5.00   取得不可   取得不可
+python-io  serial          2     0.060        2.50   取得不可   取得不可
+python-io  parallel        2     6.225       50.50   取得不可   取得不可
+vim        compile         3    15.880      472.67   取得不可   取得不可
+vim        test            3    11.843      195.33   取得不可   取得不可
+git        compile         3     6.540      399.00   取得不可   取得不可
+cpython    compile         3     0.140       24.00   取得不可   取得不可
+
+導入前の値: before-20261211-145442-7Q7Ats
+
+処理中（idleは待機区間）
+
+
+時間・CPU
+
+設定       ケース       反復  経過 s  Mac CPU s  負荷 CPU s  S1 CPU s
+---------  -----------  ----  ------  ---------  ----------  --------
+small      idle            5   2.005      2.986       0.002    未導入
+small      write           5   1.206      4.990       1.196    未導入
+small      read (warm)     5   0.919      3.186       0.919    未導入
+small      stat            5   0.676      2.366       0.676    未導入
+small      remove          5   0.930      4.814       0.923    未導入
+small      serial          5   3.359      5.448       2.651    未導入
+small      parallel        5   1.773      4.864       3.547    未導入
+fsync      idle            3  10.005      4.900       0.010    未導入
+fsync      write           3   1.434      6.867       1.188    未導入
+fsync      read (warm)     3   0.879      4.273       0.879    未導入
+fsync      stat            3   0.646      3.227       0.646    未導入
+fsync      remove          3   0.778      3.960       0.777    未導入
+fsync      serial          3   1.497      4.387       1.176    未導入
+fsync      parallel        3   0.774      2.403       1.610    未導入
+bulk       idle            3   2.005      0.473       0.002    未導入
+bulk       write           3   2.091      9.247       1.527    未導入
+bulk       read (warm)     3   0.704      3.683       0.704    未導入
+bulk       stat            3   0.769      3.567       0.769    未導入
+bulk       remove          3   0.602      2.923       0.509    未導入
+bulk       serial          3   1.528      2.143       1.222    未導入
+bulk       parallel        3   0.802      2.113       1.605    未導入
+long       idle            2  30.005     10.920       0.029    未導入
+long       write           2   1.281      6.205       1.030    未導入
+long       read (warm)     2   0.967      4.730       0.967    未導入
+long       stat            2   0.872      4.400       0.872    未導入
+long       remove          2   0.632      3.225       0.632    未導入
+long       serial          2  26.955     31.505      21.526    未導入
+long       parallel        2  13.855     37.515      28.407    未導入
+python     idle            2   5.005      1.215       0.005    未導入
+python     serial          2  21.133     24.480      20.078    未導入
+python     parallel        2   3.240     26.110      23.893    未導入
+python-io  idle            2   5.005      0.795       0.005    未導入
+python-io  serial          2  34.066     40.185      32.514    未導入
+python-io  parallel        2   5.102     40.960      37.573    未導入
+vim        compile         3   6.668     48.133      45.248    未導入
+vim        test            3   4.808      4.527       1.449    未導入
+git        compile         3  12.283     92.347      86.777    未導入
+cpython    compile         3  29.825    114.590      96.324    未導入
+
+ディスク I/O
+
+設定       ケース       反復   disk0 MB  disk0 転送  S1 読 MiB  S1 書 MiB
+---------  -----------  ----  ---------  ----------  ---------  ---------
+small      idle            5     14.156      634.80     未導入     未導入
+small      write           5     90.420    22596.00     未導入     未導入
+small      read (warm)     5      0.764      125.00     未導入     未導入
+small      stat            5      0.932       33.60     未導入     未導入
+small      remove          5      2.392      492.00     未導入     未導入
+small      serial          5      2.850      186.60     未導入     未導入
+small      parallel        5      0.072       12.20     未導入     未導入
+fsync      idle            3      9.680      648.00     未導入     未導入
+fsync      write           3    108.780    22503.67     未導入     未導入
+fsync      read (warm)     3      6.650       56.33     未導入     未導入
+fsync      stat            3      1.507       18.33     未導入     未導入
+fsync      remove          3      0.477       28.33     未導入     未導入
+fsync      serial          3     65.243     2206.67     未導入     未導入
+fsync      parallel        3     17.850      838.00     未導入     未導入
+bulk       idle            3      0.000        0.00     未導入     未導入
+bulk       write           3  12202.177    13819.33     未導入     未導入
+bulk       read (warm)     3      1.927      166.00     未導入     未導入
+bulk       stat            3      0.000        0.00     未導入     未導入
+bulk       remove          3     14.197     2809.33     未導入     未導入
+bulk       serial          3      0.017        1.33     未導入     未導入
+bulk       parallel        3      0.000        0.33     未導入     未導入
+long       idle            2     10.005      462.00     未導入     未導入
+long       write           2    522.680    18535.00     未導入     未導入
+long       read (warm)     2      0.040        4.50     未導入     未導入
+long       stat            2      0.000        0.00     未導入     未導入
+long       remove          2      0.230       34.50     未導入     未導入
+long       serial          2     12.840     1804.00     未導入     未導入
+long       parallel        2      2.140      183.50     未導入     未導入
+python     idle            2      0.030        3.00     未導入     未導入
+python     serial          2      1.980      192.00     未導入     未導入
+python     parallel        2      0.035        3.00     未導入     未導入
+python-io  idle            2      0.085        5.50     未導入     未導入
+python-io  serial          2    603.840     1615.50     未導入     未導入
+python-io  parallel        2    600.060     1206.00     未導入     未導入
+vim        compile         3     42.353     1141.33     未導入     未導入
+vim        test            3     23.430     4610.33     未導入     未導入
+git        compile         3     61.560     2713.67     未導入     未導入
+cpython    compile         3    148.633     3033.00     未導入     未導入
+
+ピークメモリ
+
+設定       ケース       反復  負荷 RSS MiB  S1 footprint MiB
+---------  -----------  ----  ------------  ----------------
+small      idle            5        44.188            未導入
+small      write           5        45.188            未導入
+small      read (warm)     5        45.203            未導入
+small      stat            5        45.203            未導入
+small      remove          5        45.203            未導入
+small      serial          5        46.141            未導入
+small      parallel        5        48.047            未導入
+fsync      idle            3        43.719            未導入
+fsync      write           3        42.703            未導入
+fsync      read (warm)     3        43.719            未導入
+fsync      stat            3        43.750            未導入
+fsync      remove          3        43.750            未導入
+fsync      serial          3        44.281            未導入
+fsync      parallel        3        45.906            未導入
+bulk       idle            3        40.531            未導入
+bulk       write           3        41.281            未導入
+bulk       read (warm)     3        41.281            未導入
+bulk       stat            3        41.281            未導入
+bulk       remove          3        41.281            未導入
+bulk       serial          3        41.812            未導入
+bulk       parallel        3        43.453            未導入
+long       idle            2        40.297            未導入
+long       write           2        40.031            未導入
+long       read (warm)     2        40.328            未導入
+long       stat            2        40.344            未導入
+long       remove          2        40.344            未導入
+long       serial          2        41.250            未導入
+long       parallel        2        43.422            未導入
+python     idle            2        27.094            未導入
+python     serial          2        43.188            未導入
+python     parallel        2       129.266            未導入
+python-io  idle            2        26.953            未導入
+python-io  serial          2        77.406            未導入
+python-io  parallel        2       422.078            未導入
+vim        compile         3       848.516            未導入
+vim        test            3       124.266            未導入
+git        compile         3       716.500            未導入
+cpython    compile         3       952.922            未導入
+
+処理後の待機区間
+
+
+時間・CPU
+
+設定       ケース       反復  経過 s  Mac CPU s  負荷 CPU s  S1 CPU s
+---------  -----------  ----  ------  ---------  ----------  --------
+small      write           5   1.000      3.146      対象外    未導入
+small      read (warm)     5   1.000      2.612      対象外    未導入
+small      stat            5   1.000      3.184      対象外    未導入
+small      remove          5   1.000      2.690      対象外    未導入
+small      serial          5   1.000      0.242      対象外    未導入
+small      parallel        5   1.000      0.318      対象外    未導入
+fsync      write           3   1.000      4.367      対象外    未導入
+fsync      read (warm)     3   1.000      4.050      対象外    未導入
+fsync      stat            3   1.000      3.883      対象外    未導入
+fsync      remove          3   1.000      3.440      対象外    未導入
+fsync      serial          3   1.000      1.310      対象外    未導入
+fsync      parallel        3   1.000      0.327      対象外    未導入
+bulk       write           3   1.000      4.400      対象外    未導入
+bulk       read (warm)     3   1.000      3.970      対象外    未導入
+bulk       stat            3   1.000      3.953      対象外    未導入
+bulk       remove          3   1.000      2.627      対象外    未導入
+bulk       serial          3   1.000      0.183      対象外    未導入
+bulk       parallel        3   1.000      0.127      対象外    未導入
+long       write           2   3.000     12.145      対象外    未導入
+long       read (warm)     2   3.000     12.150      対象外    未導入
+long       stat            2   3.000     12.115      対象外    未導入
+long       remove          2   3.000     10.985      対象外    未導入
+long       serial          2   3.000      0.520      対象外    未導入
+long       parallel        2   3.000      2.000      対象外    未導入
+python     serial          2   3.000      0.835      対象外    未導入
+python     parallel        2   3.000      0.830      対象外    未導入
+python-io  serial          2   3.000      0.615      対象外    未導入
+python-io  parallel        2   3.000      0.430      対象外    未導入
+vim        compile         3   3.000      0.623      対象外    未導入
+vim        test            3   3.000      0.497      対象外    未導入
+git        compile         3   3.000      0.490      対象外    未導入
+cpython    compile         3   3.000      1.027      対象外    未導入
+
+ディスク I/O
+
+設定       ケース       反復  disk0 MB  disk0 転送  S1 読 MiB  S1 書 MiB
+---------  -----------  ----  --------  ----------  ---------  ---------
+small      write           5     4.662      461.40     未導入     未導入
+small      read (warm)     5     0.208       10.00     未導入     未導入
+small      stat            5     2.790       92.00     未導入     未導入
+small      remove          5     1.692      171.40     未導入     未導入
+small      serial          5     0.046        1.60     未導入     未導入
+small      parallel        5     0.266       16.00     未導入     未導入
+fsync      write           3     5.953       52.67     未導入     未導入
+fsync      read (warm)     3     5.920      368.33     未導入     未導入
+fsync      stat            3     5.067      359.00     未導入     未導入
+fsync      remove          3     3.240      382.00     未導入     未導入
+fsync      serial          3    19.273      608.67     未導入     未導入
+fsync      parallel        3     0.090       19.00     未導入     未導入
+bulk       write           3    98.043      272.00     未導入     未導入
+bulk       read (warm)     3     5.440      517.33     未導入     未導入
+bulk       stat            3     0.000        0.33     未導入     未導入
+bulk       remove          3     1.347      110.67     未導入     未導入
+bulk       serial          3     0.013        1.67     未導入     未導入
+bulk       parallel        3     0.007        0.67     未導入     未導入
+long       write           2     0.025        2.50     未導入     未導入
+long       read (warm)     2     0.015        1.50     未導入     未導入
+long       stat            2     0.895       50.50     未導入     未導入
+long       remove          2     8.285      643.00     未導入     未導入
+long       serial          2     0.000        0.00     未導入     未導入
+long       parallel        2     2.855       96.50     未導入     未導入
+python     serial          2     0.050        1.00     未導入     未導入
+python     parallel        2     0.000        0.00     未導入     未導入
+python-io  serial          2     0.060        7.50     未導入     未導入
+python-io  parallel        2     0.545       69.50     未導入     未導入
+vim        compile         3     0.007        1.33     未導入     未導入
+vim        test            3     0.017        1.33     未導入     未導入
+git        compile         3     0.913       86.67     未導入     未導入
+cpython    compile         3     2.563      106.33     未導入     未導入
+
+処理中の差（導入後 − 導入前）
+
+
+時間・CPU
+
+設定       ケース         経過 s  Mac CPU s  負荷 CPU s  S1 CPU s
+---------  -----------  --------  ---------  ----------  --------
+small      idle           +0.000     +2.564      +0.000  比較なし
+small      write          +0.403     +4.184      +0.391  比較なし
+small      read (warm)    +8.689    +41.126      +1.296  比較なし
+small      stat           -0.002     +0.562      -0.002  比較なし
+small      remove         +0.209     +1.672      +0.211  比較なし
+small      serial        +12.193    +24.268      +2.945  比較なし
+small      parallel       +2.734     +9.364      +0.893  比較なし
+fsync      idle           +0.000    +13.983      +0.002  比較なし
+fsync      write          +0.381     +2.697      +0.372  比較なし
+fsync      read (warm)    +0.666     +4.420      +0.568  比較なし
+fsync      stat           +0.166     +0.877      +0.165  比較なし
+fsync      remove         +0.406     +2.307      +0.394  比較なし
+fsync      serial         +5.149    +13.917      +1.271  比較なし
+fsync      parallel       +1.285     +6.257      +0.434  比較なし
+bulk       idle           +0.000     +0.430      +0.000  比較なし
+bulk       write          -0.046     +0.543      +0.186  比較なし
+bulk       read (warm)    +0.053     -0.237      +0.053  比較なし
+bulk       stat           +0.012     +0.320      +0.012  比較なし
+bulk       remove         +0.235     +1.340      +0.230  比較なし
+bulk       serial         +5.577    +10.277      +1.328  比較なし
+bulk       parallel       +1.212     +3.740      +0.424  比較なし
+long       idle           +0.000     +4.070      +0.004  比較なし
+long       write          +0.265     +2.405      +0.261  比較なし
+long       read (warm)    +7.443    +39.475      +1.180  比較なし
+long       stat           +0.020     +0.065      +0.020  比較なし
+long       remove         +0.341     +1.940      +0.340  比較なし
+long       serial       +101.233   +185.065     +24.055  比較なし
+long       parallel      +21.918    +65.730      +7.504  比較なし
+python     idle           -0.000     -0.325      +0.000  比較なし
+python     serial         +3.737    +21.660      +0.900  比較なし
+python     parallel       +0.461     +8.455      +2.619  比較なし
+python-io  idle           -0.000     +0.315      -0.000  比較なし
+python-io  serial         +5.438    +40.880      +2.067  比較なし
+python-io  parallel       +0.796    +15.545      +5.552  比較なし
+vim        compile        +0.951    +18.187      +2.397  比較なし
+vim        test           +0.403     +7.793      +0.225  比較なし
+git        compile        +2.409    +70.743      +7.330  比較なし
+cpython    compile        +3.913    +48.440      +5.942  比較なし
+
+ディスク I/O
+
+設定       ケース       disk0 MB  disk0 転送  S1 読 MiB  S1 書 MiB
+---------  -----------  --------  ----------  ---------  ---------
+small      idle           -5.896    -158.600   比較なし   比較なし
+small      write         +12.002    +550.200   比較なし   比較なし
+small      read (warm)   +79.120   +2437.800   比較なし   比較なし
+small      stat           -0.156    +102.000   比較なし   比較なし
+small      remove         +5.566    -154.600   比較なし   比較なし
+small      serial       +206.468   +3860.800   比較なし   比較なし
+small      parallel      +22.470   +1296.800   比較なし   比較なし
+fsync      idle          +94.723   +3115.000   比較なし   比較なし
+fsync      write         -12.073    +383.333   比較なし   比較なし
+fsync      read (warm)    -4.343     -16.000   比較なし   比較なし
+fsync      stat           +3.173     +48.667   比較なし   比較なし
+fsync      remove         +3.377    +305.667   比較なし   比較なし
+fsync      serial         -7.367    -179.333   比較なし   比較なし
+fsync      parallel     +141.413   +2443.333   比較なし   比較なし
+bulk       idle           +0.330     +23.000   比較なし   比較なし
+bulk       write         +43.020    +406.333   比較なし   比較なし
+bulk       read (warm)    -1.927    -166.000   比較なし   比較なし
+bulk       stat           +0.093     +10.333   比較なし   比較なし
+bulk       remove         +0.330     +49.667   比較なし   比較なし
+bulk       serial        +11.283    +250.333   比較なし   比較なし
+bulk       parallel       +6.563     +95.000   比較なし   比較なし
+long       idle          +12.065    +884.500   比較なし   比較なし
+long       write          +3.275    -612.500   比較なし   比較なし
+long       read (warm)    +0.795     +28.500   比較なし   比較なし
+long       stat           +4.260    +231.000   比較なし   比較なし
+long       remove         +6.145      -0.500   比較なし   比較なし
+long       serial       +135.425   +3561.000   比較なし   比較なし
+long       parallel      +67.570   +1042.500   比較なし   比較なし
+python     idle           +4.705    +107.500   比較なし   比較なし
+python     serial        +21.920    +426.500   比較なし   比較なし
+python     parallel       +2.020     +82.000   比較なし   比較なし
+python-io  idle           +1.055      -1.500   比較なし   比較なし
+python-io  serial        +54.360   +1276.500   比較なし   比較なし
+python-io  parallel     +108.220   +1343.000   比較なし   比較なし
+vim        compile      +295.543   +3663.000   比較なし   比較なし
+vim        test          +60.160   +1374.000   比較なし   比較なし
+git        compile      +361.750   +3734.000   比較なし   比較なし
+cpython    compile      +224.047   +1072.333   比較なし   比較なし
+
+ピークメモリ
+
+設定       ケース       負荷 RSS MiB  S1 footprint MiB
+---------  -----------  ------------  ----------------
+small      idle               -0.250          比較なし
+small      write              -0.172          比較なし
+small      read (warm)        -0.188          比較なし
+small      stat               -0.188          比較なし
+small      remove             -0.188          比較なし
+small      serial             -0.172          比較なし
+small      parallel           -1.594          比較なし
+fsync      idle               -0.062          比較なし
+fsync      write              +0.672          比較なし
+fsync      read (warm)        -0.047          比較なし
+fsync      stat               -0.047          比較なし
+fsync      remove             -0.031          比較なし
+fsync      serial             +0.406          比較なし
+fsync      parallel           -0.656          比較なし
+bulk       idle               -0.516          比較なし
+bulk       write              +0.391          比較なし
+bulk       read (warm)        +0.391          比較なし
+bulk       stat               +0.391          比較なし
+bulk       remove             +0.391          比較なし
+bulk       serial             +0.812          比較なし
+bulk       parallel           -0.359          比較なし
+long       idle               -0.016          比較なし
+long       write              +0.031          比較なし
+long       read (warm)        +0.094          比較なし
+long       stat               +0.078          比較なし
+long       remove             +0.094          比較なし
+long       serial             +0.562          比較なし
+long       parallel           -1.203          比較なし
+python     idle               +0.172          比較なし
+python     serial             +0.062          比較なし
+python     parallel          +21.703          比較なし
+python-io  idle               +0.359          比較なし
+python-io  serial             +0.344          比較なし
+python-io  parallel           +8.109          比較なし
+vim        compile           -58.797          比較なし
+vim        test               +0.062          比較なし
+git        compile            +8.703          比較なし
+cpython    compile           -13.281          比較なし
+
+処理後の差（導入後 − 導入前）
+
+
+時間・CPU
+
+設定       ケース       経過 s  Mac CPU s  負荷 CPU s  S1 CPU s
+---------  -----------  ------  ---------  ----------  --------
+small      write        +0.000     +1.440    比較なし  比較なし
+small      read (warm)  +0.000     +1.528    比較なし  比較なし
+small      stat         +0.000     +0.458    比較なし  比較なし
+small      remove       +0.000     +0.696    比較なし  比較なし
+small      serial       +0.000     +0.746    比較なし  比較なし
+small      parallel     +0.000     -0.030    比較なし  比較なし
+fsync      write        +0.000     -0.140    比較なし  比較なし
+fsync      read (warm)  +0.000     +0.353    比較なし  比較なし
+fsync      stat         +0.000     +0.763    比較なし  比較なし
+fsync      remove       +0.000     +0.150    比較なし  比較なし
+fsync      serial       +0.000     +0.457    比較なし  比較なし
+fsync      parallel     +0.000     +0.593    比較なし  比較なし
+bulk       write        +0.000     -0.543    比較なし  比較なし
+bulk       read (warm)  +0.000     +0.047    比較なし  比較なし
+bulk       stat         +0.000     +0.323    比較なし  比較なし
+bulk       remove       +0.000     +0.513    比較なし  比較なし
+bulk       serial       +0.000     +0.297    比較なし  比較なし
+bulk       parallel     +0.000     +0.113    比較なし  比較なし
+long       write        +0.000     +0.265    比較なし  比較なし
+long       read (warm)  +0.000     +0.675    比較なし  比較なし
+long       stat         +0.000     +0.800    比較なし  比較なし
+long       remove       +0.000     +1.605    比較なし  比較なし
+long       serial       +0.000     +0.130    比較なし  比較なし
+long       parallel     +0.000     -0.400    比較なし  比較なし
+python     serial       +0.000     -0.140    比較なし  比較なし
+python     parallel     +0.000     -0.210    比較なし  比較なし
+python-io  serial       +0.000     -0.125    比較なし  比較なし
+python-io  parallel     +0.000     +2.690    比較なし  比較なし
+vim        compile      +0.000     +3.100    比較なし  比較なし
+vim        test         +0.000     +3.787    比較なし  比較なし
+git        compile      +0.000     +8.873    比較なし  比較なし
+cpython    compile      +0.000     +1.267    比較なし  比較なし
+
+ディスク I/O
+
+設定       ケース       disk0 MB  disk0 転送  S1 読 MiB  S1 書 MiB
+---------  -----------  --------  ----------  ---------  ---------
+small      write          +4.644     -85.400   比較なし   比較なし
+small      read (warm)    +3.270    +195.600   比較なし   比較なし
+small      stat           -2.226     -43.800   比較なし   比較なし
+small      remove         -0.824     -27.800   比較なし   比較なし
+small      serial         +0.330     +59.000   比較なし   比較なし
+small      parallel       -0.140      +1.600   比較なし   比較なし
+fsync      write          -5.387      +2.000   比較なし   比較なし
+fsync      read (warm)    -0.090    -227.000   比較なし   比較なし
+fsync      stat           -4.640    -337.000   比較なし   比較なし
+fsync      remove        +11.097    +208.667   比較なし   比較なし
+fsync      serial         -8.733    -304.333   比較なし   比較なし
+fsync      parallel       +3.333    +179.333   比較なし   比較なし
+bulk       write         -38.223     +20.667   比較なし   比較なし
+bulk       read (warm)    -4.563    -507.000   比較なし   比較なし
+bulk       stat           +1.307    +158.667   比較なし   比較なし
+bulk       remove         +6.400    +317.333   比較なし   比較なし
+bulk       serial         +0.370     +61.333   比較なし   比較なし
+bulk       parallel       +0.597    +115.000   比較なし   比較なし
+long       write          +6.950    +589.000   比較なし   比較なし
+long       read (warm)    +1.815    +240.500   比較なし   比較なし
+long       stat           +3.770    +311.500   比較なし   比較なし
+long       remove         +2.735    +206.500   比較なし   比較なし
+long       serial         +2.325     +78.000   比較なし   比較なし
+long       parallel       +6.350    +115.500   比較なし   比較なし
+python     serial         +2.505    +106.000   比較なし   比較なし
+python     parallel       +0.035      +5.000   比較なし   比較なし
+python-io  serial         +0.000      -5.000   比較なし   比較なし
+python-io  parallel       +5.680     -19.000   比較なし   比較なし
+vim        compile       +15.873    +471.333   比較なし   比較なし
+vim        test          +11.827    +194.000   比較なし   比較なし
+git        compile        +5.627    +312.333   比較なし   比較なし
+cpython    compile        -2.423     -82.333   比較なし   比較なし
+
+ピークメモリ
+
+設定       ケース       負荷 RSS MiB  S1 footprint MiB
+---------  -----------  ------------  ----------------
+small      write            比較なし          比較なし
+small      read (warm)      比較なし          比較なし
+small      stat             比較なし          比較なし
+small      remove           比較なし          比較なし
+small      serial           比較なし          比較なし
+small      parallel         比較なし          比較なし
+fsync      write            比較なし          比較なし
+fsync      read (warm)      比較なし          比較なし
+fsync      stat             比較なし          比較なし
+fsync      remove           比較なし          比較なし
+fsync      serial           比較なし          比較なし
+fsync      parallel         比較なし          比較なし
+bulk       write            比較なし          比較なし
+bulk       read (warm)      比較なし          比較なし
+bulk       stat             比較なし          比較なし
+bulk       remove           比較なし          比較なし
+bulk       serial           比較なし          比較なし
+bulk       parallel         比較なし          比較なし
+long       write            比較なし          比較なし
+long       read (warm)      比較なし          比較なし
+long       stat             比較なし          比較なし
+long       remove           比較なし          比較なし
+long       serial           比較なし          比較なし
+long       parallel         比較なし          比較なし
+python     serial           比較なし          比較なし
+python     parallel         比較なし          比較なし
+python-io  serial           比較なし          比較なし
+python-io  parallel         比較なし          比較なし
+vim        compile          比較なし          比較なし
+vim        test             比較なし          比較なし
+git        compile          比較なし          比較なし
+cpython    compile          比較なし          比較なし

@@ -1,0 +1,49 @@
+VIM - Vi IMproved 9.2 (2026 Feb 14, compiled Dec 11 2026 19:58:03)
+Included patches: 1-1252
+Compiled by gen@lima-sentinel-vz
+Normal version without GUI.  Features included (+) or not (-):
++acl                +find_in_path       -mouseshape         -tag_old_static
+-arabic             +float              +multi_byte         -tcl
++autochdir          +folding            +multi_lang         +termguicolors
++autocmd            -footer             -mzscheme           +terminal
+-autoservername     +fork()             +netbeans_intg      +terminfo
+-balloon_eval       -gettext            +num64              +termresponse
+-balloon_eval_term  -hangul_input       +packages           +textobjects
+-browse             +iconv              -pango              +textprop
+++builtin_terms     -image              +path_extra         +timers
++byte_offset        -image_popup        -perl               +title
++channel            +insert_expand      +persistent_undo    -toolbar
++cindent            +ipv6               +popupwin           +user_commands
++clientserver       +job                +postscript         -vartabs
+-clipboard          +jumplist           +printer            +vertsplit
++clipboard_provider -keymap             -profile            +vim9script
++cmdline_compl      +lambda             -python             +viminfo
++cmdline_hist       -langmap            -python3            +virtualedit
++cmdline_info       +libcall            +quickfix           +visual
++comments           +linebreak          +reltime            +visualextra
++conceal            +lispindent         -rightleft          +vreplace
++cryptv             +listcmds           -ruby               -wayland
+-cscope             +localmap           +scrollbind         -wayland_clipboard
++cursorbind         -lua                +signs              +wildignore
++cursorshape        +menu               +smartindent        +wildmenu
++dialog_con         +mksession          +socketserver       +windows
++diff               +modify_fname       -sodium             +writebackup
++digraphs           +mouse              -sound              -X11
+-dnd                +mouse_dec          +spell              +xattr
+-ebcdic             -mouse_gpm          +startuptime        -xfontset
+-emacs_tags         -mouse_jsbterm      +statusline         -xim
++eval               +mouse_netterm      -sun_workshop       -xpm
++ex_extra           +mouse_sgr          +syntax             -xsmp
++extra_search       -mouse_sysmouse     -tabpanel           -xterm_clipboard
+-farsi              +mouse_urxvt        -tag_any_white      -xterm_save
++file_in_path       +mouse_xterm        +tag_binary         
+   system vimrc file: "$VIM/vimrc"
+     user vimrc file: "$HOME/.vimrc"
+ 2nd user vimrc file: "~/.vim/vimrc"
+ 3rd user vimrc file: "~/.config/vim/vimrc"
+      user exrc file: "$HOME/.exrc"
+       defaults file: "$VIMRUNTIME/defaults.vim"
+  fall-back for $VIM: "/usr/local/share/vim"
+Compilation: /usr/bin/clang -c -I. -Iproto -DHAVE_CONFIG_H -O2 -D_REENTRANT -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=1 
+Linking: /usr/bin/clang -L/usr/local/lib -Wl,--as-needed -o vim -lm -lncurses 
+

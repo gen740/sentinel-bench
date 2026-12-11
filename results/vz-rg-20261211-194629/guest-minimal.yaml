@@ -1,0 +1,16 @@
+vmType: vz
+arch: aarch64
+cpus: 4
+memory: 2GiB
+disk: 6GiB
+images:
+- location: /private/tmp/vz-bench.oWoMxI/ubuntu-24.04-minimal-cloudimg-arm64.img
+  arch: aarch64
+mountType: virtiofs
+mounts:
+- location: /private/tmp/vz-bench.oWoMxI/fixture
+  mountPoint: /mnt/bench-fixture
+  writable: false
+containerd:
+  system: false
+  user: false
