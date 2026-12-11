@@ -16,20 +16,7 @@ On the same Mac, the completed suite took **18m 33s before installation and 28m 
 
 Raw data: [before installation](results/before-20261211-145442-7Q7Ats/) and [after installation](results/after-20261211-152136-DGHbak/). Each includes every recorded trial, build/test logs, run metadata, and the rendered summary. The OS denied some per-process counters after installation. Host disk transfers are system-wide; missing per-process values are not zero. Configure was not an independent timing interval in this before/after suite.
 
-## Separate experiment: macOS vs. an Ubuntu VZ guest
-
-![Elapsed times for ripgrep and Vim builds on macOS, a VM shared folder, and the VM internal disk.](docs/assets/apple-vz-workloads.svg)
-
-SentinelOne remained running on the host. The guest was Ubuntu 24.04 Minimal (arm64, 4 vCPU, 2 GiB RAM) with Lima's Apple Virtualization.framework backend, without a container runtime. The results compare working environments, not the effect of changing security software. macOS and Linux use different system libraries and compiler versions.
-
-| Workload | macOS native | VM internal disk | VM using a Mac shared folder |
-|---|---:|---:|---:|
-| 20 ripgrep searches of the same public Git source tree | 10.86 s | 0.213 s | 5.49 s |
-| Clean Vim build: configure + make -j4 | 47.66 s | 12.86 s | 16.24 s |
-
-The search figures are medians of six trials per condition; output matched across conditions. Vim figures are medians of three complete builds per condition. [Raw search trials and runner snapshots](results/vz-rg-20261211-194629/) · [Raw build trials and logs](results/vz-vim-20261211-195619-IcPKrL/). Older quick runs, incomplete runs, and local working archives are not included.
-
-The figures can be regenerated from the raw trials with `python3 scripts/render_charts.py`.
+The chart can be regenerated from the raw trials with `python3 scripts/render_charts.py`.
 
 ## 実行方法
 
