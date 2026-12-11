@@ -2,6 +2,8 @@
 
 A macOS workload benchmark for small-file I/O, subprocess startup, and native builds. SentinelOne settings were not changed during the measurements.
 
+![Horizontal bars compare the measured slowdown by workload: warm small-file reads took 10.46× as long, while Git make took 1.20×.](docs/assets/sentinelone-before-after.svg)
+
 ## Measurements from one Apple Silicon Mac
 
 On the same Mac, the completed suite took **18m 33s before installation and 28m 16s after** (+52.5%). Each run includes all workload groups; Nix dependency acquisition is excluded. Selected figures below are means of the recorded trials.
@@ -16,6 +18,8 @@ Raw data: [before installation](results/before-20261211-145442-7Q7Ats/) and [aft
 
 ## Separate experiment: macOS vs. an Ubuntu VZ guest
 
+![Elapsed times for ripgrep and Vim builds on macOS, a VM shared folder, and the VM internal disk.](docs/assets/apple-vz-workloads.svg)
+
 SentinelOne remained running on the host. The guest was Ubuntu 24.04 Minimal (arm64, 4 vCPU, 2 GiB RAM) with Lima's Apple Virtualization.framework backend, without a container runtime. The results compare working environments, not the effect of changing security software. macOS and Linux use different system libraries and compiler versions.
 
 | Workload | macOS native | VM internal disk | VM using a Mac shared folder |
@@ -25,7 +29,13 @@ SentinelOne remained running on the host. The guest was Ubuntu 24.04 Minimal (ar
 
 The search figures are medians of six trials per condition; output matched across conditions. Vim figures are medians of three complete builds per condition. [Raw search trials and runner snapshots](results/vz-rg-20261211-194629/) · [Raw build trials and logs](results/vz-vim-20261211-195619-IcPKrL/). Older quick runs, incomplete runs, and local working archives are not included.
 
+The figures can be regenerated from the raw trials with `python3 scripts/render_charts.py`.
+
 ## 実行方法
+
+## Vimだけをクリーンビルド
+
+`./bench.sh --vim` はVimだけを新品ソースから3回、`make -j4` でビルドします。各回の `configure` と `make` を独立に計測し、Vimのテストや他の負荷は実行しません。コンパイルのログは実行中にも表示します。結果は `results/vim-before-...` または `results/vim-after-...` の `vim.json`、`vim.logs/`、`summary.txt`、`summary.html` に保存します。ソース取得・展開は計時外です。通常の `./bench.sh` の条件は変わりません。
 
 ## 短縮版
 

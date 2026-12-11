@@ -216,7 +216,26 @@ def compare_runs(a, b):
         table(("設定", "ケース", *HEAD), data)
 
 
+def report_vim(here, doc):
+    print(f"## Vimクリーンビルド: {here.name}")
+    print(f"\nmake -j{doc['jobs']}、各試行で新品ソース。ソース展開・待機・Vimテストは計時外。")
+    before = here.name.startswith("vim-before-")
+    cases = (("configure", doc["configure_rows"]), ("make", doc["rows"]))
+    for phase, title in (("immediate", "処理中"), ("tail", "処理後の待機区間")):
+        print(f"\n### {title}（反復平均、メモリはサンプル最大）")
+        data = [["vim", name, len(rows), *rendered(rows, phase, before)]
+                for name, rows in cases]
+        table(("設定", "ケース", "反復", *HEAD), data)
+    totals = doc["configure_plus_make_seconds"]
+    print(f"\nconfigure + make: 平均 {statistics.mean(totals):.3f}s、"
+          f"中央値 {statistics.median(totals):.3f}s（待機を含まない試行ごとの和）")
+
+
 def report(here):
+    vim = read(here, "vim")
+    if vim.get("mode") == "vim-only":
+        report_vim(here, vim)
+        return
     now = {name: read(here, name) for name in ALL}
     print("## 集計: " + here.name)
     print("\n時間・CPU・I/Oは反復平均、メモリは全反復のサンプル最大。"

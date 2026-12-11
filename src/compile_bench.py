@@ -47,19 +47,29 @@ def stream(proc, log):
         log.write(line)
 
 
+def configure_vim(root, cc, log, sensors=None):
+    cmd = ["./configure", "--with-features=normal", "--disable-gui",
+           "--without-x", "--disable-nls", "--enable-terminal", "--with-tlib=ncurses"]
+    env = dict(os.environ, CC=cc)
+    # The original suite keeps configure outside the timed make phase.
+    if sensors is not None:
+        return run_compile(cmd, root, sensors, log, 3, env=env)
+    print("+ " + " ".join(cmd), flush=True)
+    with subprocess.Popen(cmd, cwd=root, env=env, stdout=subprocess.PIPE,
+                          stderr=subprocess.STDOUT, text=True, errors="replace") as proc:
+        stream(proc, log)
+        if proc.wait():
+            raise subprocess.CalledProcessError(proc.returncode, cmd)
+
+
+def vim_build(root, cc, make, jobs):
+    return [make, f"-j{jobs}", f"CC={cc}"], root / "src" / "vim"
+
+
 def prepare(root, target, cc, make, jobs, log):
     if target == "vim":
-        # Build console Vim only. Configuration is outside the timed compile.
-        cmd = ["./configure", "--with-features=normal", "--disable-gui",
-               "--without-x", "--disable-nls", "--enable-terminal", "--with-tlib=ncurses"]
-        env = dict(os.environ, CC=cc)
-        print("+ " + " ".join(cmd), flush=True)
-        with subprocess.Popen(cmd, cwd=root, env=env, stdout=subprocess.PIPE,
-                              stderr=subprocess.STDOUT, text=True, errors="replace") as p:
-            stream(p, log)
-            if p.wait():
-                raise subprocess.CalledProcessError(p.returncode, cmd)
-        return ([make, f"-j{jobs}", f"CC={cc}"], root / "src" / "vim")
+        configure_vim(root, cc, log)
+        return vim_build(root, cc, make, jobs)
     if target == "cpython":
         cmd = ["./configure", "--without-ensurepip"]
         print("+ " + " ".join(cmd), flush=True)
@@ -154,7 +164,11 @@ def main():
     p.add_argument("--jobs", type=int, default=8)
     p.add_argument("--disk", default="disk0")
     p.add_argument("--check", action="store_true", help="only compile a tiny fixture, no benchmark")
+    p.add_argument("--vim-only", action="store_true",
+                   help="measure Vim configure separately and skip the test suite")
     a = p.parse_args()
+    if a.vim_only and (a.target != "vim" or a.check):
+        p.error("--vim-only requires a Vim benchmark, not --check")
     os.environ["PATH"] = ":".join(entry for entry in os.environ["PATH"].split(":")
                                   if entry.startswith("/nix/store/"))
     cc, make = nix_tool("clang"), nix_tool("make")
@@ -195,14 +209,22 @@ def main():
     logdir = out.with_suffix(".logs")
     logdir.mkdir()
     sensors = Sensors(a.disk)
-    rows, test_rows = [], []
+    rows, test_rows, configure_rows = [], [], []
     started_at = timestamp()
     for n in range(1, a.runs + 1):
         print(f"\n=== {a.target}: clean build {n}/{a.runs} (-j{a.jobs}) ===", flush=True)
         with tempfile.TemporaryDirectory(prefix=".compile-", dir=out.parent) as d:
             root = fresh_source(source, Path(d))
             with (logdir / f"{n}.log").open("x") as log:
-                cmd, binary = prepare(root, a.target, cc, make, a.jobs, log)
+                if a.vim_only:
+                    with (logdir / f"{n}.configure.log").open("x") as config_log:
+                        config_row = configure_vim(root, cc, config_log, sensors)
+                    config_row["trial"] = n
+                    configure_rows.append(config_row)
+                    print(f"*** vim configure trial {n}: {config_row['seconds']:.3f}s", flush=True)
+                    cmd, binary = vim_build(root, cc, make, a.jobs)
+                else:
+                    cmd, binary = prepare(root, a.target, cc, make, a.jobs, log)
                 row = run_compile(cmd, root, sensors, log, 3)
                 row["trial"] = n
                 if a.target == "cpython" and not binary.is_file():
@@ -213,7 +235,7 @@ def main():
                 rows.append(row)
                 print(f"*** {a.target} trial {n}: {row['seconds']:.3f}s; "
                       f"sampled peak RSS {row['peak_tree_rss_kib']} KiB", flush=True)
-            if a.target == "vim":
+            if a.target == "vim" and not a.vim_only:
                 print(f"\n=== vim: selected tests {n}/{a.runs} ===", flush=True)
                 with (logdir / f"{n}.test.log").open("x") as log:
                     test_row = vim_tests(root, make, sensors, log)
@@ -225,6 +247,14 @@ def main():
     doc = dict(measurement_version=4 if a.target == "vim" else 2, target=a.target, source=str(source), jobs=a.jobs, runs=a.runs,
                cc=cc, sdk=sdk, started_at=started_at, ended_at=timestamp(), rows=rows,
                summary=summarize(rows))
+    if a.vim_only:
+        doc["mode"] = "vim-only"
+        doc["measurement_version"] = 5
+        doc["configure_rows"] = configure_rows
+        doc["configure_summary"] = summarize(configure_rows)
+        totals = [config["seconds"] + build["seconds"]
+                  for config, build in zip(configure_rows, rows, strict=True)]
+        doc["configure_plus_make_seconds"] = totals
     if test_rows:
         doc["test_config"] = dict(files=list(VIM_TESTS), selection="all functions in each upstream test file", jobs=1)
         doc["test_rows"] = test_rows

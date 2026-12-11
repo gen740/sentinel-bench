@@ -9,15 +9,17 @@ if [[ ! -x "$nix" ]]; then nix="$(command -v nix)"; fi
 nix=( "$nix" --extra-experimental-features 'nix-command flakes' )
 export PYTHONDONTWRITEBYTECODE=1
 mode="${1:-run}"
-if [[ $# -gt 1 || ( "$mode" != run && "$mode" != --check && "$mode" != --quick ) ]]; then
-    echo "Usage: ./bench.sh [--check | --quick]" >&2; exit 2
+if [[ $# -gt 1 || ( "$mode" != run && "$mode" != --check && "$mode" != --quick && "$mode" != --vim ) ]]; then
+    echo "Usage: ./bench.sh [--check | --quick | --vim]" >&2; exit 2
 fi
 echo "=== Nix inputs (not included in timing) ==="
 py_root="$("${nix[@]}" build --no-link --print-out-paths "$nixpkgs#python3")"
 py="$py_root/bin/python3"
 vim_src="$("${nix[@]}" build --no-link --print-out-paths "$nixpkgs#vim.src")"
-git_src="$("${nix[@]}" build --no-link --print-out-paths "$nixpkgs#git.src")"
-python_src="$("${nix[@]}" build --no-link --print-out-paths "$nixpkgs#python3.src")"
+if [[ "$mode" != --vim ]]; then
+    git_src="$("${nix[@]}" build --no-link --print-out-paths "$nixpkgs#git.src")"
+    python_src="$("${nix[@]}" build --no-link --print-out-paths "$nixpkgs#python3.src")"
+fi
 compile_case() {
     local pkg="$1" src="$2"
     shift 2
@@ -47,7 +49,10 @@ if ! printf '%s\n' "$health" | "$py" -c 'import json,sys; d=json.load(sys.stdin)
     exit 1
 fi
 prefix="$profile"
-if [[ "$mode" == --quick ]]; then prefix="quick-$profile"; fi
+case "$mode" in
+    --quick) prefix="quick-$profile" ;;
+    --vim) prefix="vim-$profile" ;;
+esac
 mkdir -p results
 run_dir="$(mktemp -d "$root/results/${prefix}-$(date +%Y%m%d-%H%M%S)-XXXXXX")"
 exec > >(tee "$run_dir/run.log") 2>&1
@@ -55,6 +60,13 @@ trap 'code=$?; if [ "$code" -ne 0 ]; then echo "Stopped (exit $code); partial lo
 printf '%s\n' "$health" > "$run_dir/preflight.json"
 echo "Mode: $profile  |  Results: $run_dir"
 "$py" --version
+if [[ "$mode" == --vim ]]; then
+    compile_case vim "$vim_src" --vim-only --out "$run_dir/vim.json" --runs 3 --jobs 4
+    "$py" src/suite_summary.py "$run_dir" | tee "$run_dir/summary.txt"
+    touch "$run_dir/summary.complete"
+    printf '\n集計: %s\nHTML: %s\n' "$run_dir/summary.txt" "$run_dir/summary.html"
+    exit 0
+fi
 step=0
 stage() {
     local name="$1" i bar=""
